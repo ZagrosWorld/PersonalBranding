@@ -1,0 +1,641 @@
+{
+  "main": {
+    "id": "b2b7de8f50705b91",
+    "type": "split",
+    "children": [
+      {
+        "id": "469740d546c94ee5",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "046926a4f169b2cf",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          },
+          {
+            "id": "38fab0ca99594d05",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "5 Best Practices for Building AI Agent Skills.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "5 Best Practices for Building AI Agent Skills"
+            }
+          },
+          {
+            "id": "81194fe6565ff4f6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Skills vs MCP vs RAG vs Memory. What AI Agents Need to Know.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Skills vs MCP vs RAG vs Memory. What AI Agents Need to Know"
+            }
+          },
+          {
+            "id": "ef5efac86fd71cc5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Agentic AI Frameworks Explained. Workflows, Multi-Agent, & Production.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Agentic AI Frameworks Explained. Workflows, Multi-Agent, & Production"
+            }
+          },
+          {
+            "id": "efc769e408476d49",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Guide to Architect Secure AI Agents. Best Practices for Safety.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Guide to Architect Secure AI Agents. Best Practices for Safety"
+            }
+          },
+          {
+            "id": "97aeda7cb6e0db04",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "What Is Jev. The AI Model That Doesn't Generate Text.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "What Is Jev. The AI Model That Doesn't Generate Text"
+            }
+          },
+          {
+            "id": "c3ab427917d9b79a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "The Problem with Jev. Can You Trust AI Decisions.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "The Problem with Jev. Can You Trust AI Decisions"
+            }
+          },
+          {
+            "id": "5c443b8e2b86ac6c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "What Is Loop Engineering. Building Better AI Agents.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "What Is Loop Engineering. Building Better AI Agents"
+            }
+          },
+          {
+            "id": "a73253798e8bb193",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Context Engineering for AI Agents. 4 Failure Modes to Avoid.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Context Engineering for AI Agents. 4 Failure Modes to Avoid"
+            }
+          },
+          {
+            "id": "28be7d4da2445714",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "The Four Types of Memory Every AI Agent Needs.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "The Four Types of Memory Every AI Agent Needs"
+            }
+          },
+          {
+            "id": "45821ed40cec6df7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Your codebase is NOT ready for AI (here's how to fix it).md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Your codebase is NOT ready for AI (here's how to fix it)"
+            }
+          },
+          {
+            "id": "5e35ff8c7eb76f29",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "What Is Loop Engineering. Building Better AI Agents.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "What Is Loop Engineering. Building Better AI Agents"
+            }
+          },
+          {
+            "id": "df442ae61b6c9daa",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Spec-Driven Development. AI Assisted Coding Explained.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Spec-Driven Development. AI Assisted Coding Explained"
+            }
+          },
+          {
+            "id": "5148ff5f81171f04",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "mattpocock_skills. A complete AI Coding workflow, end-to-end.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "mattpocock_skills. A complete AI Coding workflow, end-to-end"
+            }
+          },
+          {
+            "id": "716db0c56901d4b0",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "RAG vs. CAG. Solving Knowledge Gaps in AI Models.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "RAG vs. CAG. Solving Knowledge Gaps in AI Models"
+            }
+          },
+          {
+            "id": "41616644d352201f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Building AI Agent Systems and Scaling Challenges in Agentic AI.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Building AI Agent Systems and Scaling Challenges in Agentic AI"
+            }
+          },
+          {
+            "id": "b5a0c3e390b81445",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Why AI Agents Need an Operating System.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Why AI Agents Need an Operating System"
+            }
+          },
+          {
+            "id": "27eee3b759641449",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Multi AI Agent Systems. When One AI Brain Isn’t Enough.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Multi AI Agent Systems. When One AI Brain Isn’t Enough"
+            }
+          },
+          {
+            "id": "e54bcd5d37ff0c27",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "The Power of AI Agents and Agentic AI Explained.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "The Power of AI Agents and Agentic AI Explained"
+            }
+          },
+          {
+            "id": "69f1917fb809cf0a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "hat Is Agentic Coding. How AI Agents Modernize Code.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "hat Is Agentic Coding. How AI Agents Modernize Code"
+            }
+          },
+          {
+            "id": "881925f7171cb77e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "RAG's Evolution. From Simple Retrieval to Agentic AI.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "RAG's Evolution. From Simple Retrieval to Agentic AI"
+            }
+          },
+          {
+            "id": "b7314626179071f1",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "LangChain vs LangGraph. A Tale of Two Frameworks.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "LangChain vs LangGraph. A Tale of Two Frameworks"
+            }
+          },
+          {
+            "id": "9148882ea042bc05",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "LangChain vs LangGraph. A Tale of Two Frameworks.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "LangChain vs LangGraph. A Tale of Two Frameworks"
+            }
+          },
+          {
+            "id": "40ea477eea810dbc",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "LangChain vs LangGraph. A Tale of Two Frameworks.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "LangChain vs LangGraph. A Tale of Two Frameworks"
+            }
+          },
+          {
+            "id": "0a552b2926e5d471",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Why Does AI Need Access to the Web.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Why Does AI Need Access to the Web"
+            }
+          },
+          {
+            "id": "36a7fc59b8de854c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "LLM & AI Agent Benchmarks vs Reality. Why AI Applications Break.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "LLM & AI Agent Benchmarks vs Reality. Why AI Applications Break"
+            }
+          }
+        ],
+        "currentTab": 25
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "90cf352620f0f625",
+    "type": "split",
+    "children": [
+      {
+        "id": "2204eef170c72890",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5a825d80025ef1b8",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "e71dce039c03095a",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "tag:#Pureknowledge",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "6dc63c9eb581e73d",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "8a2fc25f997729c9",
+    "type": "split",
+    "children": [
+      {
+        "id": "fc9fd3043faf2dff",
+        "type": "tabs",
+        "dimension": 60.36821705426356,
+        "children": [
+          {
+            "id": "7fb1408ead8bd821",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": true,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "535d233ed4e6a5d3",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Medications/Rosuvastatin.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          },
+          {
+            "id": "7e58a935b79729fb",
+            "type": "leaf",
+            "state": {
+              "type": "footnotes",
+              "state": {
+                "file": "Medications/Rosuvastatin.md"
+              },
+              "icon": "lucide-file-signature",
+              "title": "Footnotes"
+            }
+          },
+          {
+            "id": "40bdbba9f179a6b4",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          },
+          {
+            "id": "92c4621ce25c88a5",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "git-view"
+            }
+          },
+          {
+            "id": "bc7dc5dbf57374d5",
+            "type": "leaf",
+            "state": {
+              "type": "advanced-tables-toolbar",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "advanced-tables-toolbar"
+            }
+          }
+        ],
+        "currentTab": 3
+      },
+      {
+        "id": "5547c85c3246ad0e",
+        "type": "tabs",
+        "dimension": 39.63178294573643,
+        "children": [
+          {
+            "id": "9f12961bce0b3619",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Medications/Rosuvastatin.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "cb6b6d1f947330dd",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "c8404bb43e2fff24",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "horizontal",
+    "width": 477.5,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "obsidian-git:Open Git source control": false,
+      "table-editor-obsidian:Advanced Tables Toolbar": false
+    }
+  },
+  "active": "5a825d80025ef1b8",
+  "lastOpenFiles": [
+    "Why Does AI Need Access to the Web.md",
+    "LLM & AI Agent Benchmarks vs Reality. Why AI Applications Break.md",
+    "LangChain vs LangGraph. A Tale of Two Frameworks.md",
+    "5 AI Myths & The Truth Behind Them. ML, Context, Agents & More.md",
+    "What Is Agentic Coding. How AI Agents Modernize Code.md",
+    "RAG's Evolution. From Simple Retrieval to Agentic AI.md",
+    "hat Is Agentic Coding. How AI Agents Modernize Code.md",
+    "The Power of AI Agents and Agentic AI Explained.md",
+    "Multi AI Agent Systems. When One AI Brain Isn’t Enough.md",
+    "Why AI Agents Need an Operating System.md",
+    "Building AI Agent Systems and Scaling Challenges in Agentic AI.md",
+    "RAG vs. CAG. Solving Knowledge Gaps in AI Models.md",
+    "mattpocock_skills. A complete AI Coding workflow, end-to-end.md",
+    "Spec-Driven Development. AI Assisted Coding Explained.md",
+    "What Is Loop Engineering. Building Better AI Agents.md",
+    "5 Best Practices for Building AI Agent Skills.md",
+    "Agentic AI Frameworks Explained. Workflows, Multi-Agent, & Production.md",
+    "Context Engineering for AI Agents. 4 Failure Modes to Avoid.md",
+    "Guide to Architect Secure AI Agents. Best Practices for Safety.md",
+    "How To De-Slop A Codebase Ruined By AI (with one skill).md",
+    "Skills vs MCP vs RAG vs Memory. What AI Agents Need to Know.md",
+    "The Four Types of Memory Every AI Agent Needs.md",
+    "The Problem with Jev. Can You Trust AI Decisions.md",
+    "What Is Jev. The AI Model That Doesn't Generate Text.md",
+    "Your codebase is NOT ready for AI (here's how to fix it).md",
+    "AI Agents/Generative AI Notes.md",
+    "AI Agents",
+    "_dashboards",
+    "attachments/v5/v5.tbl.0005.png",
+    "attachments/v5/v5.tbl.0004.png",
+    "attachments/v5/v5.tbl.0003.png",
+    "attachments/v5/v5.tbl.0002.png",
+    "attachments/v5/v5.tbl.0001.png",
+    "attachments/v5/v5.fig.0225.jpeg",
+    "attachments/v5/v5.fig.0224.jpeg",
+    "attachments/v5/v5.fig.0223.jpeg",
+    "attachments/v5/v5.fig.0222.jpeg",
+    "attachments/v5/v5.fig.0221.jpeg",
+    "attachments/v5",
+    "attachments/v4",
+    "attachments/v3",
+    "attachments/v2",
+    "attachments",
+    "attachments/v1",
+    "templates",
+    "gaps",
+    "Untitled.canvas"
+  ]
+}

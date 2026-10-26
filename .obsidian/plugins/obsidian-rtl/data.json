@@ -1,0 +1,12 @@
+{
+  "fileDirections": {
+    "temp.md": "rtl",
+    "نقشه راه.md": "rtl"
+  },
+  "defaultDirection": "auto",
+  "rememberPerFile": true,
+  "setNoteTitleDirection": true,
+  "setYamlDirection": false,
+  "preventRTLFrontmatter": false,
+  "statusBar": true
+}
