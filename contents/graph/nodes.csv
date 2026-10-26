@@ -1,0 +1,69 @@
+id,label,type,note
+rag,RAG,concept,rag-vs-cag
+cag,CAG,concept,rag-vs-cag
+kv_cache,KV cache,concept,rag-vs-cag
+vector_db,Vector DB,concept,rag-vs-cag
+retriever,Retriever quality,concept,rag-vs-cag
+context_window,Context window,concept,both
+latency,Latency,metric,both
+freshness,Data freshness,property,rag-vs-cag
+citations,Citations,property,rag-vs-cag
+context_rot,Context rot,problem,context-engineering-failure-modes
+attention_budget,Attention budget,concept,context-engineering-failure-modes
+poisoning,Context poisoning,problem,context-engineering-failure-modes
+distraction,Context distraction,problem,context-engineering-failure-modes
+confusion,Context confusion,problem,context-engineering-failure-modes
+clash,Context clash,problem,context-engineering-failure-modes
+validate,Validate,fix,context-engineering-failure-modes
+compact,Compact,fix,context-engineering-failure-modes
+curate,Curate tools,fix,context-engineering-failure-modes
+prune,Prune,fix,context-engineering-failure-modes
+agent,AI agent,concept,both
+tool_calls,Tool calls,concept,both
+leaderboard,Leaderboard score,concept,benchmarks-vs-reality
+model_eval,Model evaluation,practice,benchmarks-vs-reality
+system_eval,System evaluation,practice,benchmarks-vs-reality
+llm_judge,LLM-as-judge,practice,benchmarks-vs-reality
+human_review,Human experts,practice,benchmarks-vs-reality
+slo,SLOs,practice,benchmarks-vs-reality
+throughput,Throughput,metric,benchmarks-vs-reality
+cost,Cost,metric,benchmarks-vs-reality
+accuracy,Accuracy,metric,both
+step_evals,Per-step agent evals,practice,benchmarks-vs-reality
+contamination,Benchmark contamination,problem,research
+ch1,Ch1 What AI agents are (and are ,chapter,chapter
+v_2j26a5dmCnI,The Power of AI Agents and,video,video-done
+v_OWPRU_Pc4Ng,5 AI Myths & The Truth Beh,video,video-done
+ch2,Ch2 Giving models knowledge,chapter,chapter
+v_HdafI0t3sEY,RAG vs. CAG,video,video-done
+v_JB2P5Gk23VI,RAG's Evolution,video,video-done
+v_IRtSdLX_Obw,Why Does AI Need Access to,video,video-done
+ch3,Ch3 Context engineering and memo,chapter,chapter
+v_BwXremQ_i6I,Context Engineering for AI,video,video-done
+v_X4FVEEegCbk,Skills vs MCP vs RAG vs Me,video,video-done
+v_BacJ6sEhqMo,The Four Types of Memory E,video,video-done
+ch4,Ch4 Agent skills,chapter,chapter
+v_qYNs80FKIVc,5 Best Practices for Build,video,video-done
+ch5,"Ch5 Frameworks, workflows and lo",chapter,chapter
+v_qAF1NjEVHhY,LangChain vs LangGraph,video,video-done
+v_ZVPlLaehjLk,Agentic AI Frameworks Expl,video,video-done
+v_DQBqh6gcx7U,What Is Loop Engineering,video,video-done
+ch6,Ch6 Multi-agent systems and scal,chapter,chapter
+v_kYkZI3oj2W4,Multi AI Agent Systems,video,video-done
+v_fCHe_fOqlYA,Building AI Agent Systems ,video,video-done
+v_IVGjBxqygmI,Why AI Agents Need an Oper,video,video-done
+ch7,Ch7 Evals and reliability,chapter,chapter
+v_nVImVgKpoOY,LLM & AI Agent Benchmarks ,video,video-done
+ch8,Ch8 Secure agent architecture,chapter,chapter
+v_UMYtqHptYvA,Guide to Architect Secure ,video,video-done
+ch9,Ch9 Trusting AI decisions,chapter,chapter
+v_YGgNBcIgI4s,What Is Jev,video,video-done
+v__yO_Q7qo0HQ,The Problem with Jev,video,video-done
+ch10,Ch10 Agentic coding and spec-driv,chapter,chapter
+v_PjrXaC5UsIw,What Is Agentic Coding,video,video-done
+v_mViFYTwWvcM,Spec-Driven Development,video,video-done
+ch11,Ch11 AI-ready codebases,chapter,chapter
+v_uC44zFz7JSM,Your codebase is NOT ready,video,video-done
+v_3MP8D_mdheA,How To De-Slop A Codebase ,video,video-done
+ch12,Ch12 End-to-end AI coding workflo,chapter,chapter
+v_M6mYodf0dJM,mattpocock/skills,video,video-done
