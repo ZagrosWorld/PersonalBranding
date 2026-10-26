@@ -1,0 +1,12 @@
+nodes 68 edges 86
+top betweenness: Ch3 Context engineering and memo 0.44, Context rot 0.31, Context Engineering for AI 0.27, Accuracy 0.21, Ch1 What AI agents are (and are  0.20, Ch2 Giving models knowledge 0.18
+top degree: Ch3 Context engineering and memo 9, Ch5 Frameworks, workflows and lo 8, Ch1 What AI agents are (and are  7, RAG 6, Ch6 Multi-agent systems and scal 6, Ch10 Agentic coding and spec-driv 6
+community 0: Ch6 Multi-agent systems and scal, The Four Types of Memory E, Guide to Architect Secure , Ch8 Secure agent architecture, Multi AI Agent Systems, Skills vs MCP vs RAG vs Me, LangChain vs LangGraph, Why AI Agents Need an Oper, Building AI Agent Systems , What Is Loop Engineering, Agentic AI Frameworks Expl, Ch3 Context engineering and memo, Ch5 Frameworks, workflows and lo
+community 1: Tool calls, Prune, Curate tools, Retriever quality, Context confusion, Context clash, Validate, Context poisoning, Accuracy, Per-step agent evals
+community 2: Attention budget, AI agent, Data freshness, Context window, KV cache, Context rot, CAG, Context distraction, Compact, Context Engineering for AI
+community 3: mattpocock/skills, What Is Agentic Coding, Ch11 AI-ready codebases, Your codebase is NOT ready, Ch4 Agent skills, Spec-Driven Development, 5 Best Practices for Build, Ch10 Agentic coding and spec-driv, Ch12 End-to-end AI coding workflo, How To De-Slop A Codebase 
+community 4: LLM & AI Agent Benchmarks , Ch9 Trusting AI decisions, Ch7 Evals and reliability, What Is Jev, The Problem with Jev, The Power of AI Agents and, Ch1 What AI agents are (and are , 5 AI Myths & The Truth Beh
+community 5: Citations, RAG vs. CAG, Vector DB, RAG's Evolution, RAG, Ch2 Giving models knowledge, Why Does AI Need Access to
+community 6: Human experts, Benchmark contamination, Model evaluation, Leaderboard score, LLM-as-judge
+community 7: SLOs, Latency, Throughput, System evaluation, Cost
+bridges (neighbors span 3+ sources): RAG, CAG, Retriever quality, Context window, AI agent, Tool calls, Leaderboard score
