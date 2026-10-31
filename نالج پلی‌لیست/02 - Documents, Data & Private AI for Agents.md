@@ -82,10 +82,6 @@
   * **LLMs as Teammates**: Modify pipeline scripts on demand (e.g., swapping PostgreSQL to S3), explain code syntax, and inspect failure logs to fix code errors.
   * **Autonomous Agents as Operators**: Agents use the Python SDK as a programmatic control panel to spin up data pipelines, manage dynamic user permissions, retry failed runs, scale engines, and notify Slack or dashboards without human intervention.
 
----
-
-💡 Would you like to explore building an interactive visual diagram or tabular matrix comparing **Traditional RAG vs. Chunkless RAG vs. Content-Aware Storage** architecture trade-offs?
-
 ## Keywords, Connections, Behaviors & Flows
 
 # Comprehensive Synthesis: Documents, Data & Private AI for Agents
@@ -226,7 +222,3 @@
 3. **SDK Script Generation**: The LLM/Agent uses the Python SDK as a programmatic control panel to generate updated SDK code or retry failed execution runs.
 4. **Execution & Engine Scaling**: The agent scales up compute engines if necessary, re-executes the pipeline flow, and validates recovery.
 5. **Status Notification**: The agent posts updates to Slack channels, updates developer dashboards, or chains external API calls.
-
----
-
-📊 Would you like to create an interactive visual dashboard or comparison matrix to evaluate **Chunkless RAG vs. Traditional RAG vs. Agentic Storage** architectures?

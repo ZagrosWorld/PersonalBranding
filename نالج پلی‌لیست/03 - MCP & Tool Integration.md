@@ -108,10 +108,6 @@ Setting up a custom local MCP server requires minimal code using TypeScript:
 4. Register the server with a local AI client (e.g., Claude Code CLI) via `claude mcp add` using `npx tsx main.ts`.
 5. The host automatically discovers the tool at runtime and executes it upon user queries.
 
----
-
-Would you like me to build a structured comparison table or outline a specific implementation diagram based on these concepts?
-
 ## Keywords, Connections, Behaviors & Flows
 
 ### **1. KEYWORDS and Key Terms**
@@ -223,7 +219,3 @@ Would you like me to build a structured comparison table or outline a specific i
 3. **Attach Transport**: Instantiate a `StdioServerTransport` and connect the server instance to standard input/output.
 4. **Register with Host**: Run `claude mcp add weather_example -- npx tsx /path/to/main.ts` to add the server globally to the AI host configuration.
 5. **Runtime Call**: Launch the host assistant (e.g., Claude Code CLI); the host discovers `get_weather` dynamically and invokes the script when prompted by user queries.
-
----
-
-💡 **Next Step**: Would you like me to generate a structured comparison table (e.g., comparing MCP, APIs, CLI, gRPC, and Skills side-by-side) or build a visual diagram of the enterprise Vault authentication architecture?
