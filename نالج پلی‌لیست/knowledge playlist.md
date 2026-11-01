@@ -319,3 +319,10 @@ All 232 videos from the Knowledge playlist, grouped by topic into 22 batches.
 3. [The Four Types of Memory Every AI Agent Needs](https://www.youtube.com/watch?v=BacJ6sEhqMo)
 4. [What Is Loop Engineering. Building Better AI Agents](https://www.youtube.com/watch?v=DQBqh6gcx7U)
 5. [Why Does AI Need Access to the Web?](https://www.youtube.com/watch?v=IRtSdLX_Obw)
+
+## Batch 24: Agentic Engineering & Shipping with AI Agents (4 videos, from Watch Later)
+
+1. [LIVE: Uncle Bob on Software Fundamentals in the Age of AI](https://www.youtube.com/watch?v=zcLPGC-tvgk)
+2. [LIVE: Poteto (creator of pstack) on shipping 1,000's of PR's a month at SpaceX](https://www.youtube.com/watch?v=MN9dGgmLyso)
+3. [Fixing the PR Bottleneck — Matt Pocock, AIHero](https://www.youtube.com/watch?v=LlgiOCmFG_w)
+4. [How I Shipped 2000 PRs Last Month — Trusting AI Agents｜Grok Bot｜Lauren Tan](https://www.youtube.com/watch?v=NjoZoUm85x0)
