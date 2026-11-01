@@ -128,6 +128,57 @@
 
 💡 *Since these sources lay out a complete architectural framework for decision agents, we could map this hybrid banking architecture or DMN decision tree into a visual diagram or a detailed reference report if you'd like to explore the design patterns further!*
 
+### New source: The Problem with Jev. Can You Trust AI Decisions
+
+#### 1. LLMs vs. Jev & The Black-Box Problem
+
+* **Structured Decisions vs. Text Generation**: While Large Language Models (LLMs) generate unstructured text responses, **Jev is designed to produce fast, structured decisions paired with confidence probabilities**.
+* **Workflow Integration**: Structured outputs are **highly beneficial for software workflows** because downstream applications can directly consume structured decisions without needing to parse free-form text.
+* **The Black-Box Opacity**: Unlike LLMs—where prompts, generated text, tool usage, training data, and reasoning chains can be visually inspected and challenged—Jev introduces a **black-box problem** where the internal reasoning behind a decision cannot be easily observed.
+
+---
+
+#### 2. Confidence vs. Proof: The Security Risk of High-Confidence Errors
+
+* **Confidence Metrics Are Not Explanations**: Jev outputs a probability metric indicating model confidence (e.g., a **97% confidence score** to contain a host), but **confidence is not evidence, proof, or an explanation**.
+* **Certainty vs. Reasoning**: High confidence reflects **model certainty based on provided inputs**, but it fails to reveal **why the decision was reached** or what factors were weighed.
+* **Unanswered Security Questions**: High confidence scores leave critical operational questions unanswered, such as whether a decision resulted from matched malware, IP reputation, unusual machine behavior, authorization errors, or data manipulation.
+
+---
+
+#### 3. Attack Surfaces, Data Poisoning & Stealth Manipulation
+
+* **Expanded Attack Surfaces**: Both the input data feeding the AI decision model and the model itself constitute **vulnerable attack surfaces**.
+* **Data Poisoning Vulnerabilities**: Attackers can tamper with system logs, manipulate metadata, poison training data sources, or exploit weaknesses in upstream data workflows.
+* **"Confident Garbage Out"**: When fed corrupted or manipulated inputs, the system produces **"confident garbage out"**—rendering a **flawlessly consistent but incorrect decision** while still reporting high confidence scores.
+* **Stealth Manipulations**: Attackers can execute **subtle behavioral shifts** (e.g., making an agent 1% more likely to approve malicious transactions) rather than outright system disruptions.
+* **Erosion of Critical Oversight**: Over time, operators develop **self-assessed belief** based on past accurate outputs, leading to reduced critical scrutiny and allowing subtle attacks to go completely undetected.
+
+---
+
+#### 4. Observability & Stepwise Decision Refinement
+
+* **Observability Requirements**: Cybersecurity governance requires **observability**, allowing operators to reconstruct events through a verifiable **audit trail** detailing inputs, state changes, rules fired, data consulted, actions taken, and underlying causes.
+* **Breaking Down Black-Box Queries**: To solve black-box opacity, TypeSafe (the company behind Jev) recommends breaking singular black-box questions into **smaller, stepwise decision refinements**.
+* **Built-In Decision Visibility**: Structuring workflows into incremental stages (e.g., evaluating authorization, gathering evidence, calculating risk, and rendering final judgment) embeds **built-in observability into individual sub-decisions**.
+
+---
+
+#### 5. Security Controls & The "Verify, Then Trust" Governance Model
+
+* **"Verify, Then Trust" Philosophy**: AI decision systems must operate under a **"verify, then trust" framework** rather than "trust, then verify".
+* **AI as an Untrusted Component**: System architects must **treat the AI decision system as an untrusted component** and enclose it within surrounding security controls.
+* **Core Safeguards**:
+  * **Input Validation & Independent Signals**: Validate incoming data independently using multiple data sources rather than relying on a single origin.
+  * **Log Auditing & Model Drift Monitoring**: Continuously audit logs to detect **behavioral drift, anomalies, and unauthorized model shifts**.
+  * **Human-in-the-Loop (HITL) for High-Risk Actions**: Maintain human oversight in escalation paths for high-stakes decisions (e.g., blocking accounts, paying invoices, shutting down servers, or approving transactions).
+  * **Shared Observability**: Ensure the AI decision system is never the sole repository of event history and state data.
+
+---
+
+🛡️ Since this video emphasizes the security and auditing controls required for AI decision systems, would you like to outline an architectural evaluation checklist to audit AI decision tools against these observability and verification criteria?
+
+
 ## Keywords, Connections, Behaviors & Flows
 
 ### 1. Keywords & Definitions
@@ -160,6 +211,29 @@
 
 ---
 
+#### Added from: The Problem with Jev. Can You Trust AI Decisions
+
+
+* **Jev**: A specialized approach to AI designed to output **fast, structured decisions paired with numerical confidence probabilities**, optimized for direct integration into automated software workflows.
+* **Large Language Model (LLM)**: An AI technology that generates free-form text responses, providing observable artifacts such as prompts, text outputs, tool usage logs, and training data that can be inspected, challenged, or audited.
+* **Black Box**: A system whose internal decision-making mechanics, data weighting, and reasoning cannot be visually inspected or explained from the outside.
+* **Structured Decision**: A machine-readable output format (e.g., `Contain Host: Yes`) that allows software applications to execute automated tasks without having to parse or interpret unstructured natural language text.
+* **Model Confidence Probability**: A numerical percentage indicating the AI model's internal statistical certainty regarding an output given its inputs; it represents certainty, **not evidence, proof, or an explanation**.
+* **Hallucination / Confidently Wrong**: An instance where an AI model generates completely incorrect, bogus, or inaccurate outputs with high statistical certainty.
+* **Data Poisoning**: An attack vector where malicious actors manipulate, corrupt, or alter logs, metadata, training datasets, or workflow inputs feeding an AI decision model.
+* **"Confident Garbage Out"**: A failure state where an AI decision model receives corrupted or manipulated input and outputs a **flawlessly consistent but completely incorrect decision** while still reporting high confidence scores (e.g., 97%).
+* **Observability**: The architectural capability to reconstruct system events by auditing what inputs arrived, what state changed, what rules fired, what data was consulted, what action was taken, who/what caused it, and why.
+* **Audit Trail**: A verifiable record of system operations, inputs, state changes, and rules used by operators to investigate security alerts, establish accountability, and verify that operations match intent.
+* **Stepwise Decision Refinement**: A system design pattern recommended by TypeSafe that breaks a single opaque query into **smaller, sequential sub-questions**, embedding built-in observability into each stage of the decision.
+* **"Verify, Then Trust"**: A core cybersecurity governance philosophy asserting that AI decision models must be treated as **untrusted components** whose outputs must be validated before being trusted, rather than blindly trusting initial confidence numbers.
+* **Zero Trust**: A cybersecurity mindset wherein no internal component, user, or AI decision engine is trusted by default without continuous verification and surrounding security controls.
+* **Untrusted Component**: A software element (such as an AI decision engine) that is presumed vulnerable or unverified, requiring surrounding security controls, input validation, and independent signals.
+* **Stealth Manipulation / Behavioral Drift**: Subtle attacks or model shifts where an adversary alters decision accuracy by small margins (e.g., making the model 1% more likely to approve malicious activity), evading routine detection while exploiting operator reliance.
+* **Self-Assessed Belief / Automation Bias**: A human operator's psychological reliance on an AI system built up through past accurate outputs, leading to reduced critical scrutiny over time.
+
+---
+
+
 ### 2. Connections Between Topics & Videos
 
 * **Complementary Multi-Method Automation (Rules + ML + LLMs + Humans)**:
@@ -179,6 +253,23 @@
   * *Connection*: Because agents dynamically alter their operational scope and tool selection, static IT consent checkboxes are insufficient. Maintaining safety requires **Agentic Consent** (granular, time-restrained, transaction-based permissions with JIT prompting) coupled with **XAI's three pillars** (prediction accuracy, traceability, decision understanding) to ensure automated decisions pass regulatory scrutiny and uphold system integrity.
 
 ---
+
+#### Added from: The Problem with Jev. Can You Trust AI Decisions
+
+
+* **Jev vs. LLMs (Text Generation vs. Structured Decisions)**:
+  * While LLMs generate unstructured text (requiring parsing) but expose inspectable artifacts (prompts, tool logs, chains of evidence), Jev outputs structured decisions with confidence probabilities ideal for software workflows, but introduces black-box opacity because the reasoning behind the decision cannot be directly inspected.
+* **Confidence Metrics vs. Explanation & Proof**:
+  * High confidence (e.g., 97%) reflects model certainty based on provided inputs, but does **not** supply evidence, proof, or an explanation of *why* a decision was made (e.g., whether it matched known malware, IP reputation, unusual behavior, machine sensitivity, authorization errors, or data manipulation).
+* **Cybersecurity, Zero Trust, and Data Poisoning**:
+  * In traditional cybersecurity systems, compromised controls produce logs, events, and indicators of compromise (IOCs). With black-box decision engines like Jev, poisoned inputs or manipulated workflows produce "confident garbage out", exploiting operator self-assessed belief where human critical scrutiny decreases over time.
+* **TypeSafe's Stepwise Refinement & Built-In Observability**:
+  * TypeSafe (the creator of Jev) connects workflow engineering to system observability by decomposing monolithic queries into sequential sub-decisions. This builds a verifiable step-by-step audit trail for each stage rather than treating the entire operation as a single black box.
+* **Treating AI as an Untrusted Component (HITL & Security Controls)**:
+  * Safe deployment requires treating the AI as an **untrusted component** enclosed within surrounding security controls—such as input validation from independent signals, log auditing, model drift monitoring, and Human-in-the-Loop (HITL) escalation for high-risk actions (e.g., blocking accounts, paying invoices, shutting down servers, or approving transactions).
+
+---
+
 
 ### 3. Behaviors of Agents, Systems, & People
 
@@ -200,6 +291,34 @@
   * **Managing Dynamic Consent**: Delegate permissions via time-restrained, transaction-based access policies while retaining the ability to revoke consent at any time.
 
 ---
+
+#### Added from: The Problem with Jev. Can You Trust AI Decisions
+
+
+* **Behaviors of Jev / AI Decision Engines**:
+  * Deliver fast, structured decisions paired with numerical confidence probabilities (e.g., `Yes 97%`) for direct execution in software workflows.
+  * Operate as **opaque black boxes** that conceal internal reasoning, tool usage, and data weighting.
+  * Output **"confident garbage out"** when fed corrupted, manipulated, or poisoned inputs while maintaining high statistical confidence scores.
+  * Exhibit **stealth behavioral drift**, where subtle accuracy changes (e.g., 1% higher approval of malicious targets) evade routine detection.
+* **Behaviors of LLMs**:
+  * Generate free-form, multi-word text responses that require interpretation by downstream applications.
+  * Provide observable chains of evidence, tool usage logs, and prompt history that can be inspected, challenged, or evaluated by secondary LLMs.
+  * May hallucinate or output confidently wrong text, but leave inspectable artifacts for auditability.
+* **Behaviors of Attackers & Malicious Actors**:
+  * Target both the input data feeds and the AI decision model itself as primary attack surfaces.
+  * Manipulate system logs, alter metadata, poison training datasets, or exploit workflow vulnerabilities feeding the AI model.
+  * Execute subtle, targeted behavioral modifications rather than obvious disruptions to quietly bypass security controls.
+* **Behaviors of Human Operators & Security Professionals**:
+  * **Vulnerable Behavior (Automation Bias)**: Develop **self-assessed belief**, becoming less critical of AI outputs over time due to repeated past accurate outputs.
+  * **Required Security Behaviors**:
+    * Adhere strictly to a **"verify, then trust"** framework rather than "trust, then verify".
+    * Treat the AI decision engine as an **untrusted component** enclosed within surrounding security controls.
+    * Maintain **Human-in-the-Loop (HITL)** oversight for high-risk, high-impact operational actions (e.g., blocking accounts, paying invoices, server shutdowns, transaction approvals).
+    * Require independent verification, audit logs, and multi-source input signals rather than relying on a single AI source.
+    * Continually evaluate critical questions: **"Can I know when it makes the wrong decision?"**, **"Can I tell whether somebody caused it to make the wrong decision?"**, and **"How do I know what it decided?"**.
+
+---
+
 
 ### 4. Step-by-Step Flows & Processes
 
@@ -272,3 +391,33 @@
 ---
 
 💡 *Since these sources detail end-to-end framework designs for enterprise AI, would you like to explore converting this hybrid loan fulfillment architecture or DMN decision workflow into a formatted slide deck or visual chart?*
+
+#### Added from: The Problem with Jev. Can You Trust AI Decisions
+
+
+##### A. The Black-Box Data Poisoning & "Confident Garbage" Flow
+1. **Attacker Manipulation**: An attacker alters system logs, manipulates metadata, poisons training datasets, or exploits weaknesses in upstream workflow feeds.
+2. **Ingestion of Corrupted Input**: The Jev AI decision engine receives corrupted or manipulated input data.
+3. **Black-Box Evaluation**: The model processes the input through opaque internal mechanics without exposing its reasoning or data weighting.
+4. **Confident Garbage Output**: The system outputs a structured decision (e.g., `Contain Host: Yes`) accompanied by a high statistical confidence score (e.g., 97%) despite the conclusion being false.
+5. **Uncritical Execution**: Blinded by the high confidence metric and past system reliability, operators accept the decision without verifying underlying evidence.
+
+##### B. TypeSafe's Stepwise Decision Refinement Flow (Built-In Observability)
+1. **Security Alert Intake**: An alert or operational event enters the system.
+2. **Sub-Decision 1 (Authorization Evaluation)**: The system evaluates whether the specific activity was authorized or unauthorized.
+3. **Sub-Decision 2 (Evidence Gathering)**: The system identifies and logs specific supporting evidence items (e.g., malware hash match, IP reputation, behavioral anomaly).
+4. **Sub-Decision 3 (Risk Calculation)**: The model performs an explicit risk calculation weighing machine sensitivity and threat severity.
+5. **Final Decision Rendering**: The individual sub-decisions are aggregated to render the final structured action, creating an observable step-by-step audit trail.
+
+##### C. "Verify, Then Trust" Security Control Framework Process
+1. **Multi-Source Input Validation**: Collect and validate data across **independent, multi-source signals** before passing it to the AI decision engine.
+2. **AI Decision Execution**: The AI engine generates a structured decision prediction within bounded controls.
+3. **Continuous Audit & Drift Monitoring**: System logs are continuously audited to detect **model behavioral drift, anomalies, and uncharacteristic accuracy shifts**.
+4. **Risk-Based Escalation Routing**:
+   * *Low-Risk Actions*: Routine decisions execute automatically within structured workflows.
+   * *High-Risk Actions*: Actions with significant operational consequences (e.g., blocking accounts, paying invoices, server shutdowns, transaction approvals) route to **Human-in-the-Loop (HITL)** escalation queues.
+5. **Independent Human Verification**: Human operators verify decision reasoning against observable audit trails and independent signals before authorizing final execution.
+
+---
+
+💡 *Since these observability and verification patterns are central to secure AI deployment, would you like to build an architectural security checklist or a tailored evaluation report for auditing decision agents against these controls?*

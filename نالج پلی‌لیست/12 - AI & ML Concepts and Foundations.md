@@ -153,6 +153,70 @@
   * **Wisdom, Judgment & Human Roles**: AI lacks genuine common sense, deep emotional experience, self-awareness, and ethical judgment.
 * **Human vs. AI Division of Labor**: Humans must own **"What" to do and "Why" to do it** (macro goals, purpose, strategy, ethics), while AI handles **"How" to execute it** (micro goals, task automation, process optimization).
 
+### New source: What Is Jev. The AI Model That Doesn't Generate Text
+
+#### 1. Architectural Foundations: System 1 vs. System 2 AI
+
+* **Cognitive Science Alignment**: Borrowing concepts from Daniel Kahneman’s *Thinking, Fast and Slow*, AI architectures can be categorized into **System 1 (fast, automatic judgment)** and **System 2 (slow, deliberate reasoning)**.
+* **System 1 Capabilities**: Represents rapid, intuitive decisions without step-by-step computation (e.g., instantly knowing \\(2 \times 2 = 4\\)).
+* **System 2 Capabilities**: Involves deliberate calculations and explicit problem-solving (e.g., multiplying \\(17 \times 24 = 408\\)).
+* **Reasoning Models as System 2**: Traditional Large Language Models (LLMs) generate output token-by-token in a forward pass, while reasoning models expose their **explicit chain of thought**, acting as the closest equivalent to System 2 cognitive processing.
+* **The System 1 Gap in Software**: Most automated software decisions (such as email sorting or urgency classification) do not require deep reasoning, but rather **fast, low-cost judgment calls**.
+
+---
+
+#### 2. Core Mechanics & Capabilities of Jev
+
+* **Non-Text Generation**: Developed by startup **TypeSafe**, **Jev is a System 1 AI model that does not generate text**.
+* **List-Based Selection & Probabilities**: Instead of writing text, Jev answers input queries by **selecting from predefined choices and returning calibrated probability scores** for each option.
+* **Dual Inputs (State & Questions)**:
+  * **State**: Ingests the underlying context or data requiring a decision (e.g., support email body, customer transaction history).
+  * **Questions**: Ingests structured evaluation criteria across three distinct question types.
+* **Three Supported Question Types**:
+  1. **Bool (Null/Boolean)**: Evaluates binary Yes/No classification tasks (e.g., "Is this a refund request?").
+  2. **Choice**: Selects a single option from a **strict, predefined list of candidate choices** (e.g., routing to Billing, Technical Support, or Sales).
+  3. **Score**: Assigns a rating along an ordinal scale (e.g., evaluating urgency from low to critical).
+* **Single-Pass Parallel Execution**: Unlike LLMs that iteratively generate structured JSON token-by-token, Jev evaluates all questions in a **single forward pass**, returning all probability answers simultaneously.
+* **Speed and Cost Efficiency**: By bypassing autoregressive text generation, Jev is significantly **faster and cheaper to execute** than traditional LLMs for classification workloads.
+
+---
+
+#### 3. Training Paradigms & Model Calibration
+
+* **Limitations of Standard LLM Confidence**: Standard LLMs cannot reliably communicate how sure they are of an answer; asking an LLM to state its confidence yields self-reported numbers that do not reflect true statistical probability.
+* **Flaws of Post-Training Paradigms**:
+  * **Reinforcement Learning from Human Feedback (RLHF)**: Human raters prefer confident-sounding answers, causing models to **learn sycophancy and sound confident even when incorrect**.
+  * **Reinforcement Learning with Verifiable Rewards (RLVR)**: Rewards models purely on final answer correctness (e.g., math or unit tests) without calibrating confidence, resulting in **slow and expensive reasoning traces**.
+* **RLCD (Reinforcement Learning for Calibrated Decisions)**: Jev is trained using **RLCD**, rewarding the model specifically when its predicted probabilities match actual historical accuracy.
+* **Statistical Calibration Defined**: A well-calibrated model exhibits a linear relationship where an **\\(80\%\\) assigned probability proves correct exactly \\(80\%\\) of the time**.
+
+---
+
+#### 4. Enterprise Integration & Hybrid Workflows
+
+* **Programmatic Decision Thresholds**: Calibrated probabilities enable software engineers to write explicit conditional thresholds into codebase logic based on risk tolerance:
+  * **High Confidence (e.g., \\(> 0.9\\))**: Automatically routes tasks directly to automated processing queues (e.g., executing a refund).
+  * **Uncertainty Band (e.g., \\(0.1\text{--}0.9\\))**: Triggers a **human-in-the-loop review** when the model is uncertain.
+  * **Low Confidence (e.g., \\(< 0.1\\))**: Dismisses or rejects the request automatically.
+* **Cost of Error Adjustment**: The threshold level can be dynamically raised for high-risk, expensive operations to force human oversight.
+* **AI Guardrail Applications**: Jev can operate as a high-speed security guardrail, evaluating incoming and outgoing chatbot messages to detect **jailbreak attempts**.
+* **Complementary System 1 & System 2 Workflows**: Jev is designed to work alongside LLMs in a multi-stage pipeline:
+  1. **Jev (System 1)**: Quickly classifies and routes incoming data.
+  2. **LLM (System 2)**: Generates detailed, nuanced text responses only when deep synthesis is required.
+  3. **Jev (System 1)**: Evaluates incoming customer replies for follow-up actions.
+
+---
+
+#### 5. Known Limitations & Jevons Paradox
+
+* **Current Technical Limits**:
+  * **Modality Restriction**: Ingests text inputs only.
+  * **Mathematical Constraints**: Poor at arithmetic, mathematical reasoning, and counting tasks.
+  * **Adversarial Vulnerability**: Susceptible to indirect prompt injections hidden inside raw state data.
+* **Jevons Paradox Etymology**: Named after 19th-century economist **William Stanley Jevons**, who observed in 1865 that improving steam engine efficiency increased overall coal consumption.
+* **Future Deployment Implication**: Making judgment calls super fast and cheap may trigger **Jevons Paradox in AI**, driving developers to deploy System 1 decision models at scale across every database row and system log line.
+
+
 ## Keywords, Connections, Behaviors & Flows
 
 ### 1. Keywords & Definitions
@@ -245,6 +309,29 @@
 
 ---
 
+#### Added from: What Is Jev. The AI Model That Doesn't Generate Text
+
+
+* **Jev**: A **System 1 AI model developed by startup TypeSafe that does not write or generate text**, but instead answers queries by selecting options from a list and returning calibrated probability scores.
+* **System 1 Thinking**: A mode of human cognition described by Daniel Kahneman in *Thinking, Fast and Slow* that is **fast, automatic, and intuitive**, such as instantly knowing \\(2 \times 2 = 4\\).
+* **System 2 Thinking**: A human cognition mode that is **slow, deliberate, and step-by-step**, such as working out \\(17 \times 24 = 408\\).
+* **Reasoning Model**: An AI model that explicitly writes out its **chain of thought**, representing the closest current AI equivalent to **System 2 cognitive processing**.
+* **State**: The contextual data provided as input to Jev concerning a decision, such as a **customer support email body or recent transaction history**.
+* **Questions**: Evaluation criteria passed as input into Jev across **three distinct question types**.
+* **Bool (Null)**: A Jev question type evaluating **binary Yes/No classification decisions** (e.g., determining if an email is a refund request).
+* **Choice**: A Jev question type where the model selects an option from a **strict, predefined candidate list** (e.g., routing to Billing, Technical Support, or Sales).
+* **Score**: A Jev question type assigning a rating along an **ordinal scale** (e.g., evaluating urgency from low to critical).
+* **RLHF (Reinforcement Learning from Human Feedback)**: A post-training technique where human raters score outputs to train a reward model; a side effect is that models learn to **sound overly confident even when wrong**.
+* **RLVR (Reinforcement Learning with Verifiable Rewards)**: An automated post-training technique scoring objective outcomes (e.g., math problems or unit tests); it does not reward models for calibrating confidence and leads to **slow, expensive chain-of-thought processing**.
+* **RLCD (Reinforcement Learning for Calibrated Decisions)**: The training technique used for Jev where the model is **rewarded when its output probabilities accurately match real-world correctness**.
+* **Statistical Calibration**: A model property where an **\\(80\%\\) assigned probability proves correct approximately \\(80\%\\) of the time**.
+* **Probability Threshold**: A numerical cutoff used in code to route decisions automatically or trigger **human-in-the-loop intervention** based on calibrated probabilities.
+* **Guardrail**: An AI security or filtering layer placed around systems (e.g., checking incoming and outgoing chatbot messages for **jailbreak attempts**).
+* **Jevons Paradox**: An economic principle formulated by William Stanley Jevons in 1865 showing that **increasing resource efficiency increases overall consumption**; in AI, making judgment calls fast and cheap may drive massive model deployment across every database row and system log line.
+
+---
+
+
 ### 2. Connections Between Topics & Between Videos
 
 ```
@@ -297,6 +384,19 @@
 
 ---
 
+#### Added from: What Is Jev. The AI Model That Doesn't Generate Text
+
+
+* **System 1 vs. System 2 Cognitive Alignment**: **System 1 (fast, automatic judgment)** aligns with Jev's instant probability scoring, whereas **System 2 (slow, deliberate reasoning)** aligns with LLM autoregressive text generation and reasoning model chains of thought.
+* **Jev vs. Standard LLMs for Software Automation**: Traditional LLMs generate outputs token-by-token in JSON format, which is **slow, expensive, and lacks reliable confidence probabilities**. In contrast, Jev evaluates all questions in a **single forward pass without generating text**, returning fast, cheap, and statistically calibrated probabilities.
+* **Training Paradigms (RLHF/RLVR vs. RLCD)**: RLHF relies on human preference ratings, which unintentionally teaches models **sycophancy and misplaced confidence**. RLVR relies on automatic verification of final answers, creating **slow reasoning models that do not calibrate confidence**. RLCD directly rewards models when their **predicted probabilities match actual accuracy rates**, producing calibrated decision models.
+* **Hybrid System 1 & System 2 Workflows**: Rather than replacing LLMs, Jev works alongside them in a multi-stage pipeline. **Jev (System 1)** rapidly classifies incoming support emails; **an LLM (System 2)** generates detailed customer replies only when deep thought is needed; and **Jev (System 1)** classifies incoming customer follow-ups.
+* **Probability Calibration & Risk Management**: Calibrated probabilities allow software engineers to tie decision thresholds to operational risk. The higher the **cost of an automated error**, the higher the **probability threshold** required before allowing fully automated execution.
+* **Jevons Paradox & Enterprise AI Scaling**: Named after William Stanley Jevons' 1865 observation about steam engine efficiency and coal consumption, making AI judgment calls fast and cheap may cause developers to **deploy System 1 models across every row of a database or line of a system log**.
+
+---
+
+
 ### 3. System, Agent & Human Behaviors
 
 #### A. AI Agent & System Operational Behaviors
@@ -322,6 +422,30 @@
 * **Eliminate Reckless Technical Debt**: Establish explicit data governance, model version control, continuous evaluation metrics, rollback capabilities, and red-teaming procedures prior to deployment.
 
 ---
+
+#### Added from: What Is Jev. The AI Model That Doesn't Generate Text
+
+
+##### A. AI System & Jev Behaviors
+* **Evaluates Dual Inputs Simultaneously**: Accepts a state (context data) and structured evaluation questions within a single request.
+* **Executes Single Forward Pass**: Answers all input questions in a single forward pass without generating text, returning probabilities for all questions simultaneously.
+* **Restricts Choice Outputs**: Restricts candidate selections for choice questions strictly to the options provided in the input list.
+* **Exhibits Poor Math & Counting Skills**: Performs poorly at arithmetic, counting, or mathematical reasoning tasks.
+* **Vulnerable to Indirect Prompt Injection**: Can be tricked or manipulated by malicious instructions hidden inside raw input state data.
+
+##### B. Traditional LLM & Reasoning System Behaviors
+* **Generates Autoregressively**: Standard chatbots generate responses token-by-token in a forward pass.
+* **Exhibits Overconfidence via RLHF**: Traditional LLMs learn to sound confident even when wrong because human raters favor confident responses during RLHF training.
+* **Outputs Uncalibrated Probabilities**: Standard LLMs cannot reliably report their confidence level, as self-reported confidence scores do not match real probabilities.
+
+##### C. Human Rater & Developer Behaviors
+* **Human Raters Prefer Confident Output**: Human raters scoring outputs in RLHF favor confident-sounding answers, inadvertently driving sycophantic model behavior.
+* **Developers Implement Threshold Logic**: Developers write code using calibrated probability thresholds to automatically route high-confidence tasks, escalate uncertain cases to human reviews, or reject low-confidence requests.
+* **Developers Adjust Thresholds to Risk**: Developers raise probability thresholds for high-risk, expensive operations to enforce human oversight.
+* **Human-in-the-Loop Interventions**: Human operators step in to evaluate requests when Jev's output falls into the uncertainty probability band (e.g., between 0.1 and 0.9).
+
+---
+
 
 ### 4. Step-by-Step Flows & Processes
 
@@ -417,3 +541,30 @@
 4. **Testing**: Perform multi-needle evaluations, penetration testing, and red-teaming.
 5. **Deployment**: Roll out models into production with automated logging and monitoring infrastructure.
 6. **Evaluation & Feedback**: Monitor real-world model performance and drift, feeding findings back into updated requirements.
+
+#### Added from: What Is Jev. The AI Model That Doesn't Generate Text
+
+
+##### A. Jev Decision Processing Flow
+1. **Input Assembly**: Package the **state data** (e.g., support email body and recent customer charges) together with **evaluation questions** (Bool/Null, Choice, Score).
+2. **Single Request Submission**: Pass the state and all questions into Jev in a single request.
+3. **Parallel Probability Generation**: Jev evaluates all questions in a single forward pass without generating text tokens.
+4. **Output Delivery**: Return calibrated probability scores for binary choices, candidate lists, and ordinal scales.
+
+##### B. Calibrated Threshold Code Routing Process
+1. **Receive Probabilities**: System code ingests Jev's calibrated output probability score for a given task.
+2. **Evaluate High-Confidence Branch (e.g., \\(> 0.9\\))**: If the probability exceeds the high threshold, automatically execute the task (e.g., send directly to the refund queue).
+3. **Evaluate Uncertainty Branch (e.g., \\(0.1\text{--}0.9\\))**: If the probability falls within the uncertainty range, trigger a **human-in-the-loop review**.
+4. **Evaluate Low-Confidence Branch (e.g., \\(< 0.1\\))**: If the probability falls below the low threshold, dismiss or reject the request.
+
+##### C. Hybrid System 1 / System 2 Email Processing Pipeline
+1. **System 1 Triage (Jev)**: Ingest incoming customer support email; rapidly classify query type, target team, and urgency.
+2. **Automated Routing or Escalation**: Route straightforward cases automatically or trigger human review based on probability thresholds.
+3. **System 2 Response Generation (LLM)**: Pass complex cases requiring deep synthesis to an LLM to craft a detailed response.
+4. **System 1 Follow-Up Classification (Jev)**: Classify incoming customer replies to determine if further action is required.
+
+##### D. RLCD Model Training Process
+1. **Model Query Execution**: Present the model with state context and evaluation questions.
+2. **Probability Output**: Model outputs probability scores for each candidate option.
+3. **Outcome Verification**: Evaluate whether predicted probabilities match real-world correctness across historical datasets.
+4. **Calibration Reward Application**: Reward the model specifically when its predicted probabilities align linearly with actual accuracy rates (e.g., an 80% probability prediction proves correct 80% of the time).

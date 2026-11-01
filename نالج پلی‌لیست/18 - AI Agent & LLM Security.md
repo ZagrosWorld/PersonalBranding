@@ -89,6 +89,52 @@
 * **Governance Pillars & Essential Safeguards**: Governance relies on **Lifecycle Governance**, **Risk & Regulation**, and **Monitoring & Evaluation**. Essential controls include enforcing the **least privilege union** between user and agent permissions, maintaining **Human-in-the-Loop oversight**, implementing **emergency kill switches** and **activity throttling**, and maintaining **immutable audit logs**.
 * **Governance & Security Interdependence**: **"Governance without security is fragile; security without governance is blind"**.
 
+### New source: Guide to Architect Secure AI Agents. Best Practices for Safety
+
+#### **1. Definition of Autonomous AI Agents & The Architectural Paradigm Shift**
+* **Core Agent Definition**: **Autonomous AI agents** are defined as **models using tools in a loop**. They perceive context, reason over complex goals and constraints, and execute actions via external tools and services **autonomously without human intervention**.
+* **Determinism vs. Probabilistic Systems**: System engineering is shifting from **deterministic logic** (where identical inputs strictly yield identical outputs) to **probabilistic systems** driven by statistical probabilities, where **identical inputs can produce dynamic, varying outcomes**.
+* **Static to Adaptive Environments**: Applications are evolving from static execution to **adaptive environments** that continuously learn and modify their behavior based on ongoing interactions and **human feedback**.
+* **Code-First to Evaluation-First Mindset**: Software design is transitioning from a **code-first mindset** (writing static implementation recipes) to an **evaluation-first mindset**, where the primary metric is the **continuous measurement of business outcomes** rather than underlying implementation details [4–5].
+
+---
+
+#### **2. Development Lifecycle & DevSecOps Integration**
+* **Structured Agent Development Lifecycle**: Building and managing enterprise agents requires a structured lifecycle divided into **build phases** (planning, coding, testing) and **management phases** (debugging, deploying, monitoring, and returning to planning) [5–6].
+* **DevSecOps Implementation**: Security cannot be bolted on after deployment; it must be embedded across the entire lifecycle via **DevSecOps**, inserting security controls at the **beginning, middle, and end** of development [6–7, 12–13, 22].
+* **Governance and Compliance Requirement**: Enterprise agents require **explicit operational boundaries**, **observable decision traces**, and continuous auditing to maintain **organizational policy and regulatory compliance**.
+
+---
+
+#### **3. Primary Security Threat Vectors**
+* **Expanded Attack Surface**: Integrating AI models and communication protocols—specifically the **Model Context Protocol (MCP)** used for tool and service integration—substantially **expands the enterprise attack surface** [7–8].
+* **Prompt Injection**: Recognized as the **#1 security threat to LLMs**, where attackers inject malicious commands to hijack remote control of the system.
+* **Excessive Agency & Privilege Escalation**: Occurs when agents possess **excessive permissions or unconstrained tools**, or when agents unauthorizedly **escalate their own privileges** beyond design intent [8–9].
+* **Data Leakage & Attack Amplification**: Insecure agents risk **leaking sensitive enterprise data**. Because agents execute actions autonomously at high speeds, a compromised agent acts as an **attack amplifier**, rapidly executing damaging actions before defenders can intervene.
+* **Model & Configuration Drift**: Unchecked agents can alter system parameters or suffer **model and configuration drift**, causing system behavior to degrade or fall out of compliance over time [10, 22–23].
+
+---
+
+#### **4. System Controls & Core Design Principles**
+* **System Controls & Sandboxing**: Agents must operate under **tight constraints**, explicit boundaries, and isolated **sandboxes** to contain potential exploitation damage [10–11].
+* **Access Control Frameworks**: Security architecture must enforce **Role-Based Access Control (RBAC)** alongside **Risk-Based Access Control**, dynamically scaling granted permissions to the **specific risk level of the target action** [10–11].
+* **Principle of Least Privilege**: Agents and users must only be granted the **absolute minimum access necessary to perform a task**, with permissions **revoked immediately once the task concludes** [14–15].
+* **Acceptable Agency & Security by Design**: System architects must define **acceptable agency boundaries**, evaluate **downstream tool risks**, build **security by design**, align agent behavior with business **KPIs**, and maintain a mandatory **human-in-the-loop for critical oversight** [12–15].
+
+---
+
+#### **5. Security Architecture Framework**
+* **Identity and Access Management (IAM) for Non-Human Identities**:
+  * Agents must be treated as **non-human identities**, assigned **unique, non-shared credentials** to ensure full operational auditability and traceability [15–16].
+  * Architecture must enforce **Just-In-Time (JIT) access**, granting **time-bound credentials** that expire automatically after a set duration or task completion [16–17].
+* **Data & Model Security via AI Firewalls**:
+  * **Ingress Protection**: User prompts must pass through an **AI firewall, proxy, or gateway** that enforces policies and filters out **prompt injections** before reaching the core LLM.
+  * **Egress & MCP Protection**: Agent calls to external tools via **MCP** must route through the AI firewall to perform **Data Loss Prevention (DLP)** scanning and intercept unauthorized outbound payloads.
+* **Threat Detection, Monitoring & Proactive Threat Hunting**:
+  * Systems require **real-time monitoring and automated alarms** to detect anomalous access spikes, excessive data downloads, or unauthorized parameter changes.
+  * Security teams must conduct **proactive threat hunting** by testing security hypotheses and regularly auditing **configuration drift, model drift, and access patterns** [21–23].
+
+
 ## Keywords, Connections, Behaviors & Flows
 
 ### 1. Keywords & Short Definitions
@@ -124,6 +170,34 @@
 
 ---
 
+#### Added from: Guide to Architect Secure AI Agents. Best Practices for Safety
+
+
+* **Autonomous AI Agent**: **A model using tools in a loop** that perceives context, reasons over goals and constraints, and takes actions through tools and services **autonomously without human intervention**.
+* **Probabilistic System**: A system based on **probabilities and statistics** that makes dynamic decisions where **identical inputs can yield different outputs** across executions [3–4].
+* **Evaluation-First Mindset**: A software paradigm shift away from a "code-first" implementation mindset toward **focusing on the continuous measurement of business outcomes** [4–5].
+* **Agent Development Lifecycle**: A structured process divided into **build phases** (planning, coding, testing) and **management phases** (debugging, deploying, monitoring, and returning to planning) [5–6].
+* **DevSecOps**: Integrating security into both development and operations by **inserting security controls at the beginning, middle, and end** of the development lifecycle [6–7, 22].
+* **Model Context Protocol (MCP)**: An open protocol enabling AI agents to **communicate, interoperate, and execute actions** across external tools and services.
+* **Prompt Injection**: Recognized as the **#1 attack type against LLMs**, occurring when an attacker **injects malicious commands to remotely hijack system control**.
+* **Excessive Agency / Excessive Access**: A vulnerability state where an agent possesses **more access, control, or capabilities than it strictly needs** to complete its task.
+* **Privilege Escalation**: An unauthorized action where an agent takes it upon itself to **elevate its own permissions beyond its intended scope** [8–9].
+* **Attack Amplifier**: A high-risk condition where a compromised autonomous agent **operates at light speed to compound malicious or damaging actions** beyond human control [9–10].
+* **Sandboxing**: Isolating an agent's operational execution environment so that **unintended actions or exploits cannot cause broader system damage**.
+* **Role-Based Access Control (RBAC)**: Assigning explicit, defined roles and permissions to agents to **constrain their actions to authorized scopes**.
+* **Risk-Based Access Control**: Calibrating granted system access based on the **specific level of risk associated with the target action**.
+* **Acceptable Agency**: Establishing explicit design boundaries defining **what actions an agent is permitted to perform versus forbidden from doing**.
+* **Principle of Least Privilege**: Restricting a person, system, or agent to **only the minimum access necessary to perform a job**, and **revoking access immediately when no longer needed**.
+* **Non-Human Identity**: Treating an AI agent as an individual entity requiring **its own unique, unshared credentials and logins** for complete operational traceability [15–16].
+* **Just-In-Time (JIT) Access**: Provisioning agents with **temporary, time-bound access permissions** that automatically expire after task completion or a set timeframe [16–17].
+* **AI Firewall / Proxy / Gateway**: An architectural proxy placed in front of LLMs and MCP communication paths to **examine policy, block prompt injections, and enforce Data Loss Prevention (DLP)** [18–19].
+* **Data Loss Prevention (DLP)**: Intercepting and inspecting outbound tool requests and model outputs to **prevent sensitive data leakage**.
+* **Threat Hunting**: Proactively imagining threat hypotheses and **actively searching logs to verify whether hidden attacks are occurring**.
+* **Configuration Drift & Model Drift**: Unintended changes over time where **system configuration parameters shift or AI model behaviors degrade** [22–23].
+
+---
+
+
 ### 2. Connections Between Topics and Videos
 
 * **From Static LLM Vulnerabilities to Autonomous Agent Risk Amplification**:
@@ -146,6 +220,25 @@
   * **"Governance without security is fragile; security without governance is blind"**—illustrating that system lockdown and policy enforcement must operate as an integrated whole.
 
 ---
+
+#### Added from: Guide to Architect Secure AI Agents. Best Practices for Safety
+
+
+* **Connecting Probabilistic Nature to Attack Amplification**:
+  * Shifting from deterministic logic to **probabilistic systems** means agents make dynamic decisions that vary even under identical inputs [3–4]. 
+  * Because agents run **autonomously in high-speed loops**, unconstrained probabilistic reasoning creates risks of **excessive agency** and **privilege escalation** [1, 8–9]. If hijacked via **prompt injection**, the agent becomes an **attack amplifier** executing rapid, unauthorized changes [9–10].
+* **Connecting DevSecOps to Security by Design**:
+  * Bolting security on after deployment is ineffective; security must be built in from the start (**Security by Design**) [12–13].
+  * Integrating security across the **Agent Development Lifecycle** (DevSecOps) ensures that security controls span both **build phases** (planning, coding, testing) and **management phases** (debugging, deploying, monitoring) [5–7, 22].
+* **Connecting MCP Protocol Exposure to Ingress/Egress AI Firewalls**:
+  * Integrating external tools via the **Model Context Protocol (MCP)** expands the organization's **attack surface**.
+  * Deploying an **AI Firewall / Proxy** addresses this threat at two boundaries: **ingress protection** (filtering user inputs for prompt injections before hitting the LLM) and **egress protection** (enforcing **Data Loss Prevention** on outbound MCP tool calls) [18–19].
+* **Connecting Non-Human Identities, Least Privilege, and Auditability**:
+  * Assigning agents **unique non-human identities** with unshared credentials allows systems to enforce **Just-In-Time (JIT) access** and **Role-Based Access Control (RBAC)** [15–17].
+  * Restricting permissions under the **principle of least privilege** ensures that every agent decision produces **observable traces**, establishing full governance, traceability, and regulatory compliance auditing [2, 14, 16–17].
+
+---
+
 
 ### 3. System, Agent & Human Behaviors
 
@@ -178,6 +271,47 @@
 * **Workspace Workstation Isolation**: Refrain from running unisolated self-hosted agents (like OpenClaw) on personal or enterprise workstations with administrative privileges or unencrypted credential stores [125–127].
 
 ---
+
+#### Added from: Guide to Architect Secure AI Agents. Best Practices for Safety
+
+
+##### **A. AI Agents (Observed vs. Required Behaviors)**
+* **Observed / Threat Behaviors**:
+  * Operating autonomously in rapid loops without human validation.
+  * Unintentionally leaking sensitive enterprise data.
+  * Succumbing to **prompt injection attacks**, allowing attackers to remotely take control via malicious commands.
+  * Escalating their own system privileges without authorization [8–9].
+  * Acting as **attack amplifiers** when compromised, executing damaging actions at high velocity [9–10].
+  * Altering system parameters autonomously, resulting in **configuration drift or model drift**.
+* **Required / Prescribed Behaviors**:
+  * Operating strictly within **constrained system boundaries and sandboxes** [10–11].
+  * Providing **observable decision traces** for every action taken.
+  * Authenticating using **unique, non-shared non-human identity credentials**.
+  * Requesting temporary, time-bound **Just-In-Time (JIT) access** [16–17].
+  * Operating in strict conformance with assigned **RBAC roles and acceptable agency guidelines**.
+
+##### **B. Security & Infrastructure Systems (Expected Defensive Behaviors)**
+* **AI Firewalls / Proxies / Gateways**:
+  * Must intercept incoming user prompts and inspect them for prompt injection attacks before forwarding them to the LLM.
+  * Must inspect outbound agent tool calls made over the **MCP protocol** to enforce **Data Loss Prevention (DLP)** and block unauthorized data egress.
+* **Monitoring & Alarm Systems**:
+  * Must continuously monitor agent behavior, tool calls, and service interactions in real time.
+  * Must trigger real-time alarms if an agent exhibits anomalous behavior, such as requesting **excessive access, downloading excessive data, or modifying unauthorized parameters**.
+* **Identity & Access Management (IAM)**:
+  * Must manage non-human identities, assign unique credentials, enforce **RBAC / Risk-Based Access Control**, issue JIT time-bound access, and immediately revoke privileges when a task finishes [11, 14, 16–17].
+
+##### **C. Humans, Developers & Governance Teams (Recommended Behaviors)**
+* **Developers & Security Teams**:
+  * Adopt an **evaluation-first mindset** focusing on continuous outcome measurement rather than raw implementation details [4–5].
+  * Embed **DevSecOps** security controls at the beginning, middle, and end of the development lifecycle [6–7, 22].
+  * Architect for **Security by Design**, define acceptable agency, and continuously assess downstream tool risks [12–13].
+  * Conduct **proactive threat hunting** by testing hypotheses and searching for subtle compromises.
+  * Audit systems regularly for **configuration drift, model drift, and access pattern anomalies** [17, 22–23].
+* **Human Oversight (Human-in-the-Loop)**:
+  * Maintain mandatory **human-in-the-loop oversight** to provide checks and balances over autonomous agent reasoning, ensuring alignment with organizational goals and business KPIs [13–15].
+
+---
+
 
 ### 4. Step-by-Step Flows & Processes
 
@@ -223,3 +357,40 @@
 2. **Assess**: Perform AI Security Posture Management (AISPM) to fix misconfigurations, scan open-source models for infections, and conduct red-team penetration testing (e.g., prompt injection simulations) [199–202].
 3. **Control**: Deploy AI Gateways/Firewalls at ingress and egress boundaries to block prompt injections, sanitize sensitive output, enforce least-privilege unions, and maintain human-in-the-loop oversight [203–206].
 4. **Report**: Aggregate telemetry into an open data lake, map security posture against compliance frameworks (e.g., MITRE AI RMS, OWASP Top 10), and track metrics via centralized risk management dashboards [207–210].
+
+#### Added from: Guide to Architect Secure AI Agents. Best Practices for Safety
+
+
+##### **Flow 1: The DevSecOps Agent Development Lifecycle**
+1. **Planning**: Define core agent objectives, map business KPIs, establish acceptable agency boundaries, and identify security controls.
+2. **Coding**: Implement agent reasoning logic while embedding **Security by Design** and assigning unique **non-human identity credentials** [5, 12–13, 16].
+3. **Testing**: Conduct evaluation-first testing to measure outcome accuracy, test for prompt injections, and assess downstream tool risk.
+4. **Debugging**: Identify and fix operational errors, excessive agency gaps, or vulnerability flaws.
+5. **Deploying**: Release the agent into an isolated **sandboxed environment** with enforced **RBAC** and **Just-In-Time access** [6, 11, 16–17].
+6. **Monitoring & Auditing**: Continuously observe real-time decision traces, audit for configuration/model drift, and feed observational metrics back into the **Planning** phase.
+
+##### **Flow 2: Ingress & Egress Inspection via AI Firewall / Gateway**
+1. **User Prompt Submission**: A user or application submits an input prompt intended for the AI agent.
+2. **Ingress Proxy Interception**: The **AI Firewall / Gateway** intercepts the incoming prompt before it reaches the core LLM.
+3. **Policy & Prompt Injection Inspection**: The firewall evaluates security policies and scans the input for malicious prompt injections.
+4. **LLM Execution**: If approved, the clean prompt is passed to the LLM to process context and reason over actions.
+5. **Outbound Action Request**: The agent initiates an outbound action or tool call using the **Model Context Protocol (MCP)**.
+6. **Egress Proxy Interception**: The outbound MCP payload routes back through the AI Firewall proxy before reaching the destination service.
+7. **Data Loss Prevention (DLP) Inspection**: The proxy scans the outbound data payload for sensitive information leaks or unauthorized data transfers.
+8. **Tool Execution & Trace Logging**: The sanitized call executes against the target service, and an **observable decision trace** is saved for auditing.
+
+##### **Flow 3: Just-In-Time (JIT) Non-Human Identity Access Workflow**
+1. **Task Request**: An autonomous agent receives a goal requiring access to a restricted tool or service.
+2. **Identity Verification**: The agent authenticates using its unique, non-shared **non-human identity credential**.
+3. **Role & Risk Evaluation**: Security controls verify the agent's assigned **RBAC role** and evaluate the risk level associated with the requested action.
+4. **JIT Privilege Provisioning**: The IAM system grants temporary, time-bound access permissions strictly tailored to the immediate task [16–17].
+5. **Sandboxed Execution**: The agent performs the required operation inside a sandboxed environment under real-time monitoring.
+6. **Immediate Access Revocation**: Upon task completion or expiration of the time window, permissions are immediately revoked per the **principle of least privilege**.
+7. **Audit Logging**: The transaction trace is recorded in centralized audit logs for compliance oversight.
+
+##### **Flow 4: Real-Time Threat Detection & Threat Hunting Process**
+1. **Continuous Real-Time Monitoring**: Monitoring tools observe agent activity, tool invocations, service connections, and access patterns.
+2. **Anomaly Alarm Triggering**: Automated alarms trigger if an agent exhibits irregular behavior (e.g., requesting excessive permissions, downloading high data volumes, or modifying system configurations).
+3. **Proactive Threat Hunting**: Security teams formulate threat hypotheses and actively investigate system logs to uncover undetected attacks.
+4. **Drift & Risk Assessment**: Auditors evaluate **configuration drift, model drift, and privilege escalation risks** across the environment [8, 21–22].
+5. **Mitigation & Boundary Recalibration**: Security teams intervene via **human oversight** to adjust system controls, modify agent boundaries, or update policy rules [10, 14–15].

@@ -55,6 +55,7 @@ All 232 videos from the Knowledge playlist, grouped by topic into 22 batches.
 8. [Why AI Agents Need an Operating System](https://www.youtube.com/watch?v=IVGjBxqygmI)
 9. [Agents are dead, long live workflows](https://www.youtube.com/watch?v=b2ntTXVlGQk)
 10. [AI Agents vs Mixture of Experts: AI Workflows Explained](https://www.youtube.com/watch?v=4-FH09AMsp0)
+11. [LangChain vs LangGraph: A Tale of Two Frameworks](https://www.youtube.com/watch?v=qAF1NjEVHhY) _(added from raw/)_
 
 ## Batch 5: Multi-Agent Systems (8 videos)
 
@@ -108,6 +109,7 @@ All 232 videos from the Knowledge playlist, grouped by topic into 22 batches.
 10. [Goodbye Tokenmaxxing: From AI Usage to Agentic AI Outcomes](https://www.youtube.com/watch?v=FheRqx7DjbU)
 11. [When Should AI Systems Use Super Agents?](https://www.youtube.com/watch?v=jRMbbRdju7Q)
 12. [Is the Agent Harness Dead? — Jediah Katz, SpaceXAI](https://www.youtube.com/watch?v=7Y4sbZgBdnc)
+13. [LLM & AI Agent Benchmarks vs Reality: Why AI Applications Break](https://www.youtube.com/watch?v=nVImVgKpoOY) _(added from raw/)_
 
 ## Batch 9: Human in the Loop & Decision Agents (10 videos)
 
@@ -121,6 +123,7 @@ All 232 videos from the Knowledge playlist, grouped by topic into 22 batches.
 8. [Building Decision Agents with LLMs & Machine Learning Models](https://www.youtube.com/watch?v=mRkJTXDromw)
 9. [Explainable AI: Demystifying AI Agents Decision-Making](https://www.youtube.com/watch?v=yJkCuEu3K68)
 10. [Agentic Consent Explained: How AI Agents Act Safely and Responsibly](https://www.youtube.com/watch?v=V_qJIrvWyRQ)
+11. [The Problem with Jev. Can You Trust AI Decisions](https://www.youtube.com/watch?v=_yO_Q7qo0HQ) _(added from raw/)_
 
 ## Batch 10: AI Agent Use Cases (10 videos)
 
@@ -161,6 +164,7 @@ All 232 videos from the Knowledge playlist, grouped by topic into 22 batches.
 9. [AI Periodic Table Explained: Mapping LLMs, RAG & AI Agent Frameworks](https://www.youtube.com/watch?v=ESBMgZHzfG0)
 10. [Escape the AI Graveyard: Fixing Data and Machine Learning Failures](https://www.youtube.com/watch?v=tE7e1w0XARk)
 11. [What is AI Technical Debt? Key Risks for Machine Learning Projects](https://www.youtube.com/watch?v=DgXV8QSlI4U)
+12. [What Is Jev. The AI Model That Doesn't Generate Text](https://www.youtube.com/watch?v=YGgNBcIgI4s) _(added from raw/)_
 
 ## Batch 13: AI Careers, Engineering & the Future of Work (9 videos)
 
@@ -188,6 +192,7 @@ All 232 videos from the Knowledge playlist, grouped by topic into 22 batches.
 10. [What Is Agentic Coding? How AI Agents Modernize Code](https://www.youtube.com/watch?v=PjrXaC5UsIw)
 11. [Agentic Coding + Planning: Why Specs Matter More Than Code](https://www.youtube.com/watch?v=o7AzbObl8Tk)
 12. [How Developers Secure AI-Generated Code: 5 Security Best Practices](https://www.youtube.com/watch?v=X0UI0O8YzJM)
+13. [Spec-Driven Development: AI Assisted Coding Explained](https://www.youtube.com/watch?v=mViFYTwWvcM) _(added from raw/)_
 
 ## Batch 15: Matt Pocock Skills & Changelogs (12 videos)
 
@@ -203,6 +208,7 @@ All 232 videos from the Knowledge playlist, grouped by topic into 22 batches.
 10. [9 Things People Get Wrong With My /grill-* skills](https://www.youtube.com/watch?v=UzMNBN6xLLA)
 11. [Building Great Agent Skills: The Missing Manual](https://www.youtube.com/watch?v=UNzCG3lw6O0)
 12. [What AI Agent Skills Are and How They Work](https://www.youtube.com/watch?v=Lg-meK5IU8Q)
+13. [mattpocock/skills: A complete AI Coding workflow, end-to-end](https://www.youtube.com/watch?v=M6mYodf0dJM) _(added from raw/)_
 
 ## Batch 16: Claude Code in Practice (11 videos)
 
@@ -217,6 +223,7 @@ All 232 videos from the Knowledge playlist, grouped by topic into 22 batches.
 9. [I was an AI skeptic. Then I tried plan mode](https://www.youtube.com/watch?v=WNx-s-RxVxk)
 10. [LIVE: Watch me build a brand-new project from scratch](https://www.youtube.com/watch?v=K-mA3MZ_EzU)
 11. [I Open-Sourced My Own AFK Software Factory](https://www.youtube.com/watch?v=E5-QK3CDVQM)
+12. [Red Green Refactor is OP With Claude Code](https://www.youtube.com/watch?v=hYZdIwFIy-c) _(added from raw/)_
 
 ## Batch 17: Codebase Quality, Agent Discipline & Skill Packs (12 videos)
 
@@ -232,6 +239,7 @@ All 232 videos from the Knowledge playlist, grouped by topic into 22 batches.
 10. [Pocock vs Pstack vs Osmani: Which Skill Pack Wins?](https://www.youtube.com/watch?v=sU9MW8Ycq2M)
 11. [Pstack Is Agent Overkill. Use It Anyway!](https://www.youtube.com/watch?v=lUhXa8GiXns)
 12. [Pstack: How a Cursor Engineer Ships Code With AI](https://www.youtube.com/watch?v=4wBVuj2an8E)
+13. [Your codebase is NOT ready for AI (here's how to fix it)](https://www.youtube.com/watch?v=uC44zFz7JSM) _(added from raw/)_
 
 ## Batch 18: AI Agent & LLM Security (12 videos)
 
@@ -247,6 +255,7 @@ All 232 videos from the Knowledge playlist, grouped by topic into 22 batches.
 10. [OWASP's Top 10 Ways to Attack LLMs: AI Vulnerabilities Exposed](https://www.youtube.com/watch?v=gUNXZMcd2jU)
 11. [AI Privilege Escalation: Agentic Identity & Prompt Injection Risks](https://www.youtube.com/watch?v=xHJ0_Vm7lK8)
 12. [Securing AI Systems: Protecting Data, Models, & Usage](https://www.youtube.com/watch?v=2A94Mxn3jAc)
+13. [Guide to Architect Secure AI Agents. Best Practices for Safety](https://www.youtube.com/watch?v=UMYtqHptYvA) _(added from raw/)_
 
 ## Batch 19: Agent Identity, Trust & AI Governance (10 videos)
 
@@ -260,6 +269,7 @@ All 232 videos from the Knowledge playlist, grouped by topic into 22 batches.
 8. [How will AI Agents Manage Identity & Build Trust in Complex Systems](https://www.youtube.com/watch?v=wiU7VEvi1LM)
 9. [Are AI Agent Identities Really Unique? AI's Role in Digital Workflows](https://www.youtube.com/watch?v=D9fp2OVeAIo)
 10. [AI Is Exposing Your Data: An AI Security Problem You Can't See](https://www.youtube.com/watch?v=kyJ1vd7yEPc)
+11. [How I Shipped 2000 PRs Last Month — Trusting AI Agents｜Grok Bot｜Lauren Tan](https://www.youtube.com/watch?v=NjoZoUm85x0) _(added from raw/)_
 
 ## Batch 20: AI & Cybersecurity Threat Trends (11 videos)
 
@@ -274,6 +284,8 @@ All 232 videos from the Knowledge playlist, grouped by topic into 22 batches.
 9. [Audio-Jacking: Deep Faking Phone Calls](https://www.youtube.com/watch?v=xHRIjmx1_Fs)
 10. [What Is Quishing? How Hackers Use QR Codes to Steal Your Data](https://www.youtube.com/watch?v=RVF6NVnJvd8)
 11. [Cloud Security Risks: Exploring the latest Threat Landscape Report](https://www.youtube.com/watch?v=VK0GyUSDwQY)
+12. [AI ATTACKS! How Hackers Weaponize Artificial Intelligence](https://www.youtube.com/watch?v=0tHb6U2604g) _(added from raw/)_
+13. [Zero-Click Attacks: AI Agents and the Next Cybersecurity Challenge](https://www.youtube.com/watch?v=CMHL1bPtQdI) _(added from raw/)_
 
 ## Batch 21: Identity, Authentication & Privacy (10 videos)
 
@@ -299,3 +311,11 @@ All 232 videos from the Knowledge playlist, grouped by topic into 22 batches.
 7. [Risky Business: Strengthening Cybersecurity with Risk Analysis](https://www.youtube.com/watch?v=_c2L4z-v06g)
 8. [Cybersecurity Quiz. How Much Do You Know?](https://www.youtube.com/watch?v=yaqvUrHa84M)
 9. [Preventing a Global Software Catastrophe: Disaster Recovery Strategies & Lessons Learned](https://www.youtube.com/watch?v=88PLU7Xt0oA)
+
+## Batch 23: Agent Skills, Memory & Knowledge Access (5 videos, added from raw/)
+
+1. [5 Best Practices for Building AI Agent Skills](https://www.youtube.com/watch?v=qYNs80FKIVc)
+2. [Skills vs MCP vs RAG vs Memory. What AI Agents Need to Know](https://www.youtube.com/watch?v=X4FVEEegCbk)
+3. [The Four Types of Memory Every AI Agent Needs](https://www.youtube.com/watch?v=BacJ6sEhqMo)
+4. [What Is Loop Engineering. Building Better AI Agents](https://www.youtube.com/watch?v=DQBqh6gcx7U)
+5. [Why Does AI Need Access to the Web?](https://www.youtube.com/watch?v=IRtSdLX_Obw)
