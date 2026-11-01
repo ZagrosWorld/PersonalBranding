@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "806b9d456edb8c2d",
+        "id": "cb70110b7e9dcf54",
         "type": "tabs",
         "children": [
           {
-            "id": "c59ef366efd4e24b",
+            "id": "93fa6d68e8587a77",
             "type": "leaf",
             "state": {
-              "type": "split-diff-view",
-              "state": {
-                "aFile": "نالج پلی‌لیست/01 - RAG Fundamentals & Evolution.md",
-                "bFile": "نالج پلی‌لیست/01 - RAG Fundamentals & Evolution.md",
-                "aRef": ""
-              },
-              "icon": "diff",
-              "title": "Diff: 01 - RAG Fundamentals & Evolution  (Working Tree)"
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
             }
           }
         ]
@@ -241,35 +237,36 @@
       "table-editor-obsidian:Advanced Tables Toolbar": false
     }
   },
-  "active": "c59ef366efd4e24b",
+  "active": "93fa6d68e8587a77",
   "lastOpenFiles": [
-    "نالج پلی‌لیست/24 - Agentic Engineering & Shipping with AI Agents.md",
-    "نالج پلی‌لیست/knowledge playlist.md",
-    "نالج پلی‌لیست/10 - AI Agent Use Cases.md",
-    "نالج پلی‌لیست/06 - AI Agent Fundamentals.md",
-    "نالج پلی‌لیست/01 - RAG Fundamentals & Evolution.md",
+    "raw/Fixing the PR Bottleneck — Matt Pocock, AIHero.md",
+    "raw/What Is Chunkless RAG. How Docling & AI Agents Navigate Documents.md",
+    "Knowledge Playlist/24 - Agentic Engineering & Shipping with AI Agents.md",
+    "Knowledge Playlist/README.md",
+    "Knowledge Playlist/knowledge playlist.md",
+    "Knowledge Playlist/23 - Agent Skills, Memory & Knowledge Access.md",
+    "Knowledge Playlist/22 - Cybersecurity Fundamentals.md",
+    "Knowledge Playlist/21 - Identity, Authentication & Privacy.md",
+    "Knowledge Playlist/20 - AI & Cybersecurity Threat Trends.md",
+    "Knowledge Playlist/19 - Agent Identity, Trust & AI Governance.md",
+    "Knowledge Playlist/18 - AI Agent & LLM Security.md",
+    "Knowledge Playlist/17 - Codebase Quality, Agent Discipline & Skill Packs.md",
+    "Knowledge Playlist/16 - Claude Code in Practice.md",
+    "Knowledge Playlist/14 - Agentic Coding & AI in the SDLC.md",
+    "Knowledge Playlist/15 - Matt Pocock Skills & Changelogs.md",
+    "Knowledge Playlist/12 - AI & ML Concepts and Foundations.md",
+    "Knowledge Playlist/13 - AI Careers, Engineering & the Future of Work.md",
+    "Knowledge Playlist/10 - AI Agent Use Cases.md",
+    "Knowledge Playlist/11 - Model Serving, Local LLMs & Efficiency.md",
+    "Knowledge Playlist/07 - Context Engineering, Tokens & Inference Basics.md",
+    "Knowledge Playlist/09 - Human in the Loop & Decision Agents.md",
+    "Knowledge Playlist/08 - Agent Reliability, Evals & AgentOps.md",
+    "Knowledge Playlist/06 - AI Agent Fundamentals.md",
+    "Knowledge Playlist/05 - Multi-Agent Systems.md",
+    "Knowledge Playlist/03 - MCP & Tool Integration.md",
+    "Knowledge Playlist/04 - Agent Frameworks, Orchestration & Workflows.md",
+    "Knowledge Playlist",
     "contents/graph/graph.png",
-    "نالج پلی‌لیست/README.md",
-    "نالج پلی‌لیست/23 - Agent Skills, Memory & Knowledge Access.md",
-    "نالج پلی‌لیست/22 - Cybersecurity Fundamentals.md",
-    "نالج پلی‌لیست/21 - Identity, Authentication & Privacy.md",
-    "نالج پلی‌لیست/20 - AI & Cybersecurity Threat Trends.md",
-    "نالج پلی‌لیست/19 - Agent Identity, Trust & AI Governance.md",
-    "نالج پلی‌لیست/18 - AI Agent & LLM Security.md",
-    "نالج پلی‌لیست/17 - Codebase Quality, Agent Discipline & Skill Packs.md",
-    "نالج پلی‌لیست/16 - Claude Code in Practice.md",
-    "نالج پلی‌لیست/15 - Matt Pocock Skills & Changelogs.md",
-    "نالج پلی‌لیست/14 - Agentic Coding & AI in the SDLC.md",
-    "نالج پلی‌لیست/13 - AI Careers, Engineering & the Future of Work.md",
-    "نالج پلی‌لیست/12 - AI & ML Concepts and Foundations.md",
-    "نالج پلی‌لیست/11 - Model Serving, Local LLMs & Efficiency.md",
-    "نالج پلی‌لیست/09 - Human in the Loop & Decision Agents.md",
-    "نالج پلی‌لیست/08 - Agent Reliability, Evals & AgentOps.md",
-    "نالج پلی‌لیست/07 - Context Engineering, Tokens & Inference Basics.md",
-    "نالج پلی‌لیست/05 - Multi-Agent Systems.md",
-    "نالج پلی‌لیست/04 - Agent Frameworks, Orchestration & Workflows.md",
-    "نالج پلی‌لیست/03 - MCP & Tool Integration.md",
-    "نالج پلی‌لیست/02 - Documents, Data & Private AI for Agents.md",
     "نالج پلی‌لیست",
     "Plans",
     "New folder",
@@ -280,7 +277,6 @@
     "Metabolic Disfunction",
     "Untitled.canvas",
     "Solution",
-    "Medications",
-    "Key Hormones by Function or Gland"
+    "Medications"
   ]
 }
