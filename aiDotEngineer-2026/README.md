@@ -3,7 +3,7 @@
 - **Source:** https://www.youtube.com/@aiDotEngineer/videos
 - **Range:** videos published in 2026
 - **Videos:** 866 in 87 batches of ~10
-- **Progress:** 39/87 batches done
+- **Progress:** 47/87 batches done
 
 | # | Batch | Parent theme | Videos | Status | Summary |
 |---|---|---|---|---|---|
@@ -46,14 +46,14 @@
 | 37 | [[Agent Memory Systems]] | RAG, Search & Memory | 12 | done | Agent memory systems across vendors. |
 | 38 | [[Autoresearch & Research Agents]] | RAG, Search & Memory | 6 | done | Autonomous research loops and agents. |
 | 39 | [[Context Graphs & Structured Retrieval]] | RAG, Search & Memory | 10 | done | Context graphs and structured retrieval. |
-| 40 | [[Is RAG Dead? Retrieval Basics]] | RAG, Search & Memory | 12 | pending |  |
-| 41 | [[Deep Research & Agentic Search]] | RAG, Search & Memory | 12 | pending |  |
-| 42 | [[Frontier Research to Production]] | RAG, Search & Memory | 7 | pending |  |
-| 43 | [[Evaluating Vertical & Media AI]] | Evals, Observability & Reliability | 11 | pending |  |
-| 44 | [[Agent Observability]] | Evals, Observability & Reliability | 11 | pending |  |
-| 45 | [[LLM Benchmarking]] | Evals, Observability & Reliability | 10 | pending |  |
-| 46 | [[Evaluating Shipped Agents]] | Evals, Observability & Reliability | 11 | pending |  |
-| 47 | [[LLM-as-Judge & Eval Basics]] | Evals, Observability & Reliability | 11 | pending |  |
+| 40 | [[Is RAG Dead? Retrieval Basics]] | RAG, Search & Memory | 12 | done | RAG isn't dead but naive pipelines are: multi-chunking with RRF, descriptive queries, RL search sub-agents, long context vs. retrieval costs, and permissioned enterprise retrieval. |
+| 41 | [[Deep Research & Agentic Search]] | RAG, Search & Memory | 12 | done | Context engineering as agentic search, the BM25 comeback and hybrid search, deep research agents with evaluator-optimizer loops, and inference cost levers. |
+| 42 | [[Frontier Research to Production]] | RAG, Search & Memory | 7 | done | World models from BFL, Runway and DeepMind, Self-Flow without external encoders, Runway's Continuum, and the research-to-production handoff. |
+| 43 | [[Evaluating Vertical & Media AI]] | Evals, Observability & Reliability | 11 | done | Why single scores lie, the 80% trust cliff, evals as a team sport at DoorDash, durable execution, sleeper-agent detection and agentic robots. |
+| 44 | [[Agent Observability]] | Evals, Observability & Reliability | 11 | done | Continuous evals for drifting agents, evals plus chaos engineering, sovereign AI pillars, fighting slop, hybrid domain systems and cyber RL audit tasks. |
+| 45 | [[LLM Benchmarking]] | Evals, Observability & Reliability | 10 | done | Benchmaxxing and contamination, psychometrics (IRT) for model fingerprints, good agent benchmarks, code retrieval benchmarks and isolated infra benchmarking. |
+| 46 | [[Evaluating Shipped Agents]] | Evals, Observability & Reliability | 11 | done | Traces over vibes, Arize's three eval layers with meta-evaluation, production failures as regression tests, simulation gates in healthcare, SWE-rebench and long-horizon tools. |
+| 47 | [[LLM-as-Judge & Eval Basics]] | Evals, Observability & Reliability | 11 | done | Judge bias and confidently wrong verifiers, rubric anatomy, layered code/LLM/meta evals, and Lyft's offline simulation launch gates. |
 | 48 | [[Coding Benchmarks & Evals at Scale]] | Evals, Observability & Reliability | 11 | pending |  |
 | 49 | [[Eval Pitfalls & Model Behavior]] | Evals, Observability & Reliability | 11 | pending |  |
 | 50 | [[GEPA, Loops & Prompt Optimization]] | Evals, Observability & Reliability | 7 | pending |  |
