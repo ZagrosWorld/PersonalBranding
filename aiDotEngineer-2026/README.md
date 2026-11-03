@@ -3,7 +3,7 @@
 - **Source:** https://www.youtube.com/@aiDotEngineer/videos
 - **Range:** videos published in 2026
 - **Videos:** 866 in 87 batches of ~10
-- **Progress:** 30/87 batches done
+- **Progress:** 31/87 batches done
 
 | # | Batch | Parent theme | Videos | Status | Summary |
 |---|---|---|---|---|---|
@@ -37,7 +37,7 @@
 | 28 | [[Coding Agents in Practice]] | Coding Agents & AI-Assisted Development | 11 | done | Coding agents in practice: recursive LMs, VS Code, skills, personas, upstream verification, durability. |
 | 29 | [[Open Models & Language Choice]] | Coding Agents & AI-Assisted Development | 11 | done | Open models & language choice: Gemma 4, VS Code velocity, spend control, routing, expertise, benchmarks. |
 | 30 | [[Systems Thinking Over Code]] | Coding Agents & AI-Assisted Development | 11 | done | Systems thinking over code: designed paths, review bottleneck, understanding, formal verification. |
-| 31 | [[Conversations on AI & Engineering]] | Coding Agents & AI-Assisted Development | 8 | pending |  |
+| 31 | [[Conversations on AI & Engineering]] | Coding Agents & AI-Assisted Development | 8 | done | Conversations on how AI changes engineering roles, craft and code quality. |
 | 32 | [[Coding Workflows & Production Access]] | Coding Agents & AI-Assisted Development | 11 | pending |  |
 | 33 | [[Code Quality & Autonomy]] | Coding Agents & AI-Assisted Development | 10 | pending |  |
 | 34 | [[Open RAG & Personalization]] | RAG, Search & Memory | 10 | pending |  |
