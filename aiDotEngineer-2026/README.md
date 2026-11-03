@@ -3,7 +3,7 @@
 - **Source:** https://www.youtube.com/@aiDotEngineer/videos
 - **Range:** videos published in 2026
 - **Videos:** 866 in 87 batches of ~10
-- **Progress:** 17/87 batches done
+- **Progress:** 18/87 batches done
 
 | # | Batch | Parent theme | Videos | Status | Summary |
 |---|---|---|---|---|---|
@@ -24,7 +24,7 @@
 | 15 | [[Managed Agents & Agent Factories]] | Agents in Production | 11 | done | Managed agents and agent factories: cloud sandboxes, Claude Managed Agents and Flows, self-improving Lovable/W&B/Mutagent loops, 39-agent factory. |
 | 16 | [[Claude Agent SDK & Production Agents]] | Agents in Production | 9 | done | Claude Agent SDK in production: semantic layers, support agents, hours-long adversarial harnesses, replay debugging, on-device game agents. |
 | 17 | [[Agent Context Management & Simulation]] | Agents in Production | 10 | done | Context management: blocking gates, skills and sub-agents, data context layer, group-chat agents, Spark triage agents, sub-agent offload. |
-| 18 | [[Agentic Engineering Practice]] | Agents in Production | 11 | pending |  |
+| 18 | [[Agentic Engineering Practice]] | Agents in Production | 11 | done | Agentic engineering practice: domain-specific agents, machine-readable observability, team alignment over parallel agents, runtime verification, structured workflows. |
 | 19 | [[Agent Design Pitfalls & Perception]] | Agents in Production | 7 | pending |  |
 | 20 | [[Code Mode & Vibe Coding]] | Coding Agents & AI-Assisted Development | 8 | pending |  |
 | 21 | [[Pull Requests & Decision Records]] | Coding Agents & AI-Assisted Development | 11 | pending |  |
