@@ -97,7 +97,7 @@ flowchart LR
 | Voice drift | Output slipping into generic AI style |
 
 ## Background and context
-- Chroma's context-rot study reports LLM performance degrading as input length grows, even on simple tasks ([Chroma: Context Rot](https://research.trychroma.com/context-rot)).
+- Chroma's context-rot study observes that model performance varies significantly as input length changes, even on simple tasks ([Chroma: Context Rot](https://research.trychroma.com/context-rot)).
 
 ## References
 - Videos: [esY99nYXxR4](https://www.youtube.com/watch?v=esY99nYXxR4) · [WLXxTaPagA8](https://www.youtube.com/watch?v=WLXxTaPagA8) · [0RNNfxpdbQk](https://www.youtube.com/watch?v=0RNNfxpdbQk) · [Ib5t2RLtxvM](https://www.youtube.com/watch?v=Ib5t2RLtxvM) · [s67bE2Ur3bY](https://www.youtube.com/watch?v=s67bE2Ur3bY) · [2aS7aKoXn64](https://www.youtube.com/watch?v=2aS7aKoXn64) · [32nrHU6zHU8](https://www.youtube.com/watch?v=32nrHU6zHU8) · [9dYcwOkpCE8](https://www.youtube.com/watch?v=9dYcwOkpCE8) · [KhRjivBSwiw](https://www.youtube.com/watch?v=KhRjivBSwiw) · [IK8cC4FScps](https://www.youtube.com/watch?v=IK8cC4FScps)
