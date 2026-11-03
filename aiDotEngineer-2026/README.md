@@ -1,0 +1,96 @@
+# aiDotEngineer 2026 – knowledge notes
+
+- **Source:** https://www.youtube.com/@aiDotEngineer/videos
+- **Range:** videos published in 2026
+- **Videos:** 866 in 87 batches of ~10
+- **Progress:** 1/87 batches done
+
+| # | Batch | Parent theme | Videos | Status | Summary |
+|---|---|---|---|---|---|
+| 01 | [[Parallel & Long-Running Agents]] | Agents in Production | 7 | done | Harnesses, sandboxes, git worktrees, verifiers and recursive models for agents that run long and in parallel. |
+| 02 | [[Agents at Scale (Google & Edge)]] | Agents in Production | 10 | pending |  |
+| 03 | [[GTM & Event-Driven Agents]] | Agents in Production | 11 | pending |  |
+| 04 | [[Agent Context Limits & Speed]] | Agents in Production | 11 | pending |  |
+| 05 | [[Harness Engineering & Agent Surfaces]] | Agents in Production | 11 | pending |  |
+| 06 | [[Enterprise Readiness & Agent Costs]] | Agents in Production | 11 | pending |  |
+| 07 | [[Enterprise Agent Projects & Verification]] | Agents in Production | 10 | pending |  |
+| 08 | [[Browser Agents & Agent-Ready Web]] | Agents in Production | 11 | pending |  |
+| 09 | [[Agent Payments & Commerce]] | Agents in Production | 13 | pending |  |
+| 10 | [[Self-Improving Agents]] | Agents in Production | 11 | pending |  |
+| 11 | [[Agent UX & Missing Layers]] | Agents in Production | 11 | pending |  |
+| 12 | [[Personal Agents & Agent Consistency]] | Agents in Production | 11 | pending |  |
+| 13 | [[Agent Runtimes & Architecture]] | Agents in Production | 9 | pending |  |
+| 14 | [[Agent Maturity & Leadership]] | Agents in Production | 11 | pending |  |
+| 15 | [[Managed Agents & Agent Factories]] | Agents in Production | 11 | pending |  |
+| 16 | [[Claude Agent SDK & Production Agents]] | Agents in Production | 9 | pending |  |
+| 17 | [[Agent Context Management & Simulation]] | Agents in Production | 10 | pending |  |
+| 18 | [[Agentic Engineering Practice]] | Agents in Production | 11 | pending |  |
+| 19 | [[Agent Design Pitfalls & Perception]] | Agents in Production | 7 | pending |  |
+| 20 | [[Code Mode & Vibe Coding]] | Coding Agents & AI-Assisted Development | 8 | pending |  |
+| 21 | [[Pull Requests & Decision Records]] | Coding Agents & AI-Assisted Development | 11 | pending |  |
+| 22 | [[Software Factories]] | Coding Agents & AI-Assisted Development | 11 | pending |  |
+| 23 | [[AIE Code Summit Keynotes]] | Coding Agents & AI-Assisted Development | 6 | pending |  |
+| 24 | [[Spec-Driven Dev & Event Highlights]] | Coding Agents & AI-Assisted Development | 7 | pending |  |
+| 25 | [[Token-Efficient Coding & Vertical AI]] | Coding Agents & AI-Assisted Development | 8 | pending |  |
+| 26 | [[AI Code Review]] | Coding Agents & AI-Assisted Development | 11 | pending |  |
+| 27 | [[OpenAI Codex & Computer Use]] | Coding Agents & AI-Assisted Development | 11 | pending |  |
+| 28 | [[Coding Agents in Practice]] | Coding Agents & AI-Assisted Development | 11 | pending |  |
+| 29 | [[Open Models & Language Choice]] | Coding Agents & AI-Assisted Development | 11 | pending |  |
+| 30 | [[Systems Thinking Over Code]] | Coding Agents & AI-Assisted Development | 11 | pending |  |
+| 31 | [[Conversations on AI & Engineering]] | Coding Agents & AI-Assisted Development | 8 | pending |  |
+| 32 | [[Coding Workflows & Production Access]] | Coding Agents & AI-Assisted Development | 11 | pending |  |
+| 33 | [[Code Quality & Autonomy]] | Coding Agents & AI-Assisted Development | 10 | pending |  |
+| 34 | [[Open RAG & Personalization]] | RAG, Search & Memory | 10 | pending |  |
+| 35 | [[Retrieval Signals & Agent Graphs]] | RAG, Search & Memory | 12 | pending |  |
+| 36 | [[Embedding Agents & Graph Practice]] | RAG, Search & Memory | 11 | pending |  |
+| 37 | [[Agent Memory Systems]] | RAG, Search & Memory | 12 | pending |  |
+| 38 | [[Autoresearch & Research Agents]] | RAG, Search & Memory | 6 | pending |  |
+| 39 | [[Context Graphs & Structured Retrieval]] | RAG, Search & Memory | 10 | pending |  |
+| 40 | [[Is RAG Dead? Retrieval Basics]] | RAG, Search & Memory | 12 | pending |  |
+| 41 | [[Deep Research & Agentic Search]] | RAG, Search & Memory | 12 | pending |  |
+| 42 | [[Frontier Research to Production]] | RAG, Search & Memory | 7 | pending |  |
+| 43 | [[Evaluating Vertical & Media AI]] | Evals, Observability & Reliability | 11 | pending |  |
+| 44 | [[Agent Observability]] | Evals, Observability & Reliability | 11 | pending |  |
+| 45 | [[LLM Benchmarking]] | Evals, Observability & Reliability | 10 | pending |  |
+| 46 | [[Evaluating Shipped Agents]] | Evals, Observability & Reliability | 11 | pending |  |
+| 47 | [[LLM-as-Judge & Eval Basics]] | Evals, Observability & Reliability | 11 | pending |  |
+| 48 | [[Coding Benchmarks & Evals at Scale]] | Evals, Observability & Reliability | 11 | pending |  |
+| 49 | [[Eval Pitfalls & Model Behavior]] | Evals, Observability & Reliability | 11 | pending |  |
+| 50 | [[GEPA, Loops & Prompt Optimization]] | Evals, Observability & Reliability | 7 | pending |  |
+| 51 | [[Verifiable AI in Finance & Biology]] | Evals, Observability & Reliability | 6 | pending |  |
+| 52 | [[Guardrails & Compliance]] | Security, Privacy & Governance | 11 | pending |  |
+| 53 | [[Sandboxing & Human-in-the-Loop]] | Security, Privacy & Governance | 11 | pending |  |
+| 54 | [[Auth, Pricing & Securing OpenClaw]] | Security, Privacy & Governance | 10 | pending |  |
+| 55 | [[Agent Sandboxes & Harnesses]] | Security, Privacy & Governance | 8 | pending |  |
+| 56 | [[Trust in Software Factories]] | Security, Privacy & Governance | 8 | pending |  |
+| 57 | [[Eval Platforms & Agent o11y]] | Security, Privacy & Governance | 11 | pending |  |
+| 58 | [[Agentic & Code Security]] | Security, Privacy & Governance | 11 | pending |  |
+| 59 | [[Identity & AI UX]] | Security, Privacy & Governance | 8 | pending |  |
+| 60 | [[Continuous Compute & Kubernetes]] | Inference, Infra & Hardware | 6 | pending |  |
+| 61 | [[Frontier AI at Home]] | Inference, Infra & Hardware | 12 | pending |  |
+| 62 | [[Small Models & Agent Computers]] | Inference, Infra & Hardware | 12 | pending |  |
+| 63 | [[Inference Engines & KV Cache]] | Inference, Infra & Hardware | 9 | pending |  |
+| 64 | [[Compute, Data & Continual Learning]] | Inference, Infra & Hardware | 8 | pending |  |
+| 65 | [[Forward Deployed Engineering]] | Inference, Infra & Hardware | 12 | pending |  |
+| 66 | [[Deploying AI Apps at Scale]] | Inference, Infra & Hardware | 12 | pending |  |
+| 67 | [[Voice AI & Generative Media]] | Voice & Multimodal | 11 | pending |  |
+| 68 | [[Voice Agent Engineering]] | Voice & Multimodal | 11 | pending |  |
+| 69 | [[Vision, TTS & MLX]] | Voice & Multimodal | 7 | pending |  |
+| 70 | [[Chat Agents Get a Voice]] | Voice & Multimodal | 10 | pending |  |
+| 71 | [[Gemini Multimodal & On-Device]] | Voice & Multimodal | 11 | pending |  |
+| 72 | [[MCP Apps & Generative UI]] | MCP & Tool Integration | 11 | pending |  |
+| 73 | [[Building & Securing MCP Servers]] | MCP & Tool Integration | 10 | pending |  |
+| 74 | [[MCP, Web & Edge AI]] | MCP & Tool Integration | 11 | pending |  |
+| 75 | [[MCP Registries, Gateways & Future]] | MCP & Tool Integration | 6 | pending |  |
+| 76 | [[AI Product Design & Production]] | Product, Leadership & Careers | 12 | pending |  |
+| 77 | [[AI-Native Engineering Teams]] | Product, Leadership & Careers | 12 | pending |  |
+| 78 | [[Product Engineering & Enterprise Sales]] | Product, Leadership & Careers | 9 | pending |  |
+| 79 | [[RL & Post-Training]] | Training, Fine-Tuning & RL | 11 | pending |  |
+| 80 | [[Small & On-Device Models]] | Training, Fine-Tuning & RL | 12 | pending |  |
+| 81 | [[Diffusion & Scaling Laws]] | Training, Fine-Tuning & RL | 9 | pending |  |
+| 82 | [[Agent Skills]] | Context Engineering & Prompting | 11 | pending |  |
+| 83 | [[Prompt Engineering & DSPy]] | Context Engineering & Prompting | 10 | pending |  |
+| 84 | [[Skill Scaling & Task Separation]] | Context Engineering & Prompting | 9 | pending |  |
+| 85 | [[Durable Agents & Workflows]] | Multi-Agent & Orchestration | 9 | pending |  |
+| 86 | [[Multi-Agent Architectures]] | Multi-Agent & Orchestration | 6 | pending |  |
+| 87 | [[Healthcare, Biology & Industry AI]] | Industry & Domain Applications | 7 | pending |  |
