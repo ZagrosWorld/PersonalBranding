@@ -3,7 +3,7 @@
 - **Source:** https://www.youtube.com/@aiDotEngineer/videos
 - **Range:** videos published in 2026
 - **Videos:** 866 in 87 batches of ~10
-- **Progress:** 42/87 batches done
+- **Progress:** 43/87 batches done
 
 | # | Batch | Parent theme | Videos | Status | Summary |
 |---|---|---|---|---|---|
@@ -49,7 +49,7 @@
 | 40 | [[Is RAG Dead? Retrieval Basics]] | RAG, Search & Memory | 12 | done | RAG basics are alive. |
 | 41 | [[Deep Research & Agentic Search]] | RAG, Search & Memory | 12 | done | Deep research agents and agentic search. |
 | 42 | [[Frontier Research to Production]] | RAG, Search & Memory | 7 | done | Frontier research moving into products. |
-| 43 | [[Evaluating Vertical & Media AI]] | Evals, Observability & Reliability | 11 | pending |  |
+| 43 | [[Evaluating Vertical & Media AI]] | Evals, Observability & Reliability | 11 | done | Evaluating vertical and media AI, robotics and reliability. |
 | 44 | [[Agent Observability]] | Evals, Observability & Reliability | 11 | pending |  |
 | 45 | [[LLM Benchmarking]] | Evals, Observability & Reliability | 10 | pending |  |
 | 46 | [[Evaluating Shipped Agents]] | Evals, Observability & Reliability | 11 | pending |  |
