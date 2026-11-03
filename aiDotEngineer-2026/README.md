@@ -3,7 +3,7 @@
 - **Source:** https://www.youtube.com/@aiDotEngineer/videos
 - **Range:** videos published in 2026
 - **Videos:** 866 in 87 batches of ~10
-- **Progress:** 38/87 batches done
+- **Progress:** 39/87 batches done
 
 | # | Batch | Parent theme | Videos | Status | Summary |
 |---|---|---|---|---|---|
@@ -45,7 +45,7 @@
 | 36 | [[Embedding Agents & Graph Practice]] | RAG, Search & Memory | 11 | done | Embedding agents into workflows and graph practice. |
 | 37 | [[Agent Memory Systems]] | RAG, Search & Memory | 12 | done | Agent memory systems across vendors. |
 | 38 | [[Autoresearch & Research Agents]] | RAG, Search & Memory | 6 | done | Autonomous research loops and agents. |
-| 39 | [[Context Graphs & Structured Retrieval]] | RAG, Search & Memory | 10 | pending |  |
+| 39 | [[Context Graphs & Structured Retrieval]] | RAG, Search & Memory | 10 | done | Context graphs and structured retrieval. |
 | 40 | [[Is RAG Dead? Retrieval Basics]] | RAG, Search & Memory | 12 | pending |  |
 | 41 | [[Deep Research & Agentic Search]] | RAG, Search & Memory | 12 | pending |  |
 | 42 | [[Frontier Research to Production]] | RAG, Search & Memory | 7 | pending |  |
