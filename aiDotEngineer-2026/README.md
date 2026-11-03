@@ -3,7 +3,7 @@
 - **Source:** https://www.youtube.com/@aiDotEngineer/videos
 - **Range:** videos published in 2026
 - **Videos:** 866 in 87 batches of ~10
-- **Progress:** 27/87 batches done
+- **Progress:** 28/87 batches done
 
 | # | Batch | Parent theme | Videos | Status | Summary |
 |---|---|---|---|---|---|
@@ -34,7 +34,7 @@
 | 25 | [[Token-Efficient Coding & Vertical AI]] | Coding Agents & AI-Assisted Development | 8 | done | Token-efficient coding & vertical AI: local code index, speculative decoding, quality gates, vertical ROI. |
 | 26 | [[AI Code Review]] | Coding Agents & AI-Assisted Development | 11 | done | AI code review: uReview, context engines, agreements data, design-code roundtrip, reading AI code. |
 | 27 | [[OpenAI Codex & Computer Use]] | Coding Agents & AI-Assisted Development | 11 | done | OpenAI Codex & computer use: Codex workflows and harness, compaction, Cursor training, fast models, GTM. |
-| 28 | [[Coding Agents in Practice]] | Coding Agents & AI-Assisted Development | 11 | pending |  |
+| 28 | [[Coding Agents in Practice]] | Coding Agents & AI-Assisted Development | 11 | done | Coding agents in practice: recursive LMs, VS Code, skills, personas, upstream verification, durability. |
 | 29 | [[Open Models & Language Choice]] | Coding Agents & AI-Assisted Development | 11 | pending |  |
 | 30 | [[Systems Thinking Over Code]] | Coding Agents & AI-Assisted Development | 11 | pending |  |
 | 31 | [[Conversations on AI & Engineering]] | Coding Agents & AI-Assisted Development | 8 | pending |  |
