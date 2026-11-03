@@ -3,7 +3,7 @@
 - **Source:** https://www.youtube.com/@aiDotEngineer/videos
 - **Range:** videos published in 2026
 - **Videos:** 866 in 87 batches of ~10
-- **Progress:** 32/87 batches done
+- **Progress:** 33/87 batches done
 
 | # | Batch | Parent theme | Videos | Status | Summary |
 |---|---|---|---|---|---|
@@ -39,7 +39,7 @@
 | 30 | [[Systems Thinking Over Code]] | Coding Agents & AI-Assisted Development | 11 | done | Systems thinking over code: designed paths, review bottleneck, understanding, formal verification. |
 | 31 | [[Conversations on AI & Engineering]] | Coding Agents & AI-Assisted Development | 8 | done | Conversations on how AI changes engineering roles, craft and code quality. |
 | 32 | [[Coding Workflows & Production Access]] | Coding Agents & AI-Assisted Development | 11 | done | Coding workflows, synthetic data and production AI in regulated domains. |
-| 33 | [[Code Quality & Autonomy]] | Coding Agents & AI-Assisted Development | 10 | pending |  |
+| 33 | [[Code Quality & Autonomy]] | Coding Agents & AI-Assisted Development | 10 | done | Code quality, verification and autonomy as agent output scales. |
 | 34 | [[Open RAG & Personalization]] | RAG, Search & Memory | 10 | pending |  |
 | 35 | [[Retrieval Signals & Agent Graphs]] | RAG, Search & Memory | 12 | pending |  |
 | 36 | [[Embedding Agents & Graph Practice]] | RAG, Search & Memory | 11 | pending |  |
