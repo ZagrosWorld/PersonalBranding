@@ -3,7 +3,7 @@
 - **Source:** https://www.youtube.com/@aiDotEngineer/videos
 - **Range:** videos published in 2026
 - **Videos:** 866 in 87 batches of ~10
-- **Progress:** 15/87 batches done
+- **Progress:** 16/87 batches done
 
 | # | Batch | Parent theme | Videos | Status | Summary |
 |---|---|---|---|---|---|
@@ -22,7 +22,7 @@
 | 13 | [[Agent Runtimes & Architecture]] | Agents in Production | 9 | done | Agent runtimes as distributed systems: compensation, blast radius, constraint violations, three-level review, runtime tool creation. |
 | 14 | [[Agent Maturity & Leadership]] | Agents in Production | 11 | done | Agent maturity and leadership: performance agents, workforce-style governance, A2A loop engineering, maturity levels, prototyping CTOs. |
 | 15 | [[Managed Agents & Agent Factories]] | Agents in Production | 11 | done | Managed agents and agent factories: cloud sandboxes, Claude Managed Agents and Flows, self-improving Lovable/W&B/Mutagent loops, 39-agent factory. |
-| 16 | [[Claude Agent SDK & Production Agents]] | Agents in Production | 9 | pending |  |
+| 16 | [[Claude Agent SDK & Production Agents]] | Agents in Production | 9 | done | Claude Agent SDK in production: semantic layers, support agents, hours-long adversarial harnesses, replay debugging, on-device game agents. |
 | 17 | [[Agent Context Management & Simulation]] | Agents in Production | 10 | pending |  |
 | 18 | [[Agentic Engineering Practice]] | Agents in Production | 11 | pending |  |
 | 19 | [[Agent Design Pitfalls & Perception]] | Agents in Production | 7 | pending |  |
