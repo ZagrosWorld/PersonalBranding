@@ -25,7 +25,7 @@ updated: 2026-11-03
 Agents branch, call tools and change state, so unit tests on code miss behavior. Related: [[Agent Observability]].
 
 ### 2. Layered evals plus meta-evals
-Judges must themselves be checked against human labels. Related: [[LLM-as-Judge Eval Basics]].
+Judges must themselves be checked against human labels. Related: [[LLM-as-Judge & Eval Basics]].
 
 ### 3. Automated improvement loops
 Agents pull failure traces, analyze them, build datasets and test patches. Dashboards are exported as files that coding agents can crawl.
