@@ -22,7 +22,7 @@ updated: 2026-11-03
 ## Key ideas
 
 ### 1. Evaluate at the right granularity
-Video needs temporal and story-level checks. Agentic evaluators with specialist tools catch errors early, closer to generation, where fixes are cheaper. Related: [[Code Quality]].
+Video needs temporal and story-level checks. Agentic evaluators with specialist tools catch errors early, closer to generation, where fixes are cheaper. Related: [[Code Quality & Autonomy]].
 
 ### 2. Reliability thresholds drive adoption
 The 80% → 90% trust cliff. Be transparent about strengths, gaps being fixed, and what is out of scope. Keep the human "taking the wheel".
