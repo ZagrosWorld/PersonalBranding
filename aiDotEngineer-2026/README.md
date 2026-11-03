@@ -3,7 +3,7 @@
 - **Source:** https://www.youtube.com/@aiDotEngineer/videos
 - **Range:** videos published in 2026
 - **Videos:** 866 in 87 batches of ~10
-- **Progress:** 10/87 batches done
+- **Progress:** 11/87 batches done
 
 | # | Batch | Parent theme | Videos | Status | Summary |
 |---|---|---|---|---|---|
@@ -17,7 +17,7 @@
 | 08 | [[Browser Agents & Agent-Ready Web]] | Agents in Production | 11 | done | Agent-ready web (WebMCP), browser-agent reliability and compounding error, token-cost cutting, gateway governance and tiny edge models. |
 | 09 | [[Agent Payments & Commerce]] | Agents in Production | 13 | done | Agentic commerce protocols (MCP/A2A/ACP/UCP/AP2), x402 micropayments, agent wallets, lethal-trifecta risk and checkout in AI surfaces. |
 | 10 | [[Self-Improving Agents]] | Agents in Production | 11 | done | Self-improving agents: trace mining, online/offline eval loops, failure-to-PR pipelines and domain expertise before automation. |
-| 11 | [[Agent UX & Missing Layers]] | Agents in Production | 11 | pending |  |
+| 11 | [[Agent UX & Missing Layers]] | Agents in Production | 11 | done | Missing layers in agent UX: design taste, rendering, ontologies, demand-driven context, budgets over tokens and harness pillars. |
 | 12 | [[Personal Agents & Agent Consistency]] | Agents in Production | 11 | pending |  |
 | 13 | [[Agent Runtimes & Architecture]] | Agents in Production | 9 | pending |  |
 | 14 | [[Agent Maturity & Leadership]] | Agents in Production | 11 | pending |  |
