@@ -3,14 +3,14 @@
 - **Source:** https://www.youtube.com/@aiDotEngineer/videos
 - **Range:** videos published in 2026
 - **Videos:** 866 in 87 batches of ~10
-- **Progress:** 3/87 batches done
+- **Progress:** 4/87 batches done
 
 | # | Batch | Parent theme | Videos | Status | Summary |
 |---|---|---|---|---|---|
 | 01 | [[Parallel & Long-Running Agents]] | Agents in Production | 7 | done | Harnesses, sandboxes, git worktrees, verifiers and recursive models for agents that run long and in parallel. |
 | 02 | [[Agents at Scale (Google & Edge)]] | Agents in Production | 10 | done | Dispatcher-style agent design, evals over unit tests, edge runtimes (LiteRT), event-sourced harnesses and document context layers. |
 | 03 | [[GTM & Event-Driven Agents]] | Agents in Production | 11 | done | AI-core GTM, harnesses as cages, measuring agents like employees, and agent sign-up via ID-JAG and scoped tokens. |
-| 04 | [[Agent Context Limits & Speed]] | Agents in Production | 11 | pending |  |
+| 04 | [[Agent Context Limits & Speed]] | Agents in Production | 11 | done | Relational context engines over raw retrieval, bounded multi-agent loops, 1M-token open models, embodied agents, and keeping secrets from leaking. |
 | 05 | [[Harness Engineering & Agent Surfaces]] | Agents in Production | 11 | pending |  |
 | 06 | [[Enterprise Readiness & Agent Costs]] | Agents in Production | 11 | pending |  |
 | 07 | [[Enterprise Agent Projects & Verification]] | Agents in Production | 10 | pending |  |
