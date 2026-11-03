@@ -3,7 +3,7 @@
 - **Source:** https://www.youtube.com/@aiDotEngineer/videos
 - **Range:** videos published in 2026
 - **Videos:** 866 in 87 batches of ~10
-- **Progress:** 21/87 batches done
+- **Progress:** 22/87 batches done
 
 | # | Batch | Parent theme | Videos | Status | Summary |
 |---|---|---|---|---|---|
@@ -28,7 +28,7 @@
 | 19 | [[Agent Design Pitfalls & Perception]] | Agents in Production | 7 | done | Agent design pitfalls: 100-tool trap and semantic routing, perception agents, agentic OCR, Project NANDA, regression loops, feature flags. |
 | 20 | [[Code Mode & Vibe Coding]] | Coding Agents & AI-Assisted Development | 8 | done | Code Mode & vibe coding: real-time world models, harness-based model routing, serving open models, company brains. |
 | 21 | [[Pull Requests & Decision Records]] | Coding Agents & AI-Assisted Development | 11 | done | Pull requests & decision records: review debt, ADRs, memory write paths, note wikis, org adoption. |
-| 22 | [[Software Factories]] | Coding Agents & AI-Assisted Development | 11 | pending |  |
+| 22 | [[Software Factories]] | Coding Agents & AI-Assisted Development | 11 | done | Software factories: components, orchestras vs factories, slop, code confidence, fundamentals. |
 | 23 | [[AIE Code Summit Keynotes]] | Coding Agents & AI-Assisted Development | 6 | pending |  |
 | 24 | [[Spec-Driven Dev & Event Highlights]] | Coding Agents & AI-Assisted Development | 7 | pending |  |
 | 25 | [[Token-Efficient Coding & Vertical AI]] | Coding Agents & AI-Assisted Development | 8 | pending |  |
