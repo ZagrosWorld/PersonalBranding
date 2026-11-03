@@ -20,23 +20,23 @@ updated: 2026-11-03
 ## Key ideas
 
 ### 1. Decompose, then parallelize
-Split large work (e.g. refactors across hundreds of files) into PR-sized batches that one agent can one-shot, then fan out sub-agents. The goal is ~90% automation with human checkpoints, not 100%. See [[Multi-Agent]] and [[Coding Agents]]-family batches.
+Split large work (e.g. refactors across hundreds of files) into PR-sized batches that one agent can one-shot, then fan out sub-agents. The goal is ~90% automation with human checkpoints, not 100%. See [[Multi-Agent Architectures]] and [[Coding Agents in Practice]]-family batches.
 
 ### 2. Isolation and sandboxing
 Docker sandboxes (Harbor), git worktrees (finance agents, OpenHands) and browser runtimes (Stagehand) keep agents from conflicting or causing unintended side effects.
 
 ### 3. Verification over vibes
-Verifiers are scripts run after a task that check its side effects and return pass/fail. Keep tasks and verifiers fixed while changing the harness. Related: [[Evals/Observability]]-family batches.
+Verifiers are scripts run after a task that check its side effects and return pass/fail. Keep tasks and verifiers fixed while changing the harness. Related: [[Agent Observability]]-family batches.
 
 ### 4. Context management for long horizons
-Hierarchical, Obsidian-style linked Markdown maps of a codebase, and RLMs that recursively call sub-models or spawn sub-agents. Related: [[Context Engineering]]-family batches.
+Hierarchical, Obsidian-style linked Markdown maps of a codebase, and RLMs that recursively call sub-models or spawn sub-agents. Related: [[Agent Context Management & Simulation]]-family batches.
 
 ### 5. How much human?
 - **Remove the human:** "Goals" (set-and-forget objectives) and "Dreaming" (background compaction of sessions), from the finance-agent talk.
 - **Keep the human:** OpenHands and Harbor stress review of intermediate trajectories and CI-style gates.
 
 ### 6. APIs vs. browsers
-MCP and APIs make clean integrations, but legacy portals behind logins and anti-bot walls need browser agents. Related: [[MCP]]-family batches.
+MCP and APIs make clean integrations, but legacy portals behind logins and anti-bot walls need browser agents. Related: [[Building & Securing MCP Servers]]-family batches.
 
 ```mermaid
 flowchart LR
