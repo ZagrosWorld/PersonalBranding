@@ -3,7 +3,7 @@
 - **Source:** https://www.youtube.com/@aiDotEngineer/videos
 - **Range:** videos published in 2026
 - **Videos:** 866 in 87 batches of ~10
-- **Progress:** 24/87 batches done
+- **Progress:** 25/87 batches done
 
 | # | Batch | Parent theme | Videos | Status | Summary |
 |---|---|---|---|---|---|
@@ -31,7 +31,7 @@
 | 22 | [[Software Factories]] | Coding Agents & AI-Assisted Development | 11 | done | Software factories: components, orchestras vs factories, slop, code confidence, fundamentals. |
 | 23 | [[AIE Code Summit Keynotes]] | Coding Agents & AI-Assisted Development | 6 | done | AIE Code Summit keynotes: opening, Stripe AI economy, polished agent-built software, Monzo, GEICO war room. |
 | 24 | [[Spec-Driven Dev & Event Highlights]] | Coding Agents & AI-Assisted Development | 7 | done | Spec-driven dev & highlights: loops, local-first agents, spreadsheets, Kiro specs, MLX, AI games. |
-| 25 | [[Token-Efficient Coding & Vertical AI]] | Coding Agents & AI-Assisted Development | 8 | pending |  |
+| 25 | [[Token-Efficient Coding & Vertical AI]] | Coding Agents & AI-Assisted Development | 8 | done | Token-efficient coding & vertical AI: local code index, speculative decoding, quality gates, vertical ROI. |
 | 26 | [[AI Code Review]] | Coding Agents & AI-Assisted Development | 11 | pending |  |
 | 27 | [[OpenAI Codex & Computer Use]] | Coding Agents & AI-Assisted Development | 11 | pending |  |
 | 28 | [[Coding Agents in Practice]] | Coding Agents & AI-Assisted Development | 11 | pending |  |
