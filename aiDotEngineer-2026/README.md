@@ -3,12 +3,12 @@
 - **Source:** https://www.youtube.com/@aiDotEngineer/videos
 - **Range:** videos published in 2026
 - **Videos:** 866 in 87 batches of ~10
-- **Progress:** 1/87 batches done
+- **Progress:** 2/87 batches done
 
 | # | Batch | Parent theme | Videos | Status | Summary |
 |---|---|---|---|---|---|
 | 01 | [[Parallel & Long-Running Agents]] | Agents in Production | 7 | done | Harnesses, sandboxes, git worktrees, verifiers and recursive models for agents that run long and in parallel. |
-| 02 | [[Agents at Scale (Google & Edge)]] | Agents in Production | 10 | pending |  |
+| 02 | [[Agents at Scale (Google & Edge)]] | Agents in Production | 10 | done | Dispatcher-style agent design, evals over unit tests, edge runtimes (LiteRT), event-sourced harnesses and document context layers. |
 | 03 | [[GTM & Event-Driven Agents]] | Agents in Production | 11 | pending |  |
 | 04 | [[Agent Context Limits & Speed]] | Agents in Production | 11 | pending |  |
 | 05 | [[Harness Engineering & Agent Surfaces]] | Agents in Production | 11 | pending |  |
