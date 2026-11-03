@@ -3,7 +3,7 @@
 - **Source:** https://www.youtube.com/@aiDotEngineer/videos
 - **Range:** videos published in 2026
 - **Videos:** 866 in 87 batches of ~10
-- **Progress:** 5/87 batches done
+- **Progress:** 6/87 batches done
 
 | # | Batch | Parent theme | Videos | Status | Summary |
 |---|---|---|---|---|---|
@@ -12,7 +12,7 @@
 | 03 | [[GTM & Event-Driven Agents]] | Agents in Production | 11 | done | AI-core GTM, harnesses as cages, measuring agents like employees, and agent sign-up via ID-JAG and scoped tokens. |
 | 04 | [[Agent Context Limits & Speed]] | Agents in Production | 11 | done | Relational context engines over raw retrieval, bounded multi-agent loops, 1M-token open models, embodied agents, and keeping secrets from leaking. |
 | 05 | [[Harness Engineering & Agent Surfaces]] | Agents in Production | 11 | done | The harness matters more than the model; ACP, beyond-chat surfaces, and the session log as the agent's state. |
-| 06 | [[Enterprise Readiness & Agent Costs]] | Agents in Production | 11 | pending |  |
+| 06 | [[Enterprise Readiness & Agent Costs]] | Agents in Production | 11 | done | Why enterprises stall at pilots: agent FinOps, security through architecture, standards as harnesses (X12, ACP), and portable runtimes. |
 | 07 | [[Enterprise Agent Projects & Verification]] | Agents in Production | 10 | pending |  |
 | 08 | [[Browser Agents & Agent-Ready Web]] | Agents in Production | 11 | pending |  |
 | 09 | [[Agent Payments & Commerce]] | Agents in Production | 13 | pending |  |
