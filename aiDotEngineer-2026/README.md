@@ -3,7 +3,7 @@
 - **Source:** https://www.youtube.com/@aiDotEngineer/videos
 - **Range:** videos published in 2026
 - **Videos:** 866 in 87 batches of ~10
-- **Progress:** 35/87 batches done
+- **Progress:** 36/87 batches done
 
 | # | Batch | Parent theme | Videos | Status | Summary |
 |---|---|---|---|---|---|
@@ -42,7 +42,7 @@
 | 33 | [[Code Quality & Autonomy]] | Coding Agents & AI-Assisted Development | 10 | done | Code quality, verification and autonomy as agent output scales. |
 | 34 | [[Open RAG & Personalization]] | RAG, Search & Memory | 10 | done | Open RAG stacks and personalization. |
 | 35 | [[Retrieval Signals & Agent Graphs]] | RAG, Search & Memory | 12 | done | Retrieval signals, memory layers and agent graphs. |
-| 36 | [[Embedding Agents & Graph Practice]] | RAG, Search & Memory | 11 | pending |  |
+| 36 | [[Embedding Agents & Graph Practice]] | RAG, Search & Memory | 11 | done | Embedding agents into workflows and graph practice. |
 | 37 | [[Agent Memory Systems]] | RAG, Search & Memory | 12 | pending |  |
 | 38 | [[Autoresearch & Research Agents]] | RAG, Search & Memory | 6 | pending |  |
 | 39 | [[Context Graphs & Structured Retrieval]] | RAG, Search & Memory | 10 | pending |  |
