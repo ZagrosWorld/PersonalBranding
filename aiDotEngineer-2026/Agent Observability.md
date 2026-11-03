@@ -31,7 +31,7 @@ Evaluate adaptive systems with adaptive tests; agentic CI/CD plus chaos engineer
 Control data jurisdiction, compute placement (air-gapped, VPC, sovereign cloud), model choice and incident response.
 
 ### 4. Slop, with invariants and judges
-Code: central architecture invariants instead of style guides. Writing: style, structure and accuracy metrics. Related: [[Code Quality]].
+Code: central architecture invariants instead of style guides. Writing: style, structure and accuracy metrics. Related: [[Code Quality & Autonomy]].
 
 ### 5. LLM as narrator, not oracle
 Symbolic engines compute and the LLM explains. The same principle drives verifiable proofs of vulnerability in security.
