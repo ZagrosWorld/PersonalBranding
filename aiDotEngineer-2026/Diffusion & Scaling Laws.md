@@ -31,7 +31,7 @@ Related: [[RL & Post-Training]].
 Related: [[Agent Runtimes & Architecture]].
 
 ### 4. Learning from deployment
-Related: [[Continual Learning & Memory]].
+Related: [[Compute, Data & Continual Learning]].
 
 ```mermaid
 flowchart LR
