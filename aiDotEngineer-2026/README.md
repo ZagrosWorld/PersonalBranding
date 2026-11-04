@@ -3,7 +3,7 @@
 - **Source:** https://www.youtube.com/@aiDotEngineer/videos
 - **Range:** videos published in 2026
 - **Videos:** 866 in 87 batches of ~10
-- **Progress:** 53/87 batches done
+- **Progress:** 60/87 batches done
 
 | # | Batch | Parent theme | Videos | Status | Summary |
 |---|---|---|---|---|---|
@@ -60,13 +60,13 @@
 | 51 | [[Verifiable AI in Finance & Biology]] | Evals, Observability & Reliability | 6 | done | Models plan while code computes: atomic provenance, number-stripping filters, SpatialBench, medical-claims benchmarks, sharding and compiled plans. |
 | 52 | [[Guardrails & Compliance]] | Security, Privacy & Governance | 11 | done | Prompt injection and RAG poisoning, ModernBERT guardrails, supply-chain security, open-source strain, predictive compliance and AI ROI. |
 | 53 | [[Sandboxing & Human-in-the-Loop]] | Security, Privacy & Governance | 11 | done | Untrusted AI code, isolates vs containers, network-layer identity, intent-based authorization, durable execution and rollouts. |
-| 54 | [[Auth, Pricing & Securing OpenClaw]] | Security, Privacy & Governance | 10 | pending |  |
-| 55 | [[Agent Sandboxes & Harnesses]] | Security, Privacy & Governance | 8 | pending |  |
-| 56 | [[Trust in Software Factories]] | Security, Privacy & Governance | 8 | pending |  |
-| 57 | [[Eval Platforms & Agent o11y]] | Security, Privacy & Governance | 11 | pending |  |
-| 58 | [[Agentic & Code Security]] | Security, Privacy & Governance | 11 | pending |  |
-| 59 | [[Identity & AI UX]] | Security, Privacy & Governance | 8 | pending |  |
-| 60 | [[Continuous Compute & Kubernetes]] | Inference, Infra & Hardware | 6 | pending |  |
+| 54 | [[Auth, Pricing & Securing OpenClaw]] | Security, Privacy & Governance | 10 | done | Per-agent cryptographic identity, verifiable payment intents, IAP-hardened OpenClaw, hybrid AI pricing, tracing and loop discipline. |
+| 55 | [[Agent Sandboxes & Harnesses]] | Security, Privacy & Governance | 8 | done | Harnesses for rented models, microVM sandboxes (Docker SBX, E2B), snapshots, secret masking, persistence and executive mandates. |
+| 56 | [[Trust in Software Factories]] | Security, Privacy & Governance | 8 | done | Outcome metrics, Uber and WorkOS factories, the lethal trifecta, production-fed evals and internal apps built by non-engineers. |
+| 57 | [[Eval Platforms & Agent o11y]] | Security, Privacy & Governance | 11 | done | Evals vs observability, trace storage and Tantivy search, deterministic healthcare guardrails, compound engineering and team ownership. |
+| 58 | [[Agentic & Code Security]] | Security, Privacy & Governance | 11 | done | Shadow AI and AIBOMs, threat modeling, external agent firewalls, security agents and Secure by Design. |
+| 59 | [[Identity & AI UX]] | Security, Privacy & Governance | 8 | done | Agent identity pillars and CIBA, auth.md signup, sandbox failure modes, AI UX pillars, and human stock pickers. |
+| 60 | [[Continuous Compute & Kubernetes]] | Inference, Infra & Hardware | 6 | done | Continuous agent validation, ACP/acpx, Hugging Face Hub scaling with KEDA, Pareto-efficient models and RunPod serverless GPUs. |
 | 61 | [[Frontier AI at Home]] | Inference, Infra & Hardware | 12 | pending |  |
 | 62 | [[Small Models & Agent Computers]] | Inference, Infra & Hardware | 12 | pending |  |
 | 63 | [[Inference Engines & KV Cache]] | Inference, Infra & Hardware | 9 | pending |  |

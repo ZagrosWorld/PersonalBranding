@@ -16,8 +16,8 @@ updated: 2026-11-03
 - Improve the harness, not the line.
 
 ## Key ideas
-1. **Skills.** Related: [[Agent Skills]].
-2. **Durability.** Related: [[Durable Agents & Workflows]].
+1. **Skills.** Related: agent skills (no dedicated note yet).
+2. **Durability.** Related: [[Sandboxing & Human-in-the-Loop]].
 
 ```mermaid
 flowchart LR
