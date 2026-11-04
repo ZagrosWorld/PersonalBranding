@@ -27,7 +27,7 @@ Related: [[Coding Agents in Practice]].
 Ungoverned output becomes slop. Related: [[AI Code Review]].
 
 ### 3. Context is king
-Related: [[Context Engineering]].
+Related: [[Agent Context Management & Simulation]].
 
 ### 4. Human edge in verticals
 Related: [[Evaluating Vertical & Media AI]].
