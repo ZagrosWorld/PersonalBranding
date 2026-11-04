@@ -27,7 +27,7 @@ Related: [[Agent Runtimes & Architecture]].
 Related: [[Voice Agent Engineering]].
 
 ### 3. Learning without regressions
-Related: [[Continual Learning & Memory]].
+Related: [[Compute, Data & Continual Learning]].
 
 ### 4. Vertical multi-agent pipelines
 Related: [[Healthcare, Biology & Industry AI]].
