@@ -28,7 +28,7 @@ SFT anchors to human data; RLVR explores. Related: [[Agent Skills]].
 Harness plus scoring rules. Related: [[Agent Sandboxes & Harnesses]].
 
 ### 3. Learning from experience
-Related: [[Continual Learning & Memory]].
+Related: [[Compute, Data & Continual Learning]].
 
 ### 4. Subjective domains
 Related: [[Diffusion & Scaling Laws]].
