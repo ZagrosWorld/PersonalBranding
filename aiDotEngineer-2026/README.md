@@ -94,3 +94,9 @@
 | 85 | [[Durable Agents & Workflows]] | Multi-Agent & Orchestration | 9 | done | Durable agents, resumable streams and verifiable continual learning |
 | 86 | [[Multi-Agent Architectures]] | Multi-Agent & Orchestration | 6 | done | Multi-agent missions, swarms and due diligence |
 | 87 | [[Healthcare, Biology & Industry AI]] | Industry & Domain Applications | 7 | done | World models, AI transformation, relationship AI and x402 |
+
+## Layout: category notes + per-talk notes
+- `aiDotEngineer-2026/<Category>.md`: the synthesis for one batch. It has themes, a cross-talk comparison, verified numbers, a playbook, a glossary and diagrams.
+- `aiDotEngineer-2026/talks/<Category>/<Talk Title>.md`: one deep note per talk, built from the full transcript. It has a TL;DR, architecture (mermaid), timestamped implementation details, numbers, failures, Q&A, verified quotes and tools.
+- Quotes and numbers are checked against the transcripts. Anything not found there is marked *(Gemini)*.
+- Done so far: **Agents at Scale (Google & Edge)**, 10 talk notes.
