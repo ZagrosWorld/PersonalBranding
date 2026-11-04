@@ -3,7 +3,7 @@
 - **Source:** https://www.youtube.com/@aiDotEngineer/videos
 - **Range:** videos published in 2026
 - **Videos:** 866 in 87 batches of ~10
-- **Progress:** 47/87 batches done
+- **Progress:** 53/87 batches done
 
 | # | Batch | Parent theme | Videos | Status | Summary |
 |---|---|---|---|---|---|
@@ -54,12 +54,12 @@
 | 45 | [[LLM Benchmarking]] | Evals, Observability & Reliability | 10 | done | Benchmaxxing and contamination, psychometrics (IRT) for model fingerprints, good agent benchmarks, code retrieval benchmarks and isolated infra benchmarking. |
 | 46 | [[Evaluating Shipped Agents]] | Evals, Observability & Reliability | 11 | done | Traces over vibes, Arize's three eval layers with meta-evaluation, production failures as regression tests, simulation gates in healthcare, SWE-rebench and long-horizon tools. |
 | 47 | [[LLM-as-Judge & Eval Basics]] | Evals, Observability & Reliability | 11 | done | Judge bias and confidently wrong verifiers, rubric anatomy, layered code/LLM/meta evals, and Lyft's offline simulation launch gates. |
-| 48 | [[Coding Benchmarks & Evals at Scale]] | Evals, Observability & Reliability | 11 | pending |  |
-| 49 | [[Eval Pitfalls & Model Behavior]] | Evals, Observability & Reliability | 11 | pending |  |
-| 50 | [[GEPA, Loops & Prompt Optimization]] | Evals, Observability & Reliability | 7 | pending |  |
-| 51 | [[Verifiable AI in Finance & Biology]] | Evals, Observability & Reliability | 6 | pending |  |
-| 52 | [[Guardrails & Compliance]] | Security, Privacy & Governance | 11 | pending |  |
-| 53 | [[Sandboxing & Human-in-the-Loop]] | Security, Privacy & Governance | 11 | pending |  |
+| 48 | [[Coding Benchmarks & Evals at Scale]] | Evals, Observability & Reliability | 11 | done | Harness variance on SWE-bench Pro, evals as the top pain point, long-horizon evals (Vending-Bench, SWE-Marathon), SRE-style control planes and reward hacking. |
+| 49 | [[Eval Pitfalls & Model Behavior]] | Evals, Observability & Reliability | 11 | done | Contamination-resistant DeepSWE, model routing over benchmark chasing, harness receipts, enterprise training, continual learning and weak visual reasoning. |
+| 50 | [[GEPA, Loops & Prompt Optimization]] | Evals, Observability & Reliability | 7 | done | GEPA and reflective prompt evolution, optimizing binary error-type judges, Ralph loops with exit criteria, and guardrails for high-stakes coaches. |
+| 51 | [[Verifiable AI in Finance & Biology]] | Evals, Observability & Reliability | 6 | done | Models plan while code computes: atomic provenance, number-stripping filters, SpatialBench, medical-claims benchmarks, sharding and compiled plans. |
+| 52 | [[Guardrails & Compliance]] | Security, Privacy & Governance | 11 | done | Prompt injection and RAG poisoning, ModernBERT guardrails, supply-chain security, open-source strain, predictive compliance and AI ROI. |
+| 53 | [[Sandboxing & Human-in-the-Loop]] | Security, Privacy & Governance | 11 | done | Untrusted AI code, isolates vs containers, network-layer identity, intent-based authorization, durable execution and rollouts. |
 | 54 | [[Auth, Pricing & Securing OpenClaw]] | Security, Privacy & Governance | 10 | pending |  |
 | 55 | [[Agent Sandboxes & Harnesses]] | Security, Privacy & Governance | 8 | pending |  |
 | 56 | [[Trust in Software Factories]] | Security, Privacy & Governance | 8 | pending |  |
