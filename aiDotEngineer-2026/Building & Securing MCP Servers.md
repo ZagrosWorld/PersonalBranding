@@ -27,7 +27,7 @@ Shrink the attack surface, constrain inputs, return only what's needed. Related:
 Streamable HTTP with OAuth for production.
 
 ### 3. Context economy
-Tool bloat vs. CLI wrappers. Related: [[Context Engineering]].
+Tool bloat vs. CLI wrappers. Related: [[Agent Context Management & Simulation]].
 
 ### 4. Code execution as a primitive
 Running untrusted code went from CVE to core architecture. Related: [[Agent Sandboxes & Harnesses]].
