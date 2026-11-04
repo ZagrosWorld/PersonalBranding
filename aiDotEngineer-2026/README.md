@@ -3,7 +3,7 @@
 - **Source:** https://www.youtube.com/@aiDotEngineer/videos
 - **Range:** videos published in 2026
 - **Videos:** 866 in 87 batches of ~10
-- **Progress:** 60/87 batches done
+- **Progress:** 70/87 batches done
 
 | # | Batch | Parent theme | Videos | Status | Summary |
 |---|---|---|---|---|---|
@@ -67,16 +67,16 @@
 | 58 | [[Agentic & Code Security]] | Security, Privacy & Governance | 11 | done | Shadow AI and AIBOMs, threat modeling, external agent firewalls, security agents and Secure by Design. |
 | 59 | [[Identity & AI UX]] | Security, Privacy & Governance | 8 | done | Agent identity pillars and CIBA, auth.md signup, sandbox failure modes, AI UX pillars, and human stock pickers. |
 | 60 | [[Continuous Compute & Kubernetes]] | Inference, Infra & Hardware | 6 | done | Continuous agent validation, ACP/acpx, Hugging Face Hub scaling with KEDA, Pareto-efficient models and RunPod serverless GPUs. |
-| 61 | [[Frontier AI at Home]] | Inference, Infra & Hardware | 12 | pending |  |
-| 62 | [[Small Models & Agent Computers]] | Inference, Infra & Hardware | 12 | pending |  |
-| 63 | [[Inference Engines & KV Cache]] | Inference, Infra & Hardware | 9 | pending |  |
-| 64 | [[Compute, Data & Continual Learning]] | Inference, Infra & Hardware | 8 | pending |  |
-| 65 | [[Forward Deployed Engineering]] | Inference, Infra & Hardware | 12 | pending |  |
-| 66 | [[Deploying AI Apps at Scale]] | Inference, Infra & Hardware | 12 | pending |  |
-| 67 | [[Voice AI & Generative Media]] | Voice & Multimodal | 11 | pending |  |
-| 68 | [[Voice Agent Engineering]] | Voice & Multimodal | 11 | pending |  |
-| 69 | [[Vision, TTS & MLX]] | Voice & Multimodal | 7 | pending |  |
-| 70 | [[Chat Agents Get a Voice]] | Voice & Multimodal | 10 | pending |  |
+| 61 | [[Frontier AI at Home]] | Inference, Infra & Hardware | 12 | done | Batch 61: frontier models locally, accessibility, evals |
+| 62 | [[Small Models & Agent Computers]] | Inference, Infra & Hardware | 12 | done | Batch 62: small models, agent computers, inference serving |
+| 63 | [[Inference Engines & KV Cache]] | Inference, Infra & Hardware | 9 | done | Batch 63: inference engines, KV cache, vLLM |
+| 64 | [[Compute, Data & Continual Learning]] | Inference, Infra & Hardware | 8 | done | Batch 64: compute, data, continual learning |
+| 65 | [[Forward Deployed Engineering]] | Inference, Infra & Hardware | 12 | done | Batch 65: forward deployed engineering |
+| 66 | [[Deploying AI Apps at Scale]] | Inference, Infra & Hardware | 12 | done | Batch 66: control planes, agent payments, new app layer, AI M&A |
+| 67 | [[Voice AI & Generative Media]] | Voice & Multimodal | 11 | done | Batch 67: diffusion, hybrid RAG, full-duplex voice, guitar speech |
+| 68 | [[Voice Agent Engineering]] | Voice & Multimodal | 11 | done | Batch 68: turn-taking, latency, state machines, voice observability |
+| 69 | [[Vision, TTS & MLX]] | Voice & Multimodal | 7 | done | Batch 69: MLX on-device, TTS, Spotify semantic IDs, voice-in visuals-out |
+| 70 | [[Chat Agents Get a Voice]] | Voice & Multimodal | 10 | done | Batch 70: ElevenLabs voice SDKs, PR bottleneck, act/confirm/stop, MiniMax M3 |
 | 71 | [[Gemini Multimodal & On-Device]] | Voice & Multimodal | 11 | pending |  |
 | 72 | [[MCP Apps & Generative UI]] | MCP & Tool Integration | 11 | pending |  |
 | 73 | [[Building & Securing MCP Servers]] | MCP & Tool Integration | 10 | pending |  |
