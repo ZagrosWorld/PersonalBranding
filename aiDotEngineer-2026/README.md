@@ -3,7 +3,7 @@
 - **Source:** https://www.youtube.com/@aiDotEngineer/videos
 - **Range:** videos published in 2026
 - **Videos:** 866 in 87 batches of ~10
-- **Progress:** 70/87 batches done
+- **Progress:** 87/87 batches done
 
 | # | Batch | Parent theme | Videos | Status | Summary |
 |---|---|---|---|---|---|
@@ -77,20 +77,20 @@
 | 68 | [[Voice Agent Engineering]] | Voice & Multimodal | 11 | done | Batch 68: turn-taking, latency, state machines, voice observability |
 | 69 | [[Vision, TTS & MLX]] | Voice & Multimodal | 7 | done | Batch 69: MLX on-device, TTS, Spotify semantic IDs, voice-in visuals-out |
 | 70 | [[Chat Agents Get a Voice]] | Voice & Multimodal | 10 | done | Batch 70: ElevenLabs voice SDKs, PR bottleneck, act/confirm/stop, MiniMax M3 |
-| 71 | [[Gemini Multimodal & On-Device]] | Voice & Multimodal | 11 | pending |  |
-| 72 | [[MCP Apps & Generative UI]] | MCP & Tool Integration | 11 | pending |  |
-| 73 | [[Building & Securing MCP Servers]] | MCP & Tool Integration | 10 | pending |  |
-| 74 | [[MCP, Web & Edge AI]] | MCP & Tool Integration | 11 | pending |  |
-| 75 | [[MCP Registries, Gateways & Future]] | MCP & Tool Integration | 6 | pending |  |
-| 76 | [[AI Product Design & Production]] | Product, Leadership & Careers | 12 | pending |  |
-| 77 | [[AI-Native Engineering Teams]] | Product, Leadership & Careers | 12 | pending |  |
-| 78 | [[Product Engineering & Enterprise Sales]] | Product, Leadership & Careers | 9 | pending |  |
-| 79 | [[RL & Post-Training]] | Training, Fine-Tuning & RL | 11 | pending |  |
-| 80 | [[Small & On-Device Models]] | Training, Fine-Tuning & RL | 12 | pending |  |
-| 81 | [[Diffusion & Scaling Laws]] | Training, Fine-Tuning & RL | 9 | pending |  |
-| 82 | [[Agent Skills]] | Context Engineering & Prompting | 11 | pending |  |
-| 83 | [[Prompt Engineering & DSPy]] | Context Engineering & Prompting | 10 | pending |  |
-| 84 | [[Skill Scaling & Task Separation]] | Context Engineering & Prompting | 9 | pending |  |
-| 85 | [[Durable Agents & Workflows]] | Multi-Agent & Orchestration | 9 | pending |  |
-| 86 | [[Multi-Agent Architectures]] | Multi-Agent & Orchestration | 6 | pending |  |
-| 87 | [[Healthcare, Biology & Industry AI]] | Industry & Domain Applications | 7 | pending |  |
+| 71 | [[Gemini Multimodal & On-Device]] | Voice & Multimodal | 11 | done | Gemini multimodal APIs and on-device models |
+| 72 | [[MCP Apps & Generative UI]] | MCP & Tool Integration | 11 | done | MCP Apps and generative UI |
+| 73 | [[Building & Securing MCP Servers]] | MCP & Tool Integration | 10 | done | Building, testing and securing MCP servers |
+| 74 | [[MCP, Web & Edge AI]] | MCP & Tool Integration | 11 | done | Agent-ready web, WebMCP, scraping and private inference |
+| 75 | [[MCP Registries, Gateways & Future]] | MCP & Tool Integration | 6 | done | Enterprise MCP registries, gateways and open ecosystem |
+| 76 | [[AI Product Design & Production]] | Product, Leadership & Careers | 12 | done | Product design, human judgment, autonomous SRE and agent recipes |
+| 77 | [[AI-Native Engineering Teams]] | Product, Leadership & Careers | 12 | done | Frontier development, velocity sickness and design engineering |
+| 78 | [[Product Engineering & Enterprise Sales]] | Product, Leadership & Careers | 9 | done | Adaptive harnesses, product sense, LLM gateways and speed trade-offs |
+| 79 | [[RL & Post-Training]] | Training, Fine-Tuning & RL | 11 | done | RLVR, reward hacking, async RL infra and taste |
+| 80 | [[Small & On-Device Models]] | Training, Fine-Tuning & RL | 12 | done | Small specialized models, edge runtimes and self-healing pipelines |
+| 81 | [[Diffusion & Scaling Laws]] | Training, Fine-Tuning & RL | 9 | done | Diffusion speedups, text diffusion, task fidelity and resilient training |
+| 82 | [[Agent Skills]] | Context Engineering & Prompting | 11 | done | Agent skills, progressive disclosure and Paperclip |
+| 83 | [[Prompt Engineering & DSPy]] | Context Engineering & Prompting | 10 | done | Prompt as punch card, DSPy and context engineering |
+| 84 | [[Skill Scaling & Task Separation]] | Context Engineering & Prompting | 9 | done | Codified judgment, token efficiency and company brains |
+| 85 | [[Durable Agents & Workflows]] | Multi-Agent & Orchestration | 9 | done | Durable agents, resumable streams and verifiable continual learning |
+| 86 | [[Multi-Agent Architectures]] | Multi-Agent & Orchestration | 6 | done | Multi-agent missions, swarms and due diligence |
+| 87 | [[Healthcare, Biology & Industry AI]] | Industry & Domain Applications | 7 | done | World models, AI transformation, relationship AI and x402 |
