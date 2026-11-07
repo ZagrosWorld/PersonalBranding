@@ -15,6 +15,8 @@ Up: [[Harness Engineering & Agent Surfaces]]
 
 Captions render the company as "Amnara" or "Unara"; the metadata title says Omnara.
 
+Coverage (audit 2026-11-07): all 390 caption segments, 0:00–15:11, read end to end from the saved JSON.
+
 ## TL;DR
 - An agent's identity is not the model, runtime or sandbox. It's the **append-only event log**: every input, output, tool call and result, permission and failure. Skyrim analogy: the character is the save file, not the PlayStation ([0:32](https://youtu.be/UPwGaM2MKHY?t=32)).
 - The loop is disposable: reconstruct state from the log → model proposes → append → run tool → append. Any worker can claim a session, advance it one step and disappear.
@@ -39,6 +41,13 @@ flowchart LR
   LOG --> FK[Forks<br/>branch per model/strategy]
   LOG --> SH[Shared access<br/>teammate, manager, other agent]
 ```
+
+## Additional source detail (audit)
+- **Speaker and format** ([0:00](https://youtu.be/UPwGaM2MKHY?t=0)–[0:10](https://youtu.be/UPwGaM2MKHY?t=10), [15:00](https://youtu.be/UPwGaM2MKHY?t=900)–[15:05](https://youtu.be/UPwGaM2MKHY?t=905)): Ishaan, CEO of Omnara ("Amnara" and "Unara" in captions). It appears to be a recorded talk with no audience interaction: "thanks for tuning in", and no Q&A.
+- **Skyrim detail** ([0:20](https://youtu.be/UPwGaM2MKHY?t=20)–[1:02](https://youtu.be/UPwGaM2MKHY?t=62)): if your PlayStation "bursts into flames", you download the save from the cloud and resume exactly where you were.
+- **Failure catalogue** ([13:00](https://youtu.be/UPwGaM2MKHY?t=780)–[13:20](https://youtu.be/UPwGaM2MKHY?t=800)): workers crash, machines restart, sandboxes disappear, tool calls time out, providers fail, users disconnect. If the agent is a running process "that's extremely terrifying"; if it's the log, it's "an execution detail".
+- **Why ownership matters** ([12:00](https://youtu.be/UPwGaM2MKHY?t=720)–[12:25](https://youtu.be/UPwGaM2MKHY?t=745)): agents are "arguably the most intimate piece of technology you'll ever run". The log records your personal and company data, workflows and decisions. If it lives under a provider's policies and systems, they "don't just host your agent. They own it."
+- **Launch status** ([14:02](https://youtu.be/UPwGaM2MKHY?t=842)–[14:15](https://youtu.be/UPwGaM2MKHY?t=855)): the platform "may be released by the time this recording comes out or there may still be a waitlist".
 
 ## Numbers
 None, apart from the example "thousands of agents" per process.

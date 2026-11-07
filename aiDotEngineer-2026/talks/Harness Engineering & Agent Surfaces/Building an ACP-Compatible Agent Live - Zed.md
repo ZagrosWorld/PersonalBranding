@@ -13,6 +13,8 @@ Up: [[Harness Engineering & Agent Surfaces]]
 
 # Building an ACP-Compatible Agent Live — Bennet Fenner (Zed)
 
+Coverage (audit 2026-11-07): all 465 caption segments, 0:14–18:05, read end to end from the saved JSON.
+
 ## TL;DR
 - Every lab ships its own terminal UI (Claude Code, Codex, Gemini CLI). Zed created the **Agent Client Protocol (ACP)**, a JSON-RPC protocol "similar to like MCP or uh LSP", so any agent can plug into any client's UI ([0:45](https://youtu.be/HsxQICTLF84?t=45)).
 - Adoption claims: agents through adapters or built-in ACP modes (OpenCode, Cursor CLI), and "up to 40" clients (JetBrains, Obsidian; OpenClaw is both client and agent) ([1:16](https://youtu.be/HsxQICTLF84?t=76)).
@@ -42,6 +44,15 @@ sequenceDiagram
   A-->>C: stop reason
 ```
 Transport is standard IO; a remote transport is in progress with JetBrains (Q&A, [17:27](https://youtu.be/HsxQICTLF84?t=1047)).
+
+## Additional source detail (audit)
+- **Speaker** ([0:14](https://youtu.be/HsxQICTLF84?t=14)–[0:20](https://youtu.be/HsxQICTLF84?t=20), [2:01](https://youtu.be/HsxQICTLF84?t=121)–[2:10](https://youtu.be/HsxQICTLF84?t=130)): Bennett at Zed, a self-described Rust developer with "basically zero clue about TypeScript".
+- **Required methods, precisely** ([4:00](https://youtu.be/HsxQICTLF84?t=240)–[6:40](https://youtu.be/HsxQICTLF84?t=400)): he calls `initialize`, `authenticate` (a no-op because the key comes from an env var), `newSession` and `prompt` the "four minimal things". Cancellation is a "nice to have", though simple. Text-only: the helper ignores non-text content blocks.
+- **Zed wiring** ([6:40](https://youtu.be/HsxQICTLF84?t=400)–[7:00](https://youtu.be/HsxQICTLF84?t=420)): no special code. Zed is told an ACP agent exists and how to run it (`node` plus the path to `agent.js`).
+- **Debug view walkthrough** ([7:10](https://youtu.be/HsxQICTLF84?t=430)–[7:55](https://youtu.be/HsxQICTLF84?t=475)): before streaming was added, the debug view showed `session/new` → session ID → `prompt` → stop reason, with no tokens in the UI.
+- **Session updates as notifications** ([9:00](https://youtu.be/HsxQICTLF84?t=540)–[9:40](https://youtu.be/HsxQICTLF84?t=580)): they aren't request/response and "can happen at any time". Tool-call metadata (title, kind) drives Zed's icons.
+- **Edit demo** ([14:00](https://youtu.be/HsxQICTLF84?t=840)–[14:40](https://youtu.be/HsxQICTLF84?t=880)): asking for a "hello world" comment should produce a diff over ACP, but the connection misbehaved ("no time to debug right now").
+- **Demo code status** ([16:50](https://youtu.be/HsxQICTLF84?t=1010)–[17:00](https://youtu.be/HsxQICTLF84?t=1020)): the repo was still empty at talk time ("I'm going to upload it in a second").
 
 ## Numbers
 - Up to 40 ACP clients (his claim). The demo agent took about 15 minutes to build.

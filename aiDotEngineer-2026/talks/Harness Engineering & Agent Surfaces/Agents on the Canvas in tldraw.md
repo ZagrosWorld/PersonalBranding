@@ -13,6 +13,8 @@ Up: [[Harness Engineering & Agent Surfaces]]
 
 # Agents on the Canvas in tldraw — Steve Ruiz (tldraw)
 
+Coverage (audit 2026-11-07): all 579 caption segments, 0:14–19:39, read end to end from the saved JSON.
+
 ## TL;DR
 - tldraw is three things: a whiteboard, a London startup, and a React canvas SDK (used inside Replit's agent canvas, Luma AI's canvas, and Google Stitch's annotate mode).
 - How it evolved:
@@ -42,6 +44,17 @@ flowchart LR
   end
   AGENT[Claude / local agent] --> EP
 ```
+
+## Additional source detail (audit)
+- **Speaker and SDK footprint** ([0:14](https://youtu.be/sPUjIBH5Cwg?t=14)–[1:45](https://youtu.be/sPUjIBH5Cwg?t=105)): Steve Ruiz of tldraw. In Google Stitch only the annotate mode uses tldraw ("It's a Angular app"). The canvas itself is just React components, and part of his job is building demos that prove the SDK.
+- **Make Real context** ([2:00](https://youtu.be/sPUjIBH5Cwg?t=120)–[3:20](https://youtu.be/sPUjIBH5Cwg?t=200)): it was one of the first projects to "break containment" in 2023, before Lovable and before "vibe coding" was coined. He leaks and rotates his API keys every time he gives the demo.
+- **Collaborator demo** ([5:00](https://youtu.be/sPUjIBH5Cwg?t=300)–[6:20](https://youtu.be/sPUjIBH5Cwg?t=380)): "make the cat blow out the candle" shows the model understanding concepts the app has no notion of. Several prompts can run on different parts of the canvas at once.
+- **Sidebar-agent uses** ([8:50](https://youtu.be/sPUjIBH5Cwg?t=530)–[9:50](https://youtu.be/sPUjIBH5Cwg?t=590)): it has worked well in design apps (Lovelace, MagicPath, as heard) and education. His live example filled out a D&D character sheet ("Oh, I'm a fighter").
+- **Fairies details** ([10:02](https://youtu.be/sPUjIBH5Cwg?t=602)–[12:00](https://youtu.be/sPUjIBH5Cwg?t=720)): he drew all the sprites. Fairies "don't like to be held for very long". The group demo used named fairies ("Helen, and Joan"). They were built around October–December of the previous year, while the industry was working out agent orchestration.
+- **Real-work demo** ([13:00](https://youtu.be/sPUjIBH5Cwg?t=780)–[14:50](https://youtu.be/sPUjIBH5Cwg?t=890)): the fairies were asked to wireframe an ebook-reader app from a long description, and it completed during the talk.
+- **Desktop rationale** ([13:48](https://youtu.be/sPUjIBH5Cwg?t=828)–[15:00](https://youtu.be/sPUjIBH5Cwg?t=900)): the Electron wrapper was built "over the holidays" by asking Claude to add the HTTP server. On an offline file-based app, "You could hurt yourself, I guess". Code-to-diagram-to-code round trips are possible.
+- **Spotify anecdote attribution** ([16:15](https://youtu.be/sPUjIBH5Cwg?t=975)–[16:40](https://youtu.be/sPUjIBH5Cwg?t=1000)): it was teammate Max.
+- **Close** ([19:00](https://youtu.be/sPUjIBH5Cwg?t=1140)–[19:30](https://youtu.be/sPUjIBH5Cwg?t=1170)): he invites people to play with the fairies. Follow @tldraw and @SteveRuizOK on X. No Q&A.
 
 ## Numbers
 None. The demos were live and partly failed ("Terrible demo", and the interactive-slider demo didn't finish).

@@ -13,12 +13,14 @@ Up: [[Agent Context Limits & Speed]]
 
 # How Secrets Leak Through AI Agents — Joshua Mo (Venice AI)
 
+Coverage (audit 2026-11-07): all 302 caption segments, 0:12–15:07, read end to end from the saved JSON.
+
 ## TL;DR
 - The model is only one part of an agentic system. The process built around it (logs, runtimes, tools) is where data leaks.
 - In the common anti-pattern, the runtime fetches a secret from a vault (1Password, HashiCorp Vault) and **passes it to the LLM reasoning layer**. From there it can be exfiltrated through a tool call, or end up in training data.
 - The fix is to bind the vault to the **agent runtime (execution layer)**, not the reasoning layer. The LLM produces non-deterministic intents, and a deterministic runtime injects the credentials.
 - Other patterns: hashed IDs instead of personal data, split-key custody (separate read and write key halves), revocable handles, narrow agent scope (load only the MCP tool you need), and a prompt-injection classifier in front of the agent (LLM-based, vector search, or in-memory).
-- Sandboxes (Firecracker, EC2 in a VPC) help but are "a cure all" (he says sandboxing "doesn't act as" one) while internet access is on. TEEs with attestation make inference provably private. Confidential tool calls are still unsolved.
+- Sandboxes (Firecracker, EC2 in a VPC) help, but sandboxing "doesn't act as a cure all": with internet access on, an agent can still exfiltrate data. TEEs with attestation make inference provably private. Confidential tool calls are still unsolved.
 
 ## The problem
 With logging, "you can also accidentally store prompts and secrets by default if you're not careful" ([5:20](https://youtu.be/xn8EsW0wxyc?t=320)). In typical runtimes, "the secrets get fed directly to the LLM" ([6:24](https://youtu.be/xn8EsW0wxyc?t=384)). One breach can cost the enterprise customer behind "almost 90% of your annual revenue" (his hypothetical, [1:46](https://youtu.be/xn8EsW0wxyc?t=106)).
@@ -39,6 +41,13 @@ flowchart LR
   end
   X --> Storage
 ```
+
+## Additional source detail (audit)
+- **Venice positioning** ([1:03](https://youtu.be/xn8EsW0wxyc?t=63)–[4:00](https://youtu.be/xn8EsW0wxyc?t=240)). This is vendor context. Venice describes itself as "private and unrestricted", "100% open AI compatible", storing no prompts or conversations, with a Studio for video, audio and image generation and transcription. It has privacy tiers: "private by default" anonymizes the user footprint when routing to providers like OpenAI and Claude, and some models are hosted in TEEs. Polled results from video generation are stored as encrypted payloads under split-key custody, so "neither can the team" read them if their accounts are compromised.
+- **Observability primer** ([5:02](https://youtu.be/xn8EsW0wxyc?t=302)–[5:30](https://youtu.be/xn8EsW0wxyc?t=330)): traces are spans of work over time, metrics are counters and gauges, and logs are the messages. Logs are where prompts and secrets get stored by default.
+- **Handles** ([7:50](https://youtu.be/xn8EsW0wxyc?t=470)–[8:20](https://youtu.be/xn8EsW0wxyc?t=500)): example of a database pool behind a revocable handle. He calls this important for JWT and session-key authorization.
+- **Exfiltration path** ([9:00](https://youtu.be/xn8EsW0wxyc?t=540)–[9:20](https://youtu.be/xn8EsW0wxyc?t=560)): an API key pulled from the vault into the agent context can leave on a tool call to a bad actor's web server.
+- **Confidential tool calls** ([14:00](https://youtu.be/xn8EsW0wxyc?t=840)–[14:50](https://youtu.be/xn8EsW0wxyc?t=890)): Venice also offers end-to-end encryption. The tension is keeping an ergonomic API while returning fully encrypted tool calls. A "very reliable solution" would let providers own the compute layer where tool calls run.
 
 ## Numbers
 - The "almost 90% of your annual revenue" figure is a hypothetical example, not data.
@@ -67,7 +76,7 @@ flowchart LR
 Venice AI (private inference, TEE models, attestation verifier, Studio), Rig (Rust AI framework; he was its lead maintainer), OpenClaw, 1Password, HashiCorp Vault, Qdrant ("quadrant" in the caption), LanceDB, Firecracker, AWS EC2/VPC, Cursor, Claude Code, MCP. Model names as heard: GLM 5.2, "Kimmy 2.7".
 
 ## Q&A
-None. The talk ended abruptly.
+None. After a pause near the end ("sorry, just give me a sec") he closed with "Yeah that's it. Thank you for listening."
 
 ## Our analysis: layered context for Mahdi
 - **Reliable AI:** the same brain/hands split as [[Brains vs Hands - How to Run AI Agents Safely in Production]], here applied to secrets.

@@ -13,6 +13,8 @@ Up: [[Agent Context Limits & Speed]]
 
 # Your AI Agent Wants Your Data — Jeff Smith (Oracle)
 
+Coverage (audit 2026-11-07): all 615 caption segments, 0:01–21:35, read end to end from the saved JSON.
+
 ## TL;DR
 - Natural-language-to-SQL is "amazing, but I think it's dangerous": queries that return data can still answer the wrong question, and brute-forcing the dictionary wastes tokens ([6:46](https://youtu.be/LnQce-eHm8k?t=406)).
 - **Curated reports as tools:** load existing team reports (from SharePoint or network drives) with descriptions, sample questions and parameters. Expose just two MCP tools, list reports and execute report, not 500 tools. The LLM can pick the wrong report but can't write the wrong SQL.
@@ -39,6 +41,18 @@ flowchart LR
   DB --> DDS[Deep data security<br/>strip results per user role]
   DDS --> AG
 ```
+
+## Additional source detail (audit)
+- **Speaker** ([0:01](https://youtu.be/LnQce-eHm8k?t=1)–[0:30](https://youtu.be/LnQce-eHm8k?t=30), [21:02](https://youtu.be/LnQce-eHm8k?t=1262)): Jeff Smith, Oracle. His early lesson: no matter the tool, "what people want are Excel spreadsheets".
+- **Single-database pitch** ([1:40](https://youtu.be/LnQce-eHm8k?t=100)–[3:20](https://youtu.be/LnQce-eHm8k?t=200)). This is vendor context: vectors are stored alongside relational data, plus graph and other data types added over "30 years", behind "a single SQL interface". The point is to avoid replicating data across "eight or nine different platforms", so one MCP server covers it all.
+- **Business-user use case framing** ([5:01](https://youtu.be/LnQce-eHm8k?t=301)–[6:40](https://youtu.be/LnQce-eHm8k?t=400)): he calls it the last use case businesses take on but "the biggest return for your buck". Admins (DBAs, sysadmins, DevOps) get to try MCP first, but far more people field SVP questions like "How many widgets did we sell last month?" by building spreadsheets from BI Publisher and data marts. People never run out of questions, only time.
+- **MCP apps** ([11:01](https://youtu.be/LnQce-eHm8k?t=661)–[11:10](https://youtu.be/LnQce-eHm8k?t=670)): introduced in the spec "in July". Oracle says database GUIs inside the agent are "coming later this year".
+- **No staging mirror** ([12:05](https://youtu.be/LnQce-eHm8k?t=725)–[12:20](https://youtu.be/LnQce-eHm8k?t=740)): "Everyone here has a test environment that mirrors production, right? No?" That gap is why the Data Guard standby is useful.
+- **Cost-based optimizer** ([13:50](https://youtu.be/LnQce-eHm8k?t=830)–[14:20](https://youtu.be/LnQce-eHm8k?t=860)): plans come from data profiles (for example, unique values per column), so fresh statistics matter.
+- **Retrieve context tool** ([18:00](https://youtu.be/LnQce-eHm8k?t=1080)–[18:10](https://youtu.be/LnQce-eHm8k?t=1090)): annotations can be pulled back for AI vector search.
+- **Strava demo data** ([18:30](https://youtu.be/LnQce-eHm8k?t=1110)–[19:10](https://youtu.be/LnQce-eHm8k?t=1150)): his own run and ride data mixes units of measure and time, and some columns aren't what they seem. After annotation, questions like "what kind of workout should I do next week?" get answered more easily.
+- **Role example** ([20:00](https://youtu.be/LnQce-eHm8k?t=1200)–[20:20](https://youtu.be/LnQce-eHm8k?t=1220)): "Jeff is an HR manager. He's allowed to see everyone's salary", but a colleague like Tara wouldn't see them.
+- **Roadmap** ([20:20](https://youtu.be/LnQce-eHm8k?t=1220)–[21:02](https://youtu.be/LnQce-eHm8k?t=1262)): skills delivered via tools, and automated RAG pipelines (CLI ingest, with snippets and vectors returned over MCP).
 
 ## Numbers
 - 500 reports exposed as 2 tools rather than 500 ([9:21](https://youtu.be/LnQce-eHm8k?t=561)).

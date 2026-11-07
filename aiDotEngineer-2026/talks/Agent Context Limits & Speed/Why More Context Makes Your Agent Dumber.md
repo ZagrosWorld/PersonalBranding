@@ -13,6 +13,8 @@ Up: [[Agent Context Limits & Speed]]
 
 # Why More Context Makes Your Agent Dumber — Nupur Sharma (Qodo)
 
+Coverage (audit 2026-11-07): all 602 caption segments, 0:14–26:14, read end to end from the saved JSON.
+
 ## TL;DR
 - Models attend to the start and end of the context but drop the middle, which she calls a "U curve" ([2:52](https://youtu.be/EcqMYoIV57A?t=172)). Dumping more context in doesn't make results smarter.
 - She compares context-optimization strategies by cost and effort: context engine (struggles past 600–700 repos), hierarchical summarization, knowledge graph, iterative retrieval ("library card") and self-correction with a critic node.
@@ -43,6 +45,15 @@ Strategy trade-offs, as she describes them:
 - **Knowledge graph:** high developer effort; "works wonder" for cross-file or cross-repo dependencies.
 - **Iterative retrieval:** an index "like a library card"; low developer input, some cost. Her default for in-house agents ([6:59](https://youtu.be/EcqMYoIV57A?t=419)).
 - **Self-correction:** a critic node checks against the original goal; adds latency.
+
+## Additional source detail (audit)
+- **Speaker** ([0:14](https://youtu.be/EcqMYoIV57A?t=14)–[0:40](https://youtu.be/EcqMYoIV57A?t=40)): Nupur, at Qodo (agentic code review), with a DevSecOps background: from deterministic pipelines that "crash... we fix them" to agents where "nothing is deterministic".
+- **Evolution** ([1:03](https://youtu.be/EcqMYoIV57A?t=63)–[2:30](https://youtu.be/EcqMYoIV57A?t=150)): static 4K prompts, then tool loops where the tool "does not know where to stop", then multi-agent systems whose agents "clash in their understandings".
+- **Which model where** ([11:00](https://youtu.be/EcqMYoIV57A?t=660)–[12:20](https://youtu.be/EcqMYoIV57A?t=740)): planning, discovery, tool choice and "next possible action" go to dynamic high-reasoning models. Final result shaping and critic checks go to cheaper models, which only compare goal and result.
+- **Why calibration needs context** ([17:55](https://youtu.be/EcqMYoIV57A?t=1075)–[18:10](https://youtu.be/EcqMYoIV57A?t=1090)): healthcare, retail and finance teams can use the same Java framework differently, so the reviewer must learn what matters to each team.
+- **Human analogy** ([21:01](https://youtu.be/EcqMYoIV57A?t=1261)–[22:00](https://youtu.be/EcqMYoIV57A?t=1320)): senior engineer, security reviewer (hard-coded API keys, SQL injection), and ISO or SOC 2 auditor ("sock to" in captions) asking about change logging.
+- **Weighting detail** ([24:10](https://youtu.be/EcqMYoIV57A?t=1450)–[26:00](https://youtu.be/EcqMYoIV57A?t=1560)): findings are segmented (error vs recommendation). Weights rise or fall with acceptance and with whether past PRs implemented similar fixes. A **rule** is always highlighted. A **bug** finding the reviewer rejects repeatedly ("10 times") gets less weight. She recalls "a tough argument" with a developer who habitually hard-coded API keys.
+- **Without uploaded rules** ([23:00](https://youtu.be/EcqMYoIV57A?t=1380)–[23:15](https://youtu.be/EcqMYoIV57A?t=1395)): the out-of-box mode relies on PR history, so organization-specific findings shouldn't be expected.
 
 ## Numbers
 - 4K context windows in the static-prompt era.

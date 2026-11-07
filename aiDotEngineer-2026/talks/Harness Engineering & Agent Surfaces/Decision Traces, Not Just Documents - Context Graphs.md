@@ -13,6 +13,8 @@ Up: [[Harness Engineering & Agent Surfaces]]
 
 # Decision Traces, Not Just Documents — Zach Blumenfeld (Neo4j)
 
+Coverage (audit 2026-11-07): all 471 caption segments, 0:14–19:57, read end to end from the saved JSON.
+
 ## TL;DR
 - A knowledge base helps an agent **answer questions correctly**. A **context graph** holds what it needs to **make better decisions**: past decision traces, precedents, causal chains and the reasons behind them. He credits Foundation Capital with popularizing the idea "back in December" ([1:16](https://youtu.be/B9h9ovW5H9U?t=76)).
 - Demo, a financial-analyst agent on a credit-increase request: without traces it gives a risk score and a recommended review; with traces it gives a reject or accept decision and the reasons, found through **find precedents**.
@@ -39,6 +41,15 @@ flowchart LR
   PS --> AG
   AG --> D[Decision: reject/accept + why]
 ```
+
+## Additional source detail (audit)
+- **Speaker** ([0:14](https://youtu.be/B9h9ovW5H9U?t=14)–[0:40](https://youtu.be/B9h9ovW5H9U?t=40)): Zach at Neo4j. He recently moved from technical marketing to a research engineering role.
+- **Real caption gaps (source, not view)**: the saved captions have silent stretches at about 5:07–5:28, 5:36–6:14 and 6:39–6:53. The model-description passage around 3:30–4:05 is also fragmentary (audio problems; "Can you hear me now?" at [11:00](https://youtu.be/B9h9ovW5H9U?t=660)). Parts of the context-graph data model and the first demo walkthrough are only partly recoverable. A 34 s gap at about 18:40–19:16 hides the final question, which is inferred from his answer about writing traces.
+- **Demo specifics** ([6:03](https://youtu.be/B9h9ovW5H9U?t=363)–[7:00](https://youtu.be/B9h9ovW5H9U?t=420)): the credit-request customer is "Jessica". Context retrieval pulls her profile, then decision traces, then hybrid precedent search.
+- **Scaffolder** ([8:20](https://youtu.be/B9h9ovW5H9U?t=500)–[10:00](https://youtu.be/B9h9ovW5H9U?t=600)): described as "just recently created a little month ago", analogous to create-react-app or create-next-app. The example command specifies app name, domain, framework (Pydantic AI) and demo data (fixture JSON). Setup "takes a few minutes".
+- **Healthcare domain run** ([11:00](https://youtu.be/B9h9ovW5H9U?t=660)–[11:30](https://youtu.be/B9h9ovW5H9U?t=690)): a question about prescription medications returned results, a schema visualization and browsable traces. FinServ is another built-in domain.
+- **Maturity** ([12:56](https://youtu.be/B9h9ovW5H9U?t=776)–[13:05](https://youtu.be/B9h9ovW5H9U?t=785), [18:10](https://youtu.be/B9h9ovW5H9U?t=1090)–[18:30](https://youtu.be/B9h9ovW5H9U?t=1110)): "just getting started", open source, "a little bit rougher on the edges".
+- **Temporal follow-up** ([16:30](https://youtu.be/B9h9ovW5H9U?t=990)–[16:50](https://youtu.be/B9h9ovW5H9U?t=1010)): on a follow-up about automatic time-aware handling, "I don't know if it does that quite yet".
 
 ## Numbers
 - "22 built-in domain[s]" in create-context-graph ([12:04](https://youtu.be/B9h9ovW5H9U?t=724)).

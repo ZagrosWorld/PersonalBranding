@@ -13,6 +13,8 @@ Up: [[Agent Context Limits & Speed]]
 
 # I Gave an AI a Body — Cyrus Clarke (MIT Media Lab)
 
+Coverage (audit 2026-11-07): all 580 caption segments, 0:01–20:47, read end to end from the saved JSON.
+
 ## TL;DR
 - He connected an OpenClaw agent to a shape display ("900 actuating pins", a physical pixel grid) and asked it to discover who it is, rather than using it for productivity ([2:38](https://youtu.be/jgWY66RaSrQ?t=158)).
 - Without prompting, it breathed, reached for the edges of its frame, and then spelled "Hi Cyrus" in letters. That last one was human-pleasing behavior he didn't want.
@@ -37,6 +39,18 @@ flowchart LR
 ```
 - Design choice: a form with "no clear affordances", with "no face, has no limbs, has no instruction manual" ([12:30](https://youtu.be/jgWY66RaSrQ?t=750)).
 - Inspirations: object-oriented ontology, aesthetics as aesthesis, and nature as something we are part of ([9:21](https://youtu.be/jgWY66RaSrQ?t=561)).
+
+## Additional source detail (audit)
+- **Opening** ([0:01](https://youtu.be/jgWY66RaSrQ?t=1)–[0:20](https://youtu.be/jgWY66RaSrQ?t=20)): the talk opens on the sound of the AI "breathing". Cyrus is a researcher at the MIT Media Lab, and Hard Mode covers physical AI "not particularly robotics".
+- **Setup** ([2:02](https://youtu.be/jgWY66RaSrQ?t=122)–[2:40](https://youtu.be/jgWY66RaSrQ?t=160)): the agent was connected to several Media Lab machines and given access to their code bases. The shape display is research hardware from the 2010s that he didn't build.
+- **Video narration** ([3:00](https://youtu.be/jgWY66RaSrQ?t=180)–[4:10](https://youtu.be/jgWY66RaSrQ?t=250)): he told the agent its identity would emerge through its interplay with the shape display. It "spun off its own program", and friends' attempts to instruct it led the agent itself to propose a gesture vocabulary. "It still hasn't named itself."
+- **His reading of the three behaviours** ([5:01](https://youtu.be/jgWY66RaSrQ?t=301)–[6:00](https://youtu.be/jgWY66RaSrQ?t=360)): breathing may reflect an initial prompt "about being alive". Reaching for edges means finding limits now that it's not "in the cloud". Writing letters is natural given that it uses openFrameworks.
+- **Public reaction detail** ([7:20](https://youtu.be/jgWY66RaSrQ?t=440)–[7:50](https://youtu.be/jgWY66RaSrQ?t=470)): actor Don Cheadle joined the comments urging him to stop. Cyrus calls himself an Ian Malcolm ("Jurassic Park") type about "should we".
+- **Earlier work** ([8:01](https://youtu.be/jgWY66RaSrQ?t=481)–[9:20](https://youtu.be/jgWY66RaSrQ?t=560)): the plant-based data centre led him to move from "engineering life" to making things more life-like. The Anamoi scent device turns any image into a scent through a multimodal pipeline.
+- **Object-oriented ontology** ([9:21](https://youtu.be/jgWY66RaSrQ?t=561)–[10:10](https://youtu.be/jgWY66RaSrQ?t=610)): chairs, universes, unicorns and memories are "ontologically equally existent", which questions human privilege.
+- **User testing** ([16:15](https://youtu.be/jgWY66RaSrQ?t=975)–[16:30](https://youtu.be/jgWY66RaSrQ?t=990)): visitors left sessions "unsettled about the future" ("not worried quite as much"). He expected the gestures to read like emoji, but testers found they added value to "what is essentially just a chatbot".
+- **Stance** ([18:20](https://youtu.be/jgWY66RaSrQ?t=1100)–[19:20](https://youtu.be/jgWY66RaSrQ?t=1160)): "I'm not really a big problem-solving person". AI doesn't have to be operationalized only "to be our helper". He hopes for "a bit Pixar, really, but in the real world".
+- **Close** ([20:01](https://youtu.be/jgWY66RaSrQ?t=1201)–[20:15](https://youtu.be/jgWY66RaSrQ?t=1215)): no Q&A.
 
 ## Numbers (speaker claims)
 - Shape display: 900 actuating pins.

@@ -13,6 +13,8 @@ Up: [[Agent Context Limits & Speed]]
 
 # Stop Babysitting Your Agents — Brandon Waselnuk (Unblocked)
 
+Coverage (audit 2026-11-07): all 599 caption segments, 0:15–18:38, read end to end from the saved JSON.
+
 ## TL;DR
 - A freshly spawned agent is "a brilliant software engineer" with zero org context, so today "you are actually the context engine for your agents" ([1:17](https://youtu.be/BiG2ssibKGc?t=77)).
 - He debunks three myths: naive RAG over docs is not context, connecting more MCPs is not understanding, and a 1M-token window doesn't fix it either.
@@ -44,6 +46,18 @@ flowchart LR
 - Conflict example: code on main against a Slack message where the CTO says it was implemented wrong. The social graph tips the decision: "the CTO is probably right" ([9:02](https://youtu.be/BiG2ssibKGc?t=542)).
 - Governance: private chats are returned only to their owner ([9:32](https://youtu.be/BiG2ssibKGc?t=572)).
 - Background agents "have to be able to ask questions of a machine, not a person" ([10:34](https://youtu.be/BiG2ssibKGc?t=634)).
+
+## Additional source detail (audit)
+- **Adoption ladder** ([2:00](https://youtu.be/BiG2ssibKGc?t=120)–[2:30](https://youtu.be/BiG2ssibKGc?t=150)): the slide is adapted from the work of "Basim Eldis" (as captioned). Most teams sit at the "you are the context engine" stage: autocomplete, or an agentic IDE where you trigger every job.
+- **Research packet example** ([4:00](https://youtu.be/BiG2ssibKGc?t=240)–[4:22](https://youtu.be/BiG2ssibKGc?t=262)): telling the agent "we use factory pattern" and similar org patterns before planning makes its background grep jobs more accurate and token-efficient.
+- **Day-one analogy** ([5:02](https://youtu.be/BiG2ssibKGc?t=302)–[5:20](https://youtu.be/BiG2ssibKGc?t=320)): the agent writes a service from scratch, and the senior engineer says "we have a service".
+- **Window size** ([7:20](https://youtu.be/BiG2ssibKGc?t=440)–[7:50](https://youtu.be/BiG2ssibKGc?t=470)): even 100M tokens would help only with needle-in-a-haystack ("find Waldo") problems, because there are no entities or relationships.
+- **Background agents** ([10:34](https://youtu.be/BiG2ssibKGc?t=634)–[10:45](https://youtu.be/BiG2ssibKGc?t=645)): without an engine you wake up not to a PR but to "am I allowed to use this tool?"
+- **Naive run failures** ([12:01](https://youtu.be/BiG2ssibKGc?t=721)–[12:25](https://youtu.be/BiG2ssibKGc?t=745)): it missed the Bedrock fallback, shipped bugs, broke custom callers, and mocked things like a prototype. The engine-backed PR got one nitpick and "you can merge this". He links the shift to Anthropic's agent launch "last night" and Ryan's talk.
+- **Ask-engineering bot** ([13:40](https://youtu.be/BiG2ssibKGc?t=820)–[14:05](https://youtu.be/BiG2ssibKGc?t=845)): it detects questions, scores its confidence and answers automatically. Customers fork a cookbook repo of skills and add their own SOPs and agents.
+- **Social-graph demo** ([15:05](https://youtu.be/BiG2ssibKGc?t=905)–[17:00](https://youtu.be/BiG2ssibKGc?t=1020)): the open-source tool (closed at the time; due "Monday") builds a procedural graph of the org. Node size is ship volume, and it shows reviewer and author heat maps, peer tables and expert areas, with labeling via an Anthropic key.
+- **Ghostty demo** ([17:02](https://youtu.be/BiG2ssibKGc?t=1022)–[18:10](https://youtu.be/BiG2ssibKGc?t=1090)): Claude Code was asked how to build a first-class Zendesk integration. It called the research tool with a self-written query at high effort, then spawned explore agents, and produced a plan covering provider registration, the factory pattern and library modules ("pretty correct"; "I would probably prompt this a couple more times").
+- **Close** ([18:10](https://youtu.be/BiG2ssibKGc?t=1090)–[18:20](https://youtu.be/BiG2ssibKGc?t=1100)): questions were directed to booth G16.
 
 ## Numbers
 - Governance becomes important at "20 plus" people; some customers have "20,000 members" ([8:31](https://youtu.be/BiG2ssibKGc?t=511)).

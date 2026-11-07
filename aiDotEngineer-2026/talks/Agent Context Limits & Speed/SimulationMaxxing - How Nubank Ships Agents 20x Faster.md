@@ -13,6 +13,8 @@ Up: [[Agent Context Limits & Speed]]
 
 # SimulationMaxxing — Aman Gupta (Nubank) + Shreya Rajpal (Snowglobe)
 
+Coverage (audit 2026-11-07): all 439 caption segments, 0:01–16:29, read end to end from the saved JSON.
+
 ## TL;DR
 - The thesis: "If you generate your eval data in sim instead of waiting on production data you can ship agents 20x faster" ([1:04](https://youtu.be/KMR_RBoCa4M?t=64)).
 - Evals are metrics plus data. Metrics have a playbook (LLM judges aligned to humans, auto-prompt tuning); **data is the bottleneck**, because each agent data point is a stateful multi-turn trajectory.
@@ -39,6 +41,15 @@ flowchart LR
 ```
 - Persona example: "Maria Souza", 34, a designer and first-time credit-card customer, who writes curt one-line messages ([8:46](https://youtu.be/KMR_RBoCa4M?t=526)).
 - Sim-to-real check: eval correlation between sim and real data was "pretty high", and human review was done ([11:22](https://youtu.be/KMR_RBoCa4M?t=682)).
+
+## Additional source detail (audit)
+- **Speakers** ([0:01](https://youtu.be/KMR_RBoCa4M?t=1)–[0:30](https://youtu.be/KMR_RBoCa4M?t=30)): Shreya (as captioned) is CEO of Snowglobe. Aman is a principal machine learning engineer at Nubank. Nubank is "launching in the US real soon".
+- **Support model** ([0:50](https://youtu.be/KMR_RBoCa4M?t=50)–[1:15](https://youtu.be/KMR_RBoCa4M?t=75)): AI handles routine cases end to end, and human experts take "the hardest and longtail cases".
+- **Data cost framing** ([4:01](https://youtu.be/KMR_RBoCa4M?t=241)–[4:10](https://youtu.be/KMR_RBoCa4M?t=250)): the 2018 ML line that "ML work is 85% data work". For agents, the data is far more expensive than structured rows or single-turn QA.
+- **Change cost before sim** ([5:55](https://youtu.be/KMR_RBoCa4M?t=355)–[6:20](https://youtu.be/KMR_RBoCa4M?t=380)): a harness, prompt or tool change takes hours. Offline evals on hand-curated data take days. A production A/B test "can take forever".
+- **Open-source model screening** ([13:20](https://youtu.be/KMR_RBoCa4M?t=800)–[14:10](https://youtu.be/KMR_RBoCa4M?t=850)): he says it saved "multiple weeks of effort" (probably underselling it, he adds). A/B tests comparing open-source with frontier models were "running as I speak", so the result was still pending.
+- **Third takeaway** ([15:15](https://youtu.be/KMR_RBoCa4M?t=915)–[15:55](https://youtu.be/KMR_RBoCa4M?t=955)): amid RSI and self-improving-agent hype, enterprise agent improvement still "come down to two things, data and metrics". With aligned metrics and reliable data generation, the improvement loop becomes easy.
+- **Close** ([16:01](https://youtu.be/KMR_RBoCa4M?t=961)–[16:15](https://youtu.be/KMR_RBoCa4M?t=975)): no on-stage Q&A. The speakers offered to answer questions afterwards.
 
 ## Numbers (speaker claims)
 - Nubank: 135 million customers (Brazil, Mexico, Colombia); quarterly revenue over 5 billion in Q1 2026 ([0:32](https://youtu.be/KMR_RBoCa4M?t=32)).

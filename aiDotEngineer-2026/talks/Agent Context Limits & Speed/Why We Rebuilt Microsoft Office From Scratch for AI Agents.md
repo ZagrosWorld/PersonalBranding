@@ -13,6 +13,8 @@ Up: [[Agent Context Limits & Speed]]
 
 # Why We Rebuilt Microsoft Office From Scratch for AI Agents — Yijia Liang (Compound AI)
 
+Coverage (audit 2026-11-07): all 461 caption segments, 0:01–15:40, read end to end from the saved JSON.
+
 ## TL;DR
 - Personal agents took off because of reliable background tasks, proactivity and integrations. None of these carry over directly to buy-side finance: turning a data room into IC models, slides and memos takes about 4 weeks, managing directors don't want rogue agents, and the context is 15,000-file data rooms and petabytes in SharePoint or Box.
 - **Multiplayer:** each agent gets its own email inbox, so the whole deal team shares one agent thread in Outlook. This needs thread-level auth under NDA and deliberately human pacing (no spammed acknowledgements).
@@ -40,6 +42,16 @@ flowchart LR
     OR --> AL
   end
 ```
+
+## Additional source detail (audit)
+- **Opening poll** ([0:20](https://youtu.be/v0UkV5qS9E4?t=20)–[0:45](https://youtu.be/v0UkV5qS9E4?t=45)): asked who knows a finance analyst who fully delegates work to AI, "All right, one" hand went up.
+- **Proactivity example** ([1:10](https://youtu.be/v0UkV5qS9E4?t=70)–[1:25](https://youtu.be/v0UkV5qS9E4?t=85)): the personal agent ("Instinct" as captioned) reminds you of an anniversary, or has "already bought the flowers".
+- **Scale of firm context** ([2:10](https://youtu.be/v0UkV5qS9E4?t=130)–[2:20](https://youtu.be/v0UkV5qS9E4?t=140)): petabytes of unstructured data collected over "its 40-year history".
+- **Dogfooding** ([8:20](https://youtu.be/v0UkV5qS9E4?t=500)–[8:50](https://youtu.be/v0UkV5qS9E4?t=530)): the talk's slide deck was built in Compound. The agent drafted it, and he steered formatting through comments that carried his "consulting days" and "Coatue days" slide taste.
+- **Microsoft's own interface** ([9:35](https://youtu.be/v0UkV5qS9E4?t=575)–[9:45](https://youtu.be/v0UkV5qS9E4?t=585)): building on it means being limited to what Microsoft exposes, "admittedly very little".
+- **Context stack** ([12:05](https://youtu.be/v0UkV5qS9E4?t=725)–[13:00](https://youtu.be/v0UkV5qS9E4?t=780)): off-the-shelf connectors (SharePoint, Outlook), then cited findings, then firm preferences. The aim is for humans to spend time on judgment ("is this actually good deal?"), not "Will my VP yell at me".
+- **Autopilot vs copilot** ([13:02](https://youtu.be/v0UkV5qS9E4?t=782)–[13:50](https://youtu.be/v0UkV5qS9E4?t=830)): spreading comps already works with off-the-shelf tools (citing "the ChatGPT head of finance" talk earlier). A 50-page IC presentation, or a model built exactly the way a PE or hedge-fund professional wants it, are still copilot tasks with existing tools. The Opus 4.5 analogy is about delegating "if I have sufficient checks, if I have sufficient tests".
+- **Close** ([15:00](https://youtu.be/v0UkV5qS9E4?t=900)–[15:30](https://youtu.be/v0UkV5qS9E4?t=930)): a recruiting and partnership call. No Q&A.
 
 ## Numbers (speaker claims)
 - He was a VP at Coatue for about 3 years ([0:01](https://youtu.be/v0UkV5qS9E4?t=1)).

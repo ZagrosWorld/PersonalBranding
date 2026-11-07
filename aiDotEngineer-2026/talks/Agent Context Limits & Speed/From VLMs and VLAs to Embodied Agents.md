@@ -13,6 +13,8 @@ Up: [[Agent Context Limits & Speed]]
 
 # From VLMs/VLAs to Embodied Agents — Armen Aghajanyan (Perceptron AI)
 
+Coverage (audit 2026-11-07): all 561 caption segments, 0:01–20:41, read end to end from the saved JSON.
+
 ## TL;DR
 - Perceptron's research stance is to stop splitting VLMs, ER models, VLAs and world models, and build one **embodied foundation model** that perceives, reasons and controls.
 - **Challenge 1, sparse supervision:** an hour of video is about 1M visual tokens, but captions or transcripts supervise only about 2% of them, and predicting every pixel spreads attention poorly. Their answer is a learned "natural perceptive objective", predicting the percepts that matter (method not disclosed).
@@ -36,6 +38,17 @@ flowchart LR
 ```
 - He describes a spectrum from a VLA-only setup to an orchestrator (embodied reasoning) plus a tactile policy, using a coffee-making example ([10:51](https://youtu.be/ZZcE0HeO-Hc?t=651)).
 - Demo: a single model reads a book title, uses its knowledge of the book and sorts it into a bin ([14:28](https://youtu.be/ZZcE0HeO-Hc?t=868)).
+
+## Additional source detail (audit)
+- **Speaker and mission** ([0:01](https://youtu.be/ZZcE0HeO-Hc?t=1)–[1:15](https://youtu.be/ZZcE0HeO-Hc?t=75)): Armen, co-founder and CEO of Perceptron. The goal is intelligence wherever there is "a device, an instrument, a robot, a camera, a sensor". At FAIR he worked on scaling early-fusion multimodal recipes.
+- **Model taxonomy** ([2:01](https://youtu.be/ZZcE0HeO-Hc?t=121)–[3:10](https://youtu.be/ZZcE0HeO-Hc?t=190)): VLMs (text out); ER models (grounding points); VLAs (actions out, still on VLM backbones); world and world-action models (video out, "nothing that's been super fruitful just yet" as action backbones); and "semantic world models", which output nothing and learn a useful representation.
+- **Hard-coded percepts** ([5:01](https://youtu.be/ZZcE0HeO-Hc?t=301)–[5:30](https://youtu.be/ZZcE0HeO-Hc?t=330)): predicting gripper-tip positions (as AI2's Molmo work does) is still a hard-coded percept. Perceptron's automatic objective is withheld ("we're not going to share how we do it").
+- **Learned routing in practice** ([7:50](https://youtu.be/ZZcE0HeO-Hc?t=470)–[8:30](https://youtu.be/ZZcE0HeO-Hc?t=510)): the visualization shows the model zooming on a chart inside a figure. A generic question spreads compute across the image, while "segment out all the fruit" concentrates tokens on fruit.
+- **Training data breadth** ([9:05](https://youtu.be/ZZcE0HeO-Hc?t=545)–[9:35](https://youtu.be/ZZcE0HeO-Hc?t=575)): trajectories include desktop use and video-game play, as well as robotics.
+- **Agentic detection demo** ([10:00](https://youtu.be/ZZcE0HeO-Hc?t=600)–[10:40](https://youtu.be/ZZcE0HeO-Hc?t=640)): on a hard find-the-object image (from a subreddit of such puzzles), the model tiles the image, raises contrast, proposes boxes and finds the bird.
+- **Robotics annotation** ([12:00](https://youtu.be/ZZcE0HeO-Hc?t=720)–[12:30](https://youtu.be/ZZcE0HeO-Hc?t=750)): the model jumps around the video, clips it and self-verifies captions. Gemini would cost "a couple of dollars"; theirs is "probably in the sense" (likely "cents").
+- **Policy demos** ([14:00](https://youtu.be/ZZcE0HeO-Hc?t=840)–[15:10](https://youtu.be/ZZcE0HeO-Hc?t=910)): a single model outputs control tokens. It's "a little bit jittery", and the book-sorting task works "zero shot relatively well". More scaling-law details were to come "probably on Twitter".
+- **Robustness Q&A detail** ([18:03](https://youtu.be/ZZcE0HeO-Hc?t=1083)–[18:20](https://youtu.be/ZZcE0HeO-Hc?t=1100)): his example was fine-tuning "one of the Chinese" open VLAs, which fails when the table background changes.
 
 ## Numbers (speaker claims)
 - About 1M visual tokens per hour of video; loss on "something like you know 2% of all the tokens" ([4:18](https://youtu.be/ZZcE0HeO-Hc?t=258)).

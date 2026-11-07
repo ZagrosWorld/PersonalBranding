@@ -13,6 +13,8 @@ Up: [[Harness Engineering & Agent Surfaces]]
 
 # Your Agents Need a Save Button — Hamza Tahir (ZenML)
 
+Coverage (audit 2026-11-07): all 476 caption segments, 0:00–17:06, read end to end from the saved JSON.
+
 ## TL;DR
 - Traces are read-only telemetry "disconnected from the runtime". Variables in state, the file system in flight, code decisions and the code itself are lost ([0:31](https://youtu.be/bZISsg7H7DA?t=31)).
 - A **save button** means the durable runtime under the harness checkpoints each step: code, artifacts and environment (Docker image or sandbox) alongside the OTel spans.
@@ -37,6 +39,16 @@ flowchart LR
   AN --> DEC{Ship / route / hold}
   DEC --> HUM[Human in loop at the end]
 ```
+
+## Additional source detail (audit)
+- **Speaker role** ([5:02](https://youtu.be/bZISsg7H7DA?t=302)–[5:20](https://youtu.be/bZISsg7H7DA?t=320)): he is "one of the co-founders" of ZenML, a long-standing orchestration player. His name isn't spoken in the captions. Kitaru sits as a runtime layer below the harness and connects to traces.
+- **Checkpoint inspection** ([5:30](https://youtu.be/bZISsg7H7DA?t=330)–[6:10](https://youtu.be/bZISsg7H7DA?t=370)): clicking a checkpoint shows its configuration, where it ran, the code it took, and its input and output artifacts.
+- **Model-swap replay** ([7:00](https://youtu.be/bZISsg7H7DA?t=420)–[7:40](https://youtu.be/bZISsg7H7DA?t=460)): replaying from a given tool call with GPT-5 Nano launched a new execution ("from 71", as captioned). The first three checkpoints were skipped because their state was already stored.
+- **Tool-mock replay** ([8:00](https://youtu.be/bZISsg7H7DA?t=480)–[8:40](https://youtu.be/bZISsg7H7DA?t=520)): the `lookup policy` tool was mocked with another function in the code base, holding the model constant. Because the runtime has the code, these experiments are easy.
+- **Diff outcome detail** ([10:00](https://youtu.be/bZISsg7H7DA?t=600)–[10:40](https://youtu.be/bZISsg7H7DA?t=640)): in all three runs the agent restricted the chargeback ("count charge" in captions). The baseline and the model-swap fork ended as "needs review". The mocked-policy fork ended as "safe to answer". Both forks used fewer input and output tokens.
+- **Cohort replay** ([11:04](https://youtu.be/bZISsg7H7DA?t=664)–[12:00](https://youtu.be/bZISsg7H7DA?t=720)): cohorts are selected, for example sorted by cost. A cohort command ("replay many", as captioned) emits JSON. He doesn't run it live ("this is going to take a while"). An agent analyzes the JSON through the Kitaru MCP server, which matters at "thousands" of runs.
+- **Cost caveat** ([14:55](https://youtu.be/bZISsg7H7DA?t=895)–[15:05](https://youtu.be/bZISsg7H7DA?t=905)): cohort replays "can get very expensive", so choose carefully what to replay.
+- **Verdict caveat** ([16:00](https://youtu.be/bZISsg7H7DA?t=960)–[16:15](https://youtu.be/bZISsg7H7DA?t=975)): the "don't ship" applies to this data. "This might be different for your data." Kitaru is open source and free to use. No Q&A.
 
 ## Numbers (speaker claims and citations)
 - He cites DoorDash (blog "on the 1st of June"): from hours to "5 minutes" with hundreds of simulations, "90% less hallucinations", "two points within" production ([4:14](https://youtu.be/bZISsg7H7DA?t=254)). This is secondhand.

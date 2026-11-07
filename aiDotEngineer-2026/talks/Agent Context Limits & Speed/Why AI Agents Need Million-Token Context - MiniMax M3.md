@@ -13,6 +13,8 @@ Up: [[Agent Context Limits & Speed]]
 
 # Why AI Agents Need Million-Token Context — Thomas Wolf (Hugging Face) with Olive Song (MiniMax)
 
+Coverage (audit 2026-11-07): all 560 caption segments, 0:01–20:32, read end to end from the saved JSON.
+
 ## TL;DR
 - MiniMax M3 is an open-weights MoE with a working 1M-token context, coding and agentic ability, and **native multimodality** (image and video) trained from the first step.
 - Long context matters for agents because tool responses and multi-round interaction overflow short windows. Earlier MiniMax-01/M1 handled 10M tokens but were not agentic.
@@ -35,6 +37,17 @@ flowchart LR
   end
   Training --> CTX
 ```
+
+## Additional source detail (audit)
+- **Format and guest** ([0:01](https://youtu.be/5Cxe5dv2Xlw?t=1)–[1:40](https://youtu.be/5Cxe5dv2Xlw?t=100)): Thomas Wolf (co-founder and chief science officer, Hugging Face) interviews the MiniMax researcher ("Olive"/"Alif" in the captions). She did a PhD at NYU in Yann LeCun's lab on JEPA, then chose MiniMax over Hugging Face. Wolf groups MiniMax with DeepSeek, Moonshot (Kimi) and GLM as China's "AI dragons". He excludes "Fable" from his leaderboard ranking "because nobody can use it".
+- **Multimodality claim** ([3:01](https://youtu.be/5Cxe5dv2Xlw?t=181)–[3:20](https://youtu.be/5Cxe5dv2Xlw?t=200)): Wolf says it is "still, I think, the only top five" open model that is multimodal.
+- **Efficiency** ([7:00](https://youtu.be/5Cxe5dv2Xlw?t=420)–[7:40](https://youtu.be/5Cxe5dv2Xlw?t=460)): Wolf notes M3 is cheap thanks to sparse attention and its size. He speculates that OpenAI halved its inference bill through attention efficiencies ("we don't know how"). She sees more room in architecture and inference optimization.
+- **Larger models** ([13:00](https://youtu.be/5Cxe5dv2Xlw?t=780)–[13:20](https://youtu.be/5Cxe5dv2Xlw?t=800)): she says "definitely" to going past a trillion parameters.
+- **Origin** ([14:00](https://youtu.be/5Cxe5dv2Xlw?t=840)–[15:00](https://youtu.be/5Cxe5dv2Xlw?t=900)): a model that understands and outputs all modalities was the CEO's plan "on the first day", before ChatGPT. Apps came later so people without API access could experience the models. MiniMax began open-sourcing on Hugging Face about 18 months earlier.
+- **Open source stance** ([15:55](https://youtu.be/5Cxe5dv2Xlw?t=955)–[16:25](https://youtu.be/5Cxe5dv2Xlw?t=985)): the research team's plan is to keep open-sourcing, because community feedback and PRs flow into later versions. Wolf raises the revenue question, and she gives no business-model detail.
+- **Multimodal agent use cases** ([17:30](https://youtu.be/5Cxe5dv2Xlw?t=1050)–[18:30](https://youtu.be/5Cxe5dv2Xlw?t=1110)): reading PowerPoints or unstructured reports, acting on a long video, and possibly learning from YouTube tutorials ("Yeah... I think so").
+- **Internal automation** ([18:40](https://youtu.be/5Cxe5dv2Xlw?t=1120)–[19:20](https://youtu.be/5Cxe5dv2Xlw?t=1160)): own research harnesses automate "a lot of our workflows". Frontier models are pursuing kernel optimization ("coronal organizations" in captions) and automated data building, which she says M3 is good at.
+- **What excites her** ([19:50](https://youtu.be/5Cxe5dv2Xlw?t=1190)–[20:15](https://youtu.be/5Cxe5dv2Xlw?t=1215)): multi-agent systems and model routing.
 
 ## Numbers (speaker claims)
 - M3: "around 400 billion total parameters and 20 billion activated" ([2:07](https://youtu.be/5Cxe5dv2Xlw?t=127)). Later stated as "428 billion parameters, 23 active billion" ([12:33](https://youtu.be/5Cxe5dv2Xlw?t=753)); the second figure is more precise.

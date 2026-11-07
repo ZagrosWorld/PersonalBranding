@@ -13,6 +13,8 @@ Up: [[Agent Context Limits & Speed]]
 
 # Your Agents Lack Context — Brandon Waselnuk (Unblocked)
 
+Coverage (audit 2026-11-07): all 430 caption segments, 0:01–14:08, read end to end from the saved JSON.
+
 ## TL;DR
 - This is a later, tighter version of [[Stop Babysitting Your Agents - Context Engines]], with measured numbers and three open-source tools.
 - Bad context costs little to fix early and compounds as autonomy grows: tab-complete → agents → parallel agents (the "review tax") → background agents. "Shift left" applies to context the same way it applies to defects ([3:08](https://youtu.be/KcVkq5L-0f0?t=188)).
@@ -44,6 +46,15 @@ Open-source tools (QR codes in the talk):
 - **Repo rules agent:** finds every rules file, reports severities and duplicates, and builds an index for retrieval ([10:50](https://youtu.be/KcVkq5L-0f0?t=650)).
 - **"Beyond RAG" workshop:** six stacked PRs teaching how to build a relational context engine ([11:21](https://youtu.be/KcVkq5L-0f0?t=681)).
 
+## Additional source detail (audit)
+- **Setup** ([0:01](https://youtu.be/KcVkq5L-0f0?t=1)–[1:00](https://youtu.be/KcVkq5L-0f0?t=60)): he follows AJ from LinkedIn's talk, which described "the system that we actually design and sell". He frames developers as having always been "the context engine" themselves: rejected PRs, meetings, being on call when prod went down.
+- **Satisfaction-of-search example** ([5:02](https://youtu.be/KcVkq5L-0f0?t=302)–[5:35](https://youtu.be/KcVkq5L-0f0?t=335)): a Slack thread from last night says you should be doing A instead of B, but the agent stops at the first architecture record it finds and never sees the thread.
+- **Personalized relevance** ([6:02](https://youtu.be/KcVkq5L-0f0?t=362)–[6:30](https://youtu.be/KcVkq5L-0f0?t=390)): the engine should know where you work, your Git commits and who reviews them, and use that as the starting point for finding everything else.
+- **Map and territory** ([8:02](https://youtu.be/KcVkq5L-0f0?t=482)–[8:30](https://youtu.be/KcVkq5L-0f0?t=510)): citing a keynote, you "provide a map and then let Fable discover the territory" (Fable is a model name as captioned). Full context surfaces your unknown unknowns.
+- **Why tokens drop** ([9:20](https://youtu.be/KcVkq5L-0f0?t=560)–[9:50](https://youtu.be/KcVkq5L-0f0?t=590)): most of the wasted tokens are discovery searches at the start of each session, which disappear when the session is "hydrated" with context.
+- **Beyond code** ([12:15](https://youtu.be/KcVkq5L-0f0?t=735)–[12:40](https://youtu.be/KcVkq5L-0f0?t=760)): customer success solving tickets as they arrive, and sales querying the engine "in the field" to close deals earlier in the quarter.
+- **Close** ([13:15](https://youtu.be/KcVkq5L-0f0?t=795)–[14:00](https://youtu.be/KcVkq5L-0f0?t=840)): no Q&A. He directed questions to booth P16.
+
 ## Numbers (speaker claims)
 - Same prompt, same model: "about 21 million tokens without" vs "10.8 million tokens with it" ([9:18](https://youtu.be/KcVkq5L-0f0?t=558)).
 - A wall-clock saving was shown on a slide. The transcript only says "And then 2 hours", which is ambiguous.
@@ -66,7 +77,7 @@ Open-source tools (QR codes in the talk):
 - "The gap is not intelligence any longer. It's context." ([12:54](https://youtu.be/KcVkq5L-0f0?t=774))
 
 ## Tools and companies
-Unblocked, MCP, OAuth/SSO, OpenAI and Anthropic APIs, GitHub, Slack. Customer-scale examples named: LinkedIn, Workday, General Motors. Model names in captions ("Mythos", "Fable") are as heard. readiness.unblocked.com is a self-assessment quiz.
+Unblocked, MCP, OAuth/SSO, OpenAI and Anthropic APIs, GitHub, Slack. LinkedIn, Workday and General Motors are named as examples of large-org scale ("companies like LinkedIn scale, Workday, General Motors, whatever"), not explicitly as customers. Model names in captions ("Mythos", "Fable") are as heard. readiness.unblocked.com is a self-assessment quiz.
 
 ## Q&A
 None. Questions were moved to the booth.
