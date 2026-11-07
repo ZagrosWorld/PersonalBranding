@@ -5,7 +5,7 @@ batch: 11
 parent: Agents in Production
 videos: 11
 notebook: 6ef6e5c3-ff72-4cfa-a808-2e8467437aad
-updated: 2026-11-03
+updated: 2026-11-07
 ---
 
 # Agent UX & Missing Layers
@@ -16,6 +16,22 @@ updated: 2026-11-03
 - Ontologies (RDFS/OWL) give agents shared meaning.
 - Knowledge bases can grow from agent failures (demand-driven context).
 - Bound agents with budgets and reversible writes, not just tokens.
+
+## Talk notes
+
+| Date | Talk |
+|---|---|
+| 2026-05-05 | [[Demand-Driven Context - A Methodology for Coherent Knowledge Bases Through Agent Failure]] |
+| 2026-05-24 | [[Let's Talk About FOMAT - Fear of Missing Agent Time — Michael Richman, Cmd+Ctrl]] |
+| 2026-07-11 | [[What Does Done Even Mean? Agents and Paperclip's Liveness Model - Dotta, Paperclip]] |
+| 2026-07-19 | [[Agent Output Is Not UX - Rendering Layer Your LLM Pipeline Is Missing - Bala Ramdoss, Amazon Lens]] |
+| 2026-07-22 | [[Why Agentic Systems Need Ontologies — Frank Coyle, UC Berkeley]] |
+| 2026-08-14 | [[The Rise of CaaS - Context-as-a-Service for Agentic AI — Omer Primor, Bright Data]] |
+| 2026-08-21 | [[The Missing Layer - Design Taste in AI Agents — Hassan El Mghari, Together AI]] |
+| 2026-08-22 | [[Give the Agent a Budget, Not a Token — Sachin Malhotra, Anthropic]] |
+| 2026-08-26 | [[The Missing Layer in Agentic AI — Giedrius Šteimantas, Oxylabs]] |
+| 2026-09-14 | [[Tokens Should Have Jobs — Katelyn Lesse & Angela Jiang, Anthropic]] |
+| 2026-10-06 | [[The 6 Pillars of an Agentic Harness for Production — Varun Krovvidi, Resolve AI]] |
 
 ## Key ideas
 1. **Rendering layer.** Related: [[MCP Apps & Generative UI]].
