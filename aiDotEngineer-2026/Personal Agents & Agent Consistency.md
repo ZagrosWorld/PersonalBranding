@@ -5,7 +5,7 @@ batch: 12
 parent: Agents in Production
 videos: 11
 notebook: d1bc1625-638b-48c2-b8ab-5c968ed40df5
-updated: 2026-11-03
+updated: 2026-11-07
 ---
 
 # Personal Agents & Agent Consistency
@@ -16,6 +16,22 @@ updated: 2026-11-03
 - A valid key let an agent delete production; effective permission = credential ∩ agent policy ∩ owner policy.
 - Agents should hold zero credentials; a sandbox + MCP gateway injects them.
 - Unstructured data needs a data harness (Gemini: ~21% accuracy without one).
+
+## Talk notes
+
+| Date | Talk |
+|---|---|
+| 2026-05-02 | [[I Gave an AI Agent the Keys to My Life (Here's What Happened) — Radek Sienkiewicz (@velvetshark-com)]] |
+| 2026-07-08 | [[Running a Chess YouTube Channel entirely by AI — Stephan Steinfurt, TNG]] |
+| 2026-07-19 | [[Why Your Agent Disagrees With Itself (And What To Do About It) - Diane Lin, Datadog]] |
+| 2026-07-19 | [[When Agents Meet Physical Data - The Other Physics of Agent Harnesses - Dmitry Petrov, DataChain]] |
+| 2026-08-09 | [[Always-on agents run production without the on-call tax — Justin Smith, Resolve AI]] |
+| 2026-10-03 | [[I Built a Personal AI Agent on a Raspberry Pi — Jeremy Adams, Neo4j]] |
+| 2026-10-06 | [[How Many Credentials Should Your AI Agent Have? Zero. — Jim Clark, Docker]] |
+| 2026-10-08 | [[Your AI Agent Has No Nervous System — Matt Gibiec, Dynatrace]] |
+| 2026-10-10 | [[Zero Cold Starts - Serverless AI Agents on Akamai Functions — Thorsten Hans]] |
+| 2026-10-19 | [[How to Know When an AI Agent Can Work Unsupervised — Evan Kormos, Coinbase]] |
+| 2026-11-02 | [[A Valid Key Let an AI Agent Delete Production - Sagar Batchu, Speakeasy]] |
 
 ## Key ideas
 1. **Credentials.** Related: [[Identity & AI UX]], [[Agent Sandboxes & Harnesses]].
