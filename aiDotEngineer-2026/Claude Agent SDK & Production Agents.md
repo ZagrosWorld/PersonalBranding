@@ -5,7 +5,7 @@ batch: 16
 parent: Agents in Production
 videos: 9
 notebook: 4a81fc46-7ac0-4914-9ca0-c997f5f76f7b
-updated: 2026-11-03
+updated: 2026-11-07
 ---
 
 # Claude Agent SDK & Production Agents
@@ -15,6 +15,20 @@ updated: 2026-11-03
 - Long runs (12h+) use agent teams and a generator/evaluator split.
 - Record I/O at node boundaries for deterministic replay.
 - Thin agents on a shared ontology-based semantic layer scale better than thick hand-wired agents.
+
+## Talk notes
+
+| Date | Talk |
+|---|---|
+| 2026-01-05 | [[Claude Agent SDK [Full Workshop] — Thariq Shihipar, Anthropic]] |
+| 2026-05-18 | [[Anthropic Workshop - Build Agents That Run for Hours — Ash Prabaker & Andrew Wilson]] |
+| 2026-06-26 | [[Agents in Production - How OpenGov Built and Scaled OG Assist - Gabe De Mesa, OpenGov]] |
+| 2026-06-28 | [[Your Agent Failed in Prod. Good Luck Reproducing It. - Tisha Chawla & Susheem Koul, Microsoft]] |
+| 2026-07-22 | [[Local Agentic Theory For Mobile Games — Shafik Quoraishee & Joanne Song, The New York Times]] |
+| 2026-07-22 | [[Thinner Agents on a Smarter Substrate - The Ontology-based Semantic Layer — Emil Eifrem, Neo4j]] |
+| 2026-09-10 | [[The Spatial Harness - Bringing Agents to the Canvas — Max Drake, tldraw]] |
+| 2026-10-04 | [[We Built an AI Support Agent That Resolves 80% of Tickets — AssemblyAI]] |
+| 2026-10-19 | [[Is the Agent Harness Dead? — Jediah Katz, SpaceXAI]] |
 
 ## Key ideas
 1. **SDK primitives.** Related: [[Harness Engineering & Agent Surfaces]].

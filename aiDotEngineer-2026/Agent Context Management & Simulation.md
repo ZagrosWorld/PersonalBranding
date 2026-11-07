@@ -5,7 +5,7 @@ batch: 17
 parent: Agents in Production
 videos: 10
 notebook: 48a049e1-aa96-40e4-b9d0-dbc1b0893876
-updated: 2026-11-03
+updated: 2026-11-07
 ---
 
 # Agent Context Management & Simulation
@@ -16,6 +16,21 @@ updated: 2026-11-03
 - Data agents need a data context layer: grain, safe joins and metric definitions, computed deterministically.
 - Group-chat agents need privacy-aware choices about when and where to speak.
 - Offload heavy intermediate reasoning to isolated sub-agents.
+
+## Talk notes
+
+| Date | Talk |
+|---|---|
+| 2026-05-10 | [[How we solved Context Management in Agents — Sally-Ann Delucia]] |
+| 2026-07-11 | [[Every Solo Agent Builder Eventually Reinvents a Worse Version of CI-CD - Sumaiya Shrabony]] |
+| 2026-07-19 | [[Medic for Apache Spark - First Aid for Failing Jobs - Drasko Profirovic, Pinterest]] |
+| 2026-07-24 | [[From Agent Traces to Agent Simulations — Rustem Feyzkhanov, Snorkel AI]] |
+| 2026-07-29 | [[Wearing the Agent - From Group Chats to Glasses — Sai Krishna Rallabandi]] |
+| 2026-08-01 | [[Rethinking Environments for Long-Horizon Work — Rayan Garg, Theta Software]] |
+| 2026-08-29 | [[Agents Are Where Microservices Were in 2015 — Roberto Milev & Uday Kanagala, Navan]] |
+| 2026-09-14 | [[How We Solved Agent Building — Andrew Qu, Vercel]] |
+| 2026-10-11 | [[The Data Context Layer for Agents — Yoni Michael & Brandon Callender, Typedef]] |
+| 2026-10-11 | [[Building AI Agents with Real-Time Web Data — Yohan Raju, Bright Data]] |
 
 ## Key ideas
 1. **Gates.** Related: [[Enterprise Agent Projects & Verification]].

@@ -5,7 +5,7 @@ batch: 09
 parent: Agents in Production
 videos: 13
 notebook: 9a896a6d-e284-4c3a-b1a8-fa3c4e4fa455
-updated: 2026-11-03
+updated: 2026-11-07
 ---
 
 # Agent Payments & Commerce
@@ -16,6 +16,26 @@ updated: 2026-11-03
 - Wallets give agents economic autonomy, but spending needs policy controls.
 - Commerce agents combine private data, untrusted content and external actions, which makes them a "lethal trifecta".
 - Discovery, setup and trust, not intelligence, block most agent purchases.
+
+## Talk notes
+
+| Date | Talk | Speaker(s) |
+|---|---|---|
+| 2026-08-27 | [[The Agentic Commerce Stack\|The Agentic Commerce Stack]] | Ahnaf Prio |
+| 2026-09-01 | [[Agent Spending Without Controls\|Agent Spending Without Controls]] | Rodrigo Coelho & Pranav Maheshwari |
+| 2026-09-01 | [[When AI Agents Pay and Sellers Monetize - Building x402 Apps on AWS\|When AI Agents Pay and Sellers Monetize: Building x402 Apps on AWS]] | Anil Nadiminti |
+| 2026-09-01 | [[Why Your AI Agent Needs a Wallet - USDC and Nanopayments\|Why Your AI Agent Needs a Wallet: USDC and Nanopayments]] | Harshal Bhangale |
+| 2026-09-01 | [[Teaching agents to pay\|Teaching agents to pay]] | Anna Spysz |
+| 2026-09-01 | [[Beyond the Lethal Trifecta - Agentic Commerce on the Open Internet\|Beyond the Lethal Trifecta: Agentic Commerce on the Open Internet]] | David Levine |
+| 2026-10-06 | [[How AI Agents Pay - Checkout in ChatGPT and Google AI Mode\|How AI Agents Pay: Checkout in ChatGPT and Google AI Mode]] | Sam Parsons |
+| 2026-10-12 | [[Your Agent Is a Lethal Trifecta (And What to Do About It)\|Your Agent Is a Lethal Trifecta (And What to Do About It)]] | Kim Maida |
+| 2026-10-18 | [[Why AI Agents Still Won't Pay for Anything\|Why AI Agents Still Won't Pay for Anything]] | Jan Curn |
+| 2026-10-20 | [[Why AI Agents Will Need Their Own Bank Accounts\|Why AI Agents Will Need Their Own Bank Accounts]] | Lincoln Murr |
+| 2026-10-23 | [[Real AI Agent Attacks and What Would Have Stopped Them\|Real AI Agent Attacks and What Would Have Stopped Them]] | Andrey Rybka |
+| 2026-10-30 | [[Your Agent Just Paid for Nothing - 6 Attacks on x402 Payments\|Your Agent Just Paid for Nothing: 6 Attacks on x402 Payments]] | Ishween Kaur |
+| 2026-11-01 | [[Most of Your Docs Readers Are Now AI Agents\|Most of Your Docs Readers Are Now AI Agents]] | Hahnbee Lee & Lincoln Murr |
+
+All 13 talks in this category have deep notes.
 
 ## Key ideas
 1. **Protocol stack.** Related: [[MCP Registries, Gateways & Future]].

@@ -5,7 +5,7 @@ batch: 07
 parent: Agents in Production
 videos: 10
 notebook: 1d3b6cd3-59db-4974-a920-f0e008fed1ff
-updated: 2026-11-03
+updated: 2026-11-07
 ---
 
 # Enterprise Agent Projects & Verification
@@ -16,6 +16,21 @@ updated: 2026-11-03
 - Split multi-day monolithic runs into bounded sessions. Grant autonomy progressively as the agent earns trust.
 - Replace kitchen-sink API keys with token exchange, scoped identities and policy-backed HITL.
 - Browser and perception agents: use deterministic code for the mechanics and the model only for what needs eyes and judgment. "If my agent works 50% of the time, it doesn't work at all."
+
+## Talk notes
+
+| Date | Talk | Speaker(s) |
+|---|---|---|
+| 2026-05-28 | [[Most Enterprise Agentic Projects Are Doomed, Here's Why\|Most Enterprise Agentic Projects Are Doomed, Here's Why]] | Jess Grogan-Avignon, Jack Wang |
+| 2026-07-20 | [[In the Land of AI Agents, the Verifiers Are King\|In the Land of AI Agents, the Verifiers Are King]] | Tariq Shaukat |
+| 2026-07-20 | [[It's 10pm. Do You Know Where Your Agents Are\|It's 10pm. Do You Know Where Your Agents Are?]] | Kim Maida |
+| 2026-08-12 | [[Designing Agents (The Floor Is the Frontier)\|Designing Agents (The Floor Is the Frontier)]] | Ben Hylak |
+| 2026-08-14 | [[The Dark Arts of Web Automation - Teaching Agents to Use Websites Like Humans\|The Dark Arts of Web Automation: Teaching Agents to Use Websites Like Humans]] | Corey Gallon |
+| 2026-10-11 | [[Build with Perception Agents\|Build with Perception Agents]] | Emile Baizel, Shruti Arora |
+| 2026-10-11 | [[SonarQube + OpenAI - Agentic Development\|SonarQube + OpenAI: Agentic Development]] | Killian Carlsen-Phelan, Tony (OpenAI Codex deployment engineering; intro, first name only) |
+| 2026-10-14 | [[Paving the Road to Production - Governed Enterprise AI Agents\|Paving the Road to Production: Governed Enterprise AI Agents]] | Harish Gaggar |
+| 2026-10-18 | [[Teach Your Agent to Prove It's Done\|Teach Your Agent to Prove It's Done]] | Nick Nisi, Zack Proser |
+| 2026-10-30 | [[Your AI Agent Starts Every Session Like a New Hire\|Your AI Agent Starts Every Session Like a New Hire]] | Killian Carlsen-Phelan |
 
 ## Key ideas
 1. **Verification is the bottleneck.** Related: [[AI Code Review]], [[Code Quality & Autonomy]], [[Trust in Software Factories]].

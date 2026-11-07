@@ -5,7 +5,7 @@ batch: 08
 parent: Agents in Production
 videos: 11
 notebook: 4ed05028-82c0-4b54-93d4-f3d386203d03
-updated: 2026-11-03
+updated: 2026-11-07
 ---
 
 # Browser Agents & Agent-Ready Web
@@ -16,6 +16,24 @@ updated: 2026-11-03
 - Token costs fall with prompt caching, difficulty-based routing, summarized tool results, loop caps and history trimming.
 - Governance belongs in gateways and infrastructure (rate limits, audit logs), not hard-coded into each agent.
 - Tiny 1B–4B models with quantization and LoRA bring agents to edge devices and robots.
+
+## Talk notes
+
+| Date | Talk | Speaker(s) |
+|---|---|---|
+| 2026-05-15 | [[Agents Don't Do Standups - Building the Post-Engineer Engineering Org\|Agents Don't Do Standups: Building the Post-Engineer Engineering Org]] | Mike Spitz |
+| 2026-05-31 | [[Spec-Driven Testing for Agents With A Brain the Size of A Planet\|Spec-Driven Testing for Agents With A Brain the Size of A Planet]] | Steven Willmott |
+| 2026-06-11 | [[The agent-ready web - Simplify user actions with WebMCP\|The agent-ready web: Simplify user actions with WebMCP]] | Tara Agyemang |
+| 2026-06-28 | [[Browser Agents Don't Need Better Models. They Need Better Eyes\|Browser Agents Don't Need Better Models. They Need Better Eyes.]] | Kushan Raj |
+| 2026-06-28 | [[Your Agent Is Wasting Tokens and You Don't Know It\|Your Agent Is Wasting Tokens and You Don't Know It]] | Erik Hanchett |
+| 2026-07-19 | [[Enterprise Agents Have a Structure Problem\|Enterprise Agents Have a Structure Problem]] | Ishita Daga |
+| 2026-07-25 | [[Why Large - Tiny LMs & Agents on Edge-Robotics\|Why Large? Tiny LMs & Agents on Edge/Robotics]] | Cormac Brick |
+| 2026-09-27 | [[We're the bottleneck, but we don't have to be\|We're the bottleneck, but we don't have to be]] | Ido Salomon |
+| 2026-10-02 | [[Why 99% Accurate Browser Agents Still Fail\|Why 99% Accurate Browser Agents Still Fail]] | Derek Meegan |
+| 2026-10-10 | [[AI Agents Don't Read Your Policy Docs. They Hit Your APIs\|AI Agents Don't Read Your Policy Docs. They Hit Your APIs]] | Gravitee (speaker "Sam" per captions; not in metadata) |
+| 2026-10-31 | [[Everyone Has the Same AI Models. Here's What Sets Agents Apart\|Everyone Has the Same AI Models. Here's What Sets Agents Apart]] | Richmond Alake |
+
+All 11 talks in this category have deep notes.
 
 ## Key ideas
 1. **Agent-ready web.** Structured site tools beat screen-scraping. Related: [[MCP, Web & Edge AI]], [[Browser Agents & Agent-Ready Web]] (this note).

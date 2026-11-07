@@ -5,7 +5,7 @@ batch: 10
 parent: Agents in Production
 videos: 11
 notebook: 5a6e20c5-76ce-48f4-a26a-2c9fd2b39af0
-updated: 2026-11-03
+updated: 2026-11-07
 ---
 
 # Self-Improving Agents
@@ -15,6 +15,22 @@ updated: 2026-11-03
 - Bring domain expertise first; automate the loop only after manual error analysis.
 - Loops go from failure signal → investigation → PR, with low-confidence items sent to humans.
 - Skills, persistent memory and model routing make agent factories improve over time.
+
+## Talk notes
+
+| Date | Talk |
+|---|---|
+| 2026-06-28 | [[OpenClaw in Your Hand - Building a Physical AI Terminal - Lech Kalinowski, Callstack]] |
+| 2026-07-12 | [[A Song of Types and Agents - Roberto Stagi, Ratel]] |
+| 2026-07-18 | [[Stop Burning Tokens - Why self-improvement needs domain expertise first - Annabell Schäfer, Langfuse]] |
+| 2026-07-24 | [[From Signal to PR - Anatomy of a Self-Improving Agent — Jason Lopatecki, Arize]] |
+| 2026-08-12 | [[Improving Agents is a Data Mining Problem — Vivek Trivedy, LangChain]] |
+| 2026-08-21 | [[Building Agents Is Trivial Now, Context Is the Next Frontier — Jeff Ng, Unblocked]] |
+| 2026-09-27 | [[Building Self-Improving Agent Software Factories — Suraj Gupta, Warp]] |
+| 2026-10-06 | [[The Self-Improving OSS Agent Stack — Marc Klingen, Langfuse]] |
+| 2026-10-11 | [[Continuously Improving Agents with Langfuse — Annabell Schäfer & Lotte Verheyden, ClickHouse]] |
+| 2026-10-11 | [[Building Self-Learning Loops for Your Agent — Fuad Ali, Arize AI]] |
+| 2026-10-26 | [[Agents That Self Improve While You Sleep - Fuad Ali, Arize AI]] |
 
 ## Key ideas
 1. **Trace mining.** Related: [[Agent Observability]], [[Eval Platforms & Agent o11y]].

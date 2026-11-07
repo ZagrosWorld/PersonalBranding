@@ -5,7 +5,7 @@ batch: 15
 parent: Agents in Production
 videos: 11
 notebook: 2ad52225-d7a6-4bb9-9106-0ba53e72c0d4
-updated: 2026-11-03
+updated: 2026-11-07
 ---
 
 # Managed Agents & Agent Factories
@@ -16,6 +16,22 @@ updated: 2026-11-03
 - Continuous learning aims for each mistake to happen once (Lovable).
 - Agents can cluster failures and derive eval criteria themselves.
 - A factory runs dozens of named agents with memory layers and a nightly "sleep cycle".
+
+## Talk notes
+
+| Date | Talk |
+|---|---|
+| 2026-06-02 | [[How Lovable self-improves every hour — Benjamin Verbeek, Lovable]] |
+| 2026-06-28 | [[The Agentic AI Engineer - Benedikt Sanftl, Mutagent]] |
+| 2026-07-11 | [[The Factory That Dreams - 39 AI Agents, No Framework - Rushabh Doshi, Machinecraft]] |
+| 2026-08-11 | [[Claude Managed Agents and Evolution of Agentic Surfaces — Gagan Bhat & Isabella Kai He, Anthropic]] |
+| 2026-09-26 | [[How We Built an Agent That Improves Itself — Zubin Aysola, Weights & Biases]] |
+| 2026-10-12 | [[Scheduled Agents, Dreaming and Q&A - Claude Managed Agents (Part 3 of 4) — Anthropic]] |
+| 2026-10-12 | [[Decoupling the Brain from the Hands - Claude Managed Agents (Part 1 of 4) — Anthropic]] |
+| 2026-10-12 | [[Hiring Employable Agents + Startup Battlefield Finals — Howie Liu, HyperAgent]] |
+| 2026-10-16 | [[Why One AI Agent Isn’t Enough (And How to Run 1,000) - CJ Avilla & Harrison Stall, Anthropic]] |
+| 2026-10-26 | [[Build Your Own Team of Managed Agents - Jack Wotherspoon, Google DeepMind]] |
+| 2026-10-27 | [[We Kept Rebuilding Our AI Agent. Here's What Survived - Fuad Ali, Arize AI]] |
 
 ## Key ideas
 1. **Managed agents.** Related: [[Agent Sandboxes & Harnesses]].

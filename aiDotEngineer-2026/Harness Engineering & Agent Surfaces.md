@@ -5,7 +5,7 @@ batch: 05
 parent: Agents in Production
 videos: 11
 notebook: 9e782799-a7dc-40be-beab-24674a7c018b
-updated: 2026-11-03
+updated: 2026-11-07
 ---
 
 # Harness Engineering & Agent Surfaces
@@ -15,6 +15,23 @@ updated: 2026-11-03
 - Code becomes a compiled artifact of prompts and specs. Engineers become "token billionaires" directing massive token spend.
 - Agents need surfaces beyond chat: canvases, editors via ACP, HTML-as-video, and agent-experience (AX) design.
 - The log is the agent: whoever owns the session log owns the state, which creates lock-in.
+
+## Talk notes
+> 11 talks · all 11 transcripts fetched; each talk has a deep note in `talks/Harness Engineering & Agent Surfaces/`.
+
+| Talk | Speaker (from metadata title) | Note |
+|---|---|---|
+| Harness Engineering: How to Build Software When Humans Steer, Agents Execute | Ryan Lopopolo, OpenAI | [[Harness Engineering - Humans Steer, Agents Execute]] |
+| Agents need more than a chat | Jacob Lauritzen, CTO Legora | [[Agents Need More Than a Chat - Legora]] |
+| Agents for Everything Else | swyx | [[Agents for Everything Else - swyx]] |
+| Agents on the Canvas in tldraw | Steve Ruiz, tldraw | [[Agents on the Canvas in tldraw]] |
+| Why your agents need decision traces, not just documents | Zach Blumenfeld, Neo4j | [[Decision Traces, Not Just Documents - Context Graphs]] |
+| The Log Is The Agent | Ishaan Sehgal, Omnara | [[The Log Is the Agent - Omnara]] |
+| What if the harness mattered more than the model? | Aditya Bhargava, Etsy | [[What If the Harness Mattered More Than the Model - Agency]] |
+| Building an ACP-Compatible Agent Live | Bennet Fenner, Zed | [[Building an ACP-Compatible Agent Live - Zed]] |
+| Agents Need Receipts, Not More Tool Calls | Armanas Povilionis, Alithea Bio | [[Agents Need Receipts, Not More Tool Calls - Froglet]] |
+| Your Agents Need a Save Button | Hamza Tahir, ZenML | [[Your Agents Need a Save Button - Kitaru]] |
+| HTML Is All Agents Need | James Russo, HeyGen | [[HTML Is All Agents Need - HyperFrames]] |
 
 ## Key ideas
 1. **Harness over model.** Related: [[Agent Sandboxes & Harnesses]], [[Agent Runtimes & Architecture]], [[Software Factories]].
