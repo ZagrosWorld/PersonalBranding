@@ -5,7 +5,7 @@ batch: 01
 parent: Agents in Production
 videos: 7
 notebook: 14e84e61-f27e-4ed6-ac2b-362594801b45
-updated: 2026-11-03
+updated: 2026-11-07
 ---
 
 # Parallel & Long-Running Agents
@@ -16,6 +16,19 @@ updated: 2026-11-03
 - Verifiers and test suites ("ship on evidence, not vibes") decide whether agent output is correct.
 - Context is managed with hierarchical docs and recursive language models (RLM).
 - The developer's role shifts from coder to supervisor of an automated system.
+
+## Talk notes
+> 7 talks · all 7 transcripts fetched; each talk has a deep note in `talks/Parallel & Long-Running Agents/`.
+
+| Talk | Speaker | Note |
+|---|---|---|
+| Automating Large Scale Refactors with Parallel Agents | Robert Brennan, OpenHands | [[Automating Large Scale Refactors with Parallel Agents]] |
+| What the Best Agents Share | Mardu Swanepoel, Flinn AI | [[What the Best Agents Share]] |
+| RLM: Recursive Language Models for Large Codebases | Shashi, Superagentic AI | [[RLM - Recursive Language Models for Large Codebases]] |
+| Autonomous Agents for Scientific Tasks | Sina Shahandeh, Radicait | [[Autonomous Agents for Scientific Tasks]] |
+| Your Finance Agent's Bottleneck Is You | Ramana Siddanth Emani, Auditoria AI | [[Your Finance Agent's Bottleneck Is You]] |
+| How to Build Financial Agents That Work Across the Web | Jay Sahnan & Arik Bird, Browserbase | [[How to Build Financial Agents That Work Across the Web]] |
+| How to Test Your Agents on Real Tasks With Harbor | Xander Song, Arize AI | [[How to Test Your Agents on Real Tasks With Harbor]] |
 
 ## Key ideas
 
