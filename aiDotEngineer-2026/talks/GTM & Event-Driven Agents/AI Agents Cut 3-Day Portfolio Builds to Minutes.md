@@ -13,6 +13,8 @@ Up: [[GTM & Event-Driven Agents]]
 
 # AI Agents Cut 3-Day Portfolio Builds to Minutes — Jack McDonald (Apollo) & Michael Manapat (Rowspace)
 
+Coverage (audit 2026-11-07): all 515 caption segments, 0:01–18:53, read end to end from the saved JSON.
+
 ## TL;DR
 - Rowspace (heard variously as "Roam Space", "Row Space", "Rose base") uses agents "to do the work of data engineering": extracting and reconciling fragmented data so portfolio managers and traders decide faster and more accurately.
 - Redding Ridge (Apollo's structured credit and CLO manager, about 50 billion in assets) deals with thousands of daily data points. Private-credit data is scattered across indentures and legal documents.
@@ -37,6 +39,14 @@ flowchart LR
   T --> QA[Daily team QA]
 ```
 - Embedded delivery: the Rowspace team works with PMs and finance to "understand the calculations, understand what data is actually correct, and override other sources" ([8:18](https://youtu.be/BOWYujhIQuo?t=498)).
+
+## Additional source detail (audit)
+- **Format**: a fireside chat, with Michael Manapat (Rowspace co-founder) asking the questions and Jack McDonald (Apollo principal and COO of Redding Ridge, at Apollo since 2020) answering. There is no audience Q&A.
+- **Why CLOs are hard** ([4:07](https://youtu.be/BOWYujhIQuo?t=247)–[4:30](https://youtu.be/BOWYujhIQuo?t=270)): CLOs are "very rules based", with a specific waterfall for how money flows, defined deep inside indentures and legal agreements. Portfolio building draws on doc libraries, trade and compliance systems, and real-time pricing.
+- **Apollo's stance** ([9:30](https://youtu.be/BOWYujhIQuo?t=570)–[11:05](https://youtu.be/BOWYujhIQuo?t=665)): Manapat says Apollo was among the most "AI pilled" firms even before Claude Code, wanting to rebuild the firm "in an AI native way" with "a platform not point solutions". McDonald credits a flat, open, innovation-first culture.
+- **Commodity or advantage?** ([13:13](https://youtu.be/BOWYujhIQuo?t=793)–[15:00](https://youtu.be/BOWYujhIQuo?t=900)): asked whether AI ends up like Excel, which everyone uses so it gives nobody an edge, McDonald says it gives a durable edge "if it's adapted and utilized properly". In active markets the edge is process plus trusted information, and in private markets that is still evolving. He expects "less junior support over time" for research and aggregation functions.
+- **What he hopes for next** ([15:00](https://youtu.be/BOWYujhIQuo?t=900)–[16:50](https://youtu.be/BOWYujhIQuo?t=1010)): full confidence in what goes out to investors, without hours of manual checking, and a workforce for whom questioning and redesigning processes is the primary task, not an afterthought.
+- **Result and close** ([18:17](https://youtu.be/BOWYujhIQuo?t=1097)–[18:45](https://youtu.be/BOWYujhIQuo?t=1125)): he says the Rowspace product is "ahead of our road map and expectations" because the team sits with them "pretty much every single day". Both firms say they are hiring.
 
 ## Numbers (speaker claims)
 | Claim | Value | Source |

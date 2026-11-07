@@ -13,6 +13,8 @@ Up: [[GTM & Event-Driven Agents]]
 
 # Containment Is Lying to You — Druid AI
 
+Coverage (audit 2026-11-07): all 434 caption segments, 0:01–21:59, read end to end from the saved JSON.
+
 ## TL;DR
 - Containment ("the percent of conversation handle without a human") is easy to measure and appears on every dashboard, but it misleads. In the intern analogy, intern A contains 80% and intern B contains 96%, yet A is the better hire. A's escalations include *designed* handoffs: a mortgage payoff question is a refinance signal, so it goes to a senior banker.
 - Druid's reference model has pillars in two groups: **configured** (what exists before the agent runs) and **runtime** (tasks and outputs), with **governance** across both. It has 26 components.
@@ -44,6 +46,15 @@ flowchart TD
 - Mandate example: "I expect this agent to achieve 70% contract renewal" as the ROI target ([11:38](https://youtu.be/PwCSYy-oGsM?t=698)).
 - Security: "I don't give give him access to an MCP server with 4,000 tools" ([12:10](https://youtu.be/PwCSYy-oGsM?t=730)). Budget: avoid the surprise that the agent "consumed 20K" in a week.
 - Runtime: success criteria must be linked to each task, or the outcome "will be impossible to judge" ([15:23](https://youtu.be/PwCSYy-oGsM?t=923)).
+
+## Additional source detail (audit)
+- **Speakers** ([0:01](https://youtu.be/PwCSYy-oGsM?t=1)): Michael, head of developer community at Druid AI, and Dan, co-founder and chief product officer. Surnames aren't given in the transcript. Druid is a conversational-AI company with "hundreds of customers across EMIA and Americas" (EMEA).
+- **Scoring nuance** ([5:30](https://youtu.be/PwCSYy-oGsM?t=330)–[6:20](https://youtu.be/PwCSYy-oGsM?t=380)): a score of 1 doesn't need automation. A component that can be observed and measured by hand counts, for example reading the defined risk. A score of 2 means tracked and analyzed over time, "because everything it's in a dynamic".
+- **Envisioning use** ([8:20](https://youtu.be/PwCSYy-oGsM?t=500)–[9:00](https://youtu.be/PwCSYy-oGsM?t=540)): departments compete over who gets AI first under a board mandate, and the framework helps decide.
+- **Sample governance readings** ([9:30](https://youtu.be/PwCSYy-oGsM?t=570)–[11:20](https://youtu.be/PwCSYy-oGsM?t=680)): risk scored "97%" because risk compliance was defined; compliance with "sock 2 and back policies" (captioned; SOC 2 and probably bank policies); observability logs input, reasoning, decisions and integration calls; drift stays within the go-live baseline; "accuracy 3% hallucination", partly automatic and partly from manual annotation; tone and sentiment extracted from conversations.
+- **Skills cluster** ([14:21](https://youtu.be/PwCSYy-oGsM?t=861)–[15:00](https://youtu.be/PwCSYy-oGsM?t=900)): it checks granularity, discoverability and orchestration, how thin or large the combined prompt is, and whether skills come from a central repository, are built on the spot, or are hand-coded. Agent B had more skills but lacked explainability, success tracking and governance compliance.
+- **ROI reframe** ([18:30](https://youtu.be/PwCSYy-oGsM?t=1110)–[19:40](https://youtu.be/PwCSYy-oGsM?t=1180)): the CFO fear is "whose job is it" taking. The reframe: what did the agent take off your plate, and what did that free you to do?
+- **Reveal** ([19:40](https://youtu.be/PwCSYy-oGsM?t=1180)–[20:15](https://youtu.be/PwCSYy-oGsM?t=1215)): "the intern was never hypothetical". The 80/20 split comes from Druid's 2026 AI adoption benchmark for financial services, built on anonymized, aggregated production data. The report is free to download via QR code. Druid's booth was LG11.
 
 ## Numbers (speaker / vendor claims)
 | Claim | Value | Source |

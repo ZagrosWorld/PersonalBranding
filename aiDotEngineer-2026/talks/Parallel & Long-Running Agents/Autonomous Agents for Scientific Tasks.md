@@ -13,6 +13,8 @@ Up: [[Parallel & Long-Running Agents]]
 
 # Autonomous Agents for Scientific Tasks — Sina Shahandeh (Radicait)
 
+Coverage (audit 2026-11-07): all 450 caption segments, 0:00–19:22, read end to end from the saved JSON.
+
 ## TL;DR
 - Autoresearch-style hill climbing (Karpathy's repo) works on coding tasks, but on open-ended, long-horizon science agents "saturate": implementation is fine, they run out of ideas (research taste).
 - Fix: **explicitly decompose the problem into a linked hierarchy of documents** (problem → components → code), then ask for hypotheses per component. That makes the search comprehensive and surfaces radical changes (2.5D → 3D convolutions).
@@ -38,6 +40,12 @@ flowchart TD
 - The hierarchy "can be induced very easily using a prompt": the coding agent walks the codebase and writes "series of hyper um documents that are linked to each other", viewed as a graph in Obsidian ([7:53](https://youtu.be/XLEYtv3cMlw?t=473)).
 - Second example: CT/PET **image registration** (scans taken at different times, breathing, patient movement, different scanners). Many metrics are qualitative, so a model with "better multimodal capability" reviews each image as a loop metric ([14:42](https://youtu.be/XLEYtv3cMlw?t=882)). The speaker built a skill for image review "with say with Gemini model" ([15:13](https://youtu.be/XLEYtv3cMlw?t=913)).
 - Every loop asks the reasoning model: "this is what we implemented this is the outcome of it does this make sense what would you do next" ([16:17](https://youtu.be/XLEYtv3cMlw?t=977)).
+
+## Additional source detail (audit)
+- **Framing** ([1:00](https://youtu.be/XLEYtv3cMlw?t=60)–[3:00](https://youtu.be/XLEYtv3cMlw?t=180)): on open-ended tasks, agents plateau while good humans "keep going uh higher" and the top 1% keep improving. In the scientific-method loop (observe, question, hypothesize, experiment, learn), memory and implementation are "quite solved"; hypothesis generation is the hard step.
+- **Why PET** ([3:03](https://youtu.be/XLEYtv3cMlw?t=183)–[4:00](https://youtu.be/XLEYtv3cMlw?t=240)): certain tissues absorb more radioactive tracer and light up, as tumors usually do. The model is an encoder-decoder (GAN-style) that encodes CT and decodes PET. Image fidelity of synthetic vs real PET is among the metrics.
+- **Registration QC examples** ([12:15](https://youtu.be/XLEYtv3cMlw?t=735)–[15:00](https://youtu.be/XLEYtv3cMlw?t=900)): in the overlay, the liver shows high uptake and the lung is black. Checks a scientist would eyeball are now delegated to a multimodal model: is the lung mask applied correctly, and is the scan properly truncated or cropped?
+- **Analogy** ([18:00](https://youtu.be/XLEYtv3cMlw?t=1080)–[18:30](https://youtu.be/XLEYtv3cMlw?t=1110)): hierarchical decomposition is to today's models what chain-of-thought was to base models like GPT-4o.
 
 ## Numbers
 | Claim | Value | Source |

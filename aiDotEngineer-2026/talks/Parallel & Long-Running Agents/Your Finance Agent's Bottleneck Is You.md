@@ -13,6 +13,8 @@ Up: [[Parallel & Long-Running Agents]]
 
 # Your Finance Agent's Bottleneck Is You — Ramana Siddanth Emani (Auditoria AI)
 
+Coverage (audit 2026-11-07): all 349 caption segments, 0:01–13:43, read end to end from the saved JSON.
+
 ## TL;DR
 - Demos are easy; production bugs on unseen customer data are the real cost. Waiting for better models, GPUs or frameworks doesn't fix them. **Dev-loop velocity** does.
 - Four primitives: **sub-agents in parallel git worktrees**, **skills** ("your organization secret recipes"), **MCP tools**, and a **minimal UX** (one pane of glass).
@@ -37,6 +39,12 @@ flowchart LR
   S -. upgrades .-> A
 ```
 Steps paraphrased from [5:15–6:16](https://youtu.be/z0sh8HyTrDo?t=315). Each Jira ticket gets its own worktree and agent, which can spawn sub-agents; "You don't want to queue up your tasks because the agent is will do that a lot better than you" ([4:42](https://youtu.be/z0sh8HyTrDo?t=282)).
+
+## Additional source detail (audit)
+- **Speaker** ([0:01](https://youtu.be/z0sh8HyTrDo?t=1)): a data scientist at Auditoria AI, which builds production finance agents. He frames the talk as sitting between the harness-engineering and AI-for-finance tracks.
+- **Fixes he rejects** ([1:40](https://youtu.be/z0sh8HyTrDo?t=100)–[2:30](https://youtu.be/z0sh8HyTrDo?t=150)): a better model ("Fable 5, perhaps?"), faster GPUs, a new framework, or better "RALF loops" (captioned; probably Ralph loops). Models, chips and frameworks all arrive on their own schedule anyway.
+- **SOX baseline** ([8:14](https://youtu.be/z0sh8HyTrDo?t=494)–[8:20](https://youtu.be/z0sh8HyTrDo?t=500)): without AI, a human auditor reviews the code and a controller signs off. With agents reviewing agents, the open question is where accountability sits.
+- **Goal + loop example** ([10:40](https://youtu.be/z0sh8HyTrDo?t=640)–[11:20](https://youtu.be/z0sh8HyTrDo?t=680)): set a goal like "the source data is not matching with what the agent has generated" for a report discrepancy, start a loop, and close the laptop, steering from a phone if needed. Models named as enabling self-improvement: "Fable 5 and Mythos 5 and GPT 5.6" ([9:16](https://youtu.be/z0sh8HyTrDo?t=556)).
 
 ## Numbers
 | Claim | Value | Source |

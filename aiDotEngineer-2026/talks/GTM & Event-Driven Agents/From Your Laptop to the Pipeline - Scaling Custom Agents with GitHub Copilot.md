@@ -13,6 +13,8 @@ Up: [[GTM & Event-Driven Agents]]
 
 # From Your Laptop to the Pipeline — Jose Palafox (GitHub)
 
+Coverage (audit 2026-11-07): all 582 caption segments, 0:01–19:23, read end to end from the saved JSON.
+
 ## TL;DR
 - There are two modes: **local agents** that you use yourself and **autonomous pipeline agents** that run for the repo.
 - Every interface (IDE, CLI, SDK for Slack or Teams, github.com) goes through the same harness, "Cappy", the Copilot API service, which handles chunking, filtering against open-source matches, auth, metrics and audit logs.
@@ -47,6 +49,16 @@ flowchart TD
 - Built-in CLI agents: an explorer agent on a small model ("Haiku") for code-base research; "Rubber duck" validates a plan written by Opus with a pass from GPT ([4:09](https://youtu.be/b9UhZkKjX_A?t=249)).
 - Pipeline agents run "on that repo's budget, not on my budget" and with the repo's identity ([11:55](https://youtu.be/b9UhZkKjX_A?t=715)).
 - Cost loop: when an agent "exceeds its P90" cost, investigate; A/B test front matter or models to pick a cheaper one ([18:07](https://youtu.be/b9UhZkKjX_A?t=1087)).
+
+## Additional source detail (audit)
+- **Speaker** ([0:01](https://youtu.be/b9UhZkKjX_A?t=1)–[1:00](https://youtu.be/b9UhZkKjX_A?t=60)): he joined GitHub right after the Microsoft acquisition and the Semmle acquisition ("Semmel" in the captions). For five or six years he grew the security business, and in the last year he has focused on AI, working in the field on customer adoption.
+- **Remote steering** ([1:50](https://youtu.be/b9UhZkKjX_A?t=110)–[2:10](https://youtu.be/b9UhZkKjX_A?t=130)): any CLI session can be delegated to github.com, or streamed with `/remote` and steered from a phone. The SDK serves teammates without a GitHub license, through Slack or Teams apps.
+- **Agent builder demo** ([4:40](https://youtu.be/b9UhZkKjX_A?t=280)–[7:10](https://youtu.be/b9UhZkKjX_A?t=430)): `/agents` lists the built-in agents, and the agent command walks through adding one at project or user level. From a one-line prompt ("go to the change log and summarize all the changes"), Copilot writes the description, front matter, success criteria and methodology. He edited the source order so it skipped the GitHub roadmap. The builder exists in every interface, including the IDE.
+- **Marketplace mechanics** ([7:30](https://youtu.be/b9UhZkKjX_A?t=450)–[8:40](https://youtu.be/b9UhZkKjX_A?t=520)): a marketplace is a repo with "a little bit of extra uh JSON" marking it as one. Subscribing gives light package management: update all agents at once, versioning, and security notices. An admin can push the `.github-private` repo org-wide. In his demo it held three agents, including a compliance bot callable from the cloud agent. The external awesome-copilot repo can also be registered as a marketplace.
+- **Orchestrate example** ([11:10](https://youtu.be/b9UhZkKjX_A?t=670)–[11:40](https://youtu.be/b9UhZkKjX_A?t=700)): change an API in one microservice, and sub-agents start in the downstream repos, with the right permissions, to make the matching changes at the same time.
+- **Pipeline triggers** ([13:10](https://youtu.be/b9UhZkKjX_A?t=790)–[13:20](https://youtu.be/b9UhZkKjX_A?t=800)): update docs on each release, or refresh context files weekly. The dedup agent exists because agents are "really lazy about namespacing", which creates constant duplication.
+- **gh-aw dogfooding** ([15:20](https://youtu.be/b9UhZkKjX_A?t=920)–[16:15](https://youtu.be/b9UhZkKjX_A?t=975)): the team aims to do all its development from mobile devices, using slash commands. A sample meta-agent runs daily, checking reports from other agents. Agentics also includes QA reviewers and one "that's funny and just makes jokes".
+- **What observability shows** ([17:17](https://youtu.be/b9UhZkKjX_A?t=1037)–[18:00](https://youtu.be/b9UhZkKjX_A?t=1080)): whether agents are too verbose, whether tool calls succeed, and whether agents reason through everything or write small bash scripts for search. Average token use can be compared per agent across repos.
 
 ## Numbers (speaker claims)
 | Claim | Value | Source |

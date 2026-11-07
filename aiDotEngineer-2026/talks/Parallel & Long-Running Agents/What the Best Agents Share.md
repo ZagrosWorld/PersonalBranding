@@ -13,6 +13,8 @@ Up: [[Parallel & Long-Running Agents]]
 
 # What the Best Agents Share — Mardu Swanepoel (Flinn AI)
 
+Coverage (audit 2026-11-07): all 277 caption segments, 0:07–10:16, read end to end from the saved JSON.
+
 ## TL;DR
 Study the best agents deeply ("steal" in Picasso's sense) and copy four patterns:
 1. **Focus modes** constrain the action and input space (plan, debug, research).
@@ -40,6 +42,10 @@ flowchart LR
 | Transparent execution | Make what the agent does, uses and thinks clear | Trust in the output; user can intervene early, "thereby reducing waste" ([4:44](https://youtu.be/7CrPrHgoEYk?t=284)) | Claude Cowork progress/to-do list, context and skills used, tool-call inputs and outputs; Manifold task progress ([5:15](https://youtu.be/7CrPrHgoEYk?t=315)) |
 | Personalization | Give the agent the principles and patterns you'd use yourself | Faster "speed to understanding", so it does "the right thing and not just something" ([6:20](https://youtu.be/7CrPrHgoEYk?t=380)) | Harvey playbooks (how a firm reviews a contract) and memory; Claude skills and connectors ([6:50](https://youtu.be/7CrPrHgoEYk?t=410)) |
 | Reversibility | User can undo the agent's actions | "binding the cost of our mistakes" makes the ROI call easy, users get bolder ([7:53](https://youtu.be/7CrPrHgoEYk?t=473)) | Cursor accept/reject per line or file, revert to a conversation point, parallel runs across models; Harvey's Word add-in uses native Word tracked changes ([8:24](https://youtu.be/7CrPrHgoEYk?t=504)) |
+
+## Additional source detail (audit)
+- **What transparency should show** ([4:11](https://youtu.be/7CrPrHgoEYk?t=251)–[5:00](https://youtu.be/7CrPrHgoEYk?t=300)): not only results but "what did you read, what did you assume, what were the things you actually aren't certain about". His intervention example: if at step two the agent has read Notion docs A and B that you wouldn't have used, you stop it and redirect.
+- **Format**: four patterns, each covered as what it is, the value it adds, and how it looks in a real product. Short talk with no Q&A.
 
 ## Numbers
 Not stated. The talk has no metrics; "four" patterns is the only count.

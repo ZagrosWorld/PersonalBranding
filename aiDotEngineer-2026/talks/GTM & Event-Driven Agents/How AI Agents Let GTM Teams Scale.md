@@ -13,6 +13,8 @@ Up: [[GTM & Event-Driven Agents]]
 
 # How AI Agents Let GTM Teams Scale — Justin Joyce (Cloudflare)
 
+Coverage (audit 2026-11-07): all 534 caption segments, 0:01–19:14, read end to end from the saved JSON.
+
 ## TL;DR
 - "traditional go-to-market does not scale". Back-office analysis is manual (spreadsheets, dashboards), and sellers face a **context gap** (switching between calls) and an **expert gap** (new reps versus experts).
 - There are three pillars:
@@ -46,6 +48,15 @@ flowchart TD
 - Skill files include the kinds of questions the business asks (close-date changes, amount changes) so they cover "80% or or more of the questions" ([7:18](https://youtu.be/Qw_tC68KKes?t=438)).
 - The weekly pipeline was tested "for about 2-3 months", looking at every run ([11:26](https://youtu.be/Qw_tC68KKes?t=686)).
 - Skills sit in a central repository, curated by GTM and ops, and are reviewed "so we can make sure that we're not having a proliferation of skills" ([13:30](https://youtu.be/Qw_tC68KKes?t=810)).
+
+## Additional source detail (audit)
+- **Speaker role** ([0:40](https://youtu.be/Qw_tC68KKes?t=40)–[1:50](https://youtu.be/Qw_tC68KKes?t=110)): principal sales operations and strategy manager in Cloudflare's revenue operations. He supports the lead-generating teams and the post-sale customer-experience team. He moved from sales ops into ML at Grainger to learn prescriptive analysis, then returned to sales ops about six months ago.
+- **Origin** ([5:22](https://youtu.be/Qw_tC68KKes?t=322)–[5:50](https://youtu.be/Qw_tC68KKes?t=350)): in January, after joining, he built the first skills and asked the data questions directly while doing other work, which freed time for the strategy part of his job.
+- **Skills reused for apps** ([8:20](https://youtu.be/Qw_tC68KKes?t=500)–[8:50](https://youtu.be/Qw_tC68KKes?t=530)): the same skill files (business semantics plus columns and tables) let ops build applications quickly that would otherwise queue in IT.
+- **Push-insight analogy** ([9:10](https://youtu.be/Qw_tC68KKes?t=550)–[9:40](https://youtu.be/Qw_tC68KKes?t=580)): like opening Gemini on your phone to see the day's notes, the weekly summary brings the story to reps, who can still drill into dashboards. It uses synthetic data in the demo. The pre-processing slices data by time, then by business slice ("manager, theater"), then by metric. Trend data is long-format.
+- **Cloudflare OS use cases** ([12:15](https://youtu.be/Qw_tC68KKes?t=735)–[14:30](https://youtu.be/Qw_tC68KKes?t=870)): forecast briefs, QBR decks, a purchase deck for an onboarding customer, account planning, general data queries and renewal prep. Durable Objects are described as "basically a storage sort of like S3" (speaker's simplification). Demo screens show a prescriptive daily plan and a custom slide deck for a customer call.
+- **Future integration** ([17:20](https://youtu.be/Qw_tC68KKes?t=1040)–[18:00](https://youtu.be/Qw_tC68KKes?t=1080)): auto-schedule meetings with artifacts attached, and capture meeting notes. Both need security and system setup.
+- **"Cambrian stage"** ([18:20](https://youtu.be/Qw_tC68KKes?t=1100)–[19:00](https://youtu.be/Qw_tC68KKes?t=1140)): an explosion of skills and excitement. As integration grows, a more strategic approach is needed so sources of truth stay aligned across systems.
 
 ## Numbers (speaker claims)
 | Claim | Value | Source |

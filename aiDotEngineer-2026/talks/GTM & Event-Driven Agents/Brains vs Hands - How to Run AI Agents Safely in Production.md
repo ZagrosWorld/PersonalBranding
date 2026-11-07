@@ -13,6 +13,8 @@ Up: [[GTM & Event-Driven Agents]]
 
 # Brains vs Hands — Viren Baraiya (Orkes / Conductor)
 
+Coverage (audit 2026-11-07): all 469 caption segments, 0:01–16:32, read end to end from the saved JSON.
+
 ## TL;DR
 - Production agents go beyond chatbots. They include scheduled background workers, **event-driven agents** (alerts, OTel logs), long-running coordinators that watch other agents, and multi-agent systems.
 - "your harness is the application", and agents are like single-responsibility microservices inside it.
@@ -41,6 +43,14 @@ flowchart LR
 - "the responsibility of a non-deterministic agent is to plan, is to plan what should happen next, not really to do things" ([8:16](https://youtu.be/NaOkR3VSfR4?t=496)).
 - Restart example: the agent says a cluster is unhealthy; the harness decides how to restart it, so "every cluster restart is exactly same", with a human approval step for production ([8:46](https://youtu.be/NaOkR3VSfR4?t=526)).
 - Demo, second iteration: it skipped the rollback "because it was already done in the first iteration" ([15:34](https://youtu.be/NaOkR3VSfR4?t=934)).
+
+## Additional source detail (audit)
+- **Audience check** ([0:30](https://youtu.be/NaOkR3VSfR4?t=30)–[1:02](https://youtu.be/NaOkR3VSfR4?t=62)): many hands went up for "running agents in production", compared with about one hand at a conference a couple of weeks earlier.
+- **Concrete agent types** ([1:50](https://youtu.be/NaOkR3VSfR4?t=110)–[3:00](https://youtu.be/NaOkR3VSfR4?t=180)): an agent that runs every hour to check his schedule for anything new; agents reacting to alerts and to OTel logs; a coordinator that watches a long-running agent and can "nudge" it; multi-agent systems so that no single agent carries several responsibilities and risks hallucinating.
+- **SRE harness inputs** ([4:05](https://youtu.be/NaOkR3VSfR4?t=245)–[4:20](https://youtu.be/NaOkR3VSfR4?t=260)): logging-system events, a Kubernetes cluster, metric systems and customer-service dashboards.
+- **Why late binding helps** ([11:00](https://youtu.be/NaOkR3VSfR4?t=660)–[11:40](https://youtu.be/NaOkR3VSfR4?t=700)): you choose how far ahead the agent plans (one step or several). With n tools, the agent can build combinations of steps that a hand-written branching workflow could never enumerate ahead of time.
+- **Demo flow** ([12:12](https://youtu.be/NaOkR3VSfR4?t=732)–[14:30](https://youtu.be/NaOkR3VSfR4?t=870)): the input goes to the LLM, which proposes a multi-step plan (it says the demo is "canned"). `plan and compile` turns it into a Conductor workflow. Iteration one analyzes logs, queries metrics, rolls back and verifies recovery. Iteration two checks downstream systems and completes. Loops can be triggered by events or on a schedule.
+- **Close** ([14:45](https://youtu.be/NaOkR3VSfR4?t=885)–[16:15](https://youtu.be/NaOkR3VSfR4?t=975)): Conductor can run LangChain, OpenAI or other agents. There's a QR code, a Slack community and an Orkes booth demo.
 
 ## Numbers
 Not stated. There are no metrics; the demo was pre-planned ("of course it's a demo so you know everything is kind of pre-planned").

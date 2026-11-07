@@ -13,6 +13,8 @@ Up: [[GTM & Event-Driven Agents]]
 
 # Tribal Dungeons of Global Shipping — Dmitry Buykin (Maersk)
 
+Coverage (audit 2026-11-07): all 224 caption segments, 0:01–12:02, read end to end from the saved JSON.
+
 ## TL;DR
 - Every shipment is "an orchestration of many parallel state machines". The happy path is already automated; the expensive part is the long tail of exceptions.
 - "Tribal dungeons": the knowledge exists but isn't in a form an agent can execute. Legacy SOPs are sequences of screenshots. Agent SOPs need preconditions, decisions, identifiers, back-end calls, validation, recovery and evidence.
@@ -39,6 +41,14 @@ flowchart LR
 - Failure mapping: "if we have wrong workflow then classifier eval. If it's wrong right then right gate. If it's wrong assumption then it's a mere view" ([8:25](https://youtu.be/dQ-_i1tZiws?t=505); we read "right" as write and "mere view" as review).
 - "A correction only counts when it becomes an executable change" ([5:15](https://youtu.be/dQ-_i1tZiws?t=315)).
 - Composite tools: they merge repeatable successful sequences into bigger tools that other agents reuse, then roll them out "for hundreds country in one go" ([10:00](https://youtu.be/dQ-_i1tZiws?t=600)).
+
+## Additional source detail (audit)
+- **Framing** ([0:01](https://youtu.be/dQ-_i1tZiws?t=1)–[1:30](https://youtu.be/dQ-_i1tZiws?t=90)): a "practitioner report" from production. He skips the generic agent-loop intro. A joke slide contrasts AI-builder laptop dreams with operations "outside of AI bubble in San Francisco".
+- **Country variation** ([3:45](https://youtu.be/dQ-_i1tZiws?t=225)–[4:20](https://youtu.be/dQ-_i1tZiws?t=260)): after an SAP slide mix-up, he showed the UK version as an example of how the same process is described differently per country. The SOP corpus is the company's process memory, adapted to each country's conditions.
+- **Why latency is minutes** ([4:41](https://youtu.be/dQ-_i1tZiws?t=281)–[5:10](https://youtu.be/dQ-_i1tZiws?t=310)): legacy back ends, not the agent loop, set the floor.
+- **Effort chart** ([6:13](https://youtu.be/dQ-_i1tZiws?t=373)–[7:10](https://youtu.be/dQ-_i1tZiws?t=430)): vibe coding plateaus first, then spec-driven development, and then, as he puts it, the real work starts. It's "common engineering sense applied at scale", built on 30 years of software-engineering terminology that every coding agent should know.
+- **Heatmap cells** ([7:21](https://youtu.be/dQ-_i1tZiws?t=441)–[8:10](https://youtu.be/dQ-_i1tZiws?t=490)): each cell groups tracked scenarios. Turning one cell's state takes "one two months" for the whole team of engineers "and also AI agents" (the captions say "turn one block in red"; the direction is unclear).
+- **Close** ([10:00](https://youtu.be/dQ-_i1tZiws?t=600)–[11:20](https://youtu.be/dQ-_i1tZiws?t=680)): he says the "final asset" is the adaptive architecture, not the model. No audience questions were taken.
 
 ## Numbers (speaker claims)
 | Claim | Value | Source |

@@ -13,6 +13,8 @@ Up: [[GTM & Event-Driven Agents]]
 
 # Loophole: Adversarial Agents To Stress Test Your Morality — Brendan Rappazzo
 
+Coverage (audit 2026-11-07): all 404 caption segments, 0:12–16:44, read end to end from the saved JSON.
+
 ## TL;DR
 - Loophole is an open-source terminal game. You state your morals in natural language, one agent codifies them into a legal system, and two adversarial agents attack it. One looks for **loopholes** (immoral but legal), the other for **overreach** (moral but illegal).
 - A judge agent auto-patches pure translation errors as a git-style diff. Real contradictions or gaps in your morals are raised to you to decide. This is "synthetic case law generation".
@@ -39,6 +41,15 @@ flowchart LR
 - Example overreach: a researcher finds a rare but treatable disorder but may not disclose it. This was raised to the user ([6:57](https://youtu.be/hOWU0KPUp1k?t=417)).
 - Senate branch: Claude built each senator's moral system from voting history, codified it, then simulated votes and their reasoning ([12:08](https://youtu.be/hOWU0KPUp1k?t=728)).
 - Constituent branch: NVIDIA's USA personas dataset, 500 personas per state, used to measure how well a bill fits people's morals and to optimise the bill ([14:45](https://youtu.be/hOWU0KPUp1k?t=885)).
+
+## Additional source detail (audit)
+- **Speaker** ([0:12](https://youtu.be/hOWU0KPUp1k?t=12)): a machine learning researcher at Morgan Stanley. Loophole is a personal open-source project that "has nothing to do with Morgan Stanley".
+- **Case-law framing** ([2:30](https://youtu.be/hOWU0KPUp1k?t=150)–[3:20](https://youtu.be/hOWU0KPUp1k?t=200)): English common law leans on case law because nuanced boundaries are hard to write down, so smart judging interprets the law (up to the Supreme Court). Loophole generates synthetic case law. He adds that political disagreements are often fights over shared core values instead of explorations of nuance.
+- **Output shape** ([5:30](https://youtu.be/hOWU0KPUp1k?t=330)–[6:10](https://youtu.be/hOWU0KPUp1k?t=370)): the codified system is written in legalese, with a preamble, articles and sections. Each patch, automatic or user-decided, is shown as a git-style diff.
+- **Contract branch, more fully** ([9:00](https://youtu.be/hOWU0KPUp1k?t=540)–[11:00](https://youtu.be/hOWU0KPUp1k?t=660)): with a big company's terms of service (Apple's, for example) you can't negotiate, but you are better informed. Between peers, for example cross-border contracted work, both sides stress-test their codes and surface disagreements before signing, without a central authority.
+- **Civic uses** ([10:20](https://youtu.be/hOWU0KPUp1k?t=620)–[11:50](https://youtu.be/hOWU0KPUp1k?t=710)): voters could run any new bill or politician's positions against their own code. Legislators could stress-test bills against a simulated chamber before submitting. He acknowledges privacy and logistics issues but sets them aside.
+- **Senate optimizer** ([13:10](https://youtu.be/hOWU0KPUp1k?t=790)–[14:10](https://youtu.be/hOWU0KPUp1k?t=850)): it keeps the bill's core tenets, patches language per senator, and rank-orders the changes needed to maximize votes so the user picks the trade-offs.
+- **Close** ([15:50](https://youtu.be/hOWU0KPUp1k?t=950)–[16:40](https://youtu.be/hOWU0KPUp1k?t=1000)): QR codes for the Senate simulator and his website (with the GitHub repo); contributors welcome.
 
 ## Numbers (speaker claims)
 | Claim | Value | Source |

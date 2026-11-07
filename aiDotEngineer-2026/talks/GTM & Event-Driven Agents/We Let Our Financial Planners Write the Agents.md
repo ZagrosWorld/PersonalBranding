@@ -13,6 +13,8 @@ Up: [[GTM & Event-Driven Agents]]
 
 # We Let Our Financial Planners Write the Agents — Matthew Ragone (Range)
 
+Coverage (audit 2026-11-07): all 205 caption segments, 0:01–8:53, read end to end from the saved JSON.
+
 ## TL;DR
 - The speaker is a certified financial planner, not an engineer. Range's planners write the agents (skills) they use every day.
 - A planner's constraint is not typing speed: "we can only be in one place at a time". Agents draft a cash flow or insurance analysis for one client while the planner is on a call with another.
@@ -37,6 +39,12 @@ flowchart LR
 - Teach: "That narration is the whole game" ([4:15](https://youtu.be/gpmze-6ueGU?t=255)).
 - Pack: list the questions the skill must ask before it starts and the limits it must respect. The big limit: "it never sends anything to a client" ([5:25](https://youtu.be/gpmze-6ueGU?t=325)).
 - Ship: "a skill that was right in March can be wrong by December" ([6:20](https://youtu.be/gpmze-6ueGU?t=380)).
+
+## Additional source detail (audit)
+- **Speaker's role** ([0:20](https://youtu.be/gpmze-6ueGU?t=20)–[1:00](https://youtu.be/gpmze-6ueGU?t=60)): he also leads AI adoption for Range's planning team. He frames the talk as coming from "the people you hand the platform to" rather than the platform builders, and says "this isn't a vendor pitch".
+- **Caption oddity at Pick** ([3:25](https://youtu.be/gpmze-6ueGU?t=205)–[3:35](https://youtu.be/gpmze-6ueGU?t=215)): the captions read "Don't pick something you do every week where you already know what good looks like", which contradicts the advice around it. He clearly means: don't pick the flashiest work; pick something frequent that you can judge at a glance.
+- **Why testing pays** ([5:55](https://youtu.be/gpmze-6ueGU?t=355)–[6:15](https://youtu.be/gpmze-6ueGU?t=375)): each run reveals an edge case, a missing question, or "a spot where it sounded confident and was wrong". That costs far less than cleaning up after "15, 20, 100 people" adopt a half-baked skill.
+- **Scope note** ([8:20](https://youtu.be/gpmze-6ueGU?t=500)–[8:40](https://youtu.be/gpmze-6ueGU?t=520)): "There isn't much field data on this yet". The method is Range's own experience.
 
 ## Numbers (speaker claims)
 | Claim | Value | Source |

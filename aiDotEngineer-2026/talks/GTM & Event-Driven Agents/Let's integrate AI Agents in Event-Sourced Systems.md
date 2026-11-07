@@ -13,6 +13,8 @@ Up: [[GTM & Event-Driven Agents]]
 
 # Let's integrate AI Agents in Event-Sourced Systems — Divakar Kumar (FlyersSoft)
 
+Coverage (audit 2026-11-07): all 561 caption segments, 0:01–21:36, read end to end from the saved JSON.
+
 ## TL;DR
 - The problem is real-time fraud detection. The speaker's own laptop purchase (about $3,500) was declined twice, and customer service couldn't explain why.
 - Tier 1, the existing rule engine plus a vendor ML risk score, stays in place. **Tier 2 agents handle only the "gray zone"** between the approve and block thresholds.
@@ -50,6 +52,15 @@ flowchart LR
 - Other teams don't use event sourcing, so they integrate through broker events instead ([10:21](https://youtu.be/o6U_2vd967Y?t=621)).
 - Why a third agent: using metrics alone in the verdict "is again going back to the same criteria" as rules, with "many false positive cases" ([15:00](https://youtu.be/o6U_2vd967Y?t=900)).
 - The POC demo used synthetic data. The serverless DB was slow to wake, so the final verdict wasn't shown live ([20:24](https://youtu.be/o6U_2vd967Y?t=1224)).
+
+## Additional source detail (audit)
+- **The decline story** ([1:02](https://youtu.be/o6U_2vd967Y?t=62)–[2:40](https://youtu.be/o6U_2vd967Y?t=160)): he waited for a sale, and two attempts failed. Before the third, customer service called to verify, but couldn't say why the transaction was blocked. Either the rule engine or the ML engine had decided, perhaps based on a threshold over his transaction history. The speaker himself raises the obvious objection, that agents are non-deterministic too. His answer: the earlier systems lacked real-time, cross-domain context.
+- **Vendor ML** ([4:05](https://youtu.be/o6U_2vd967Y?t=245)–[4:40](https://youtu.be/o6U_2vd967Y?t=280)): they shared transaction history and features with a third-party provider, which trained a model that returns a risk score used to approve or block.
+- **Transaction-context events** ([8:20](https://youtu.be/o6U_2vd967Y?t=500)–[9:00](https://youtu.be/o6U_2vd967Y?t=540)): `TransactionCreated` is the domain event that starts everything. Integration events from other contexts include transaction rejected, payment approved and payment rejected.
+- **Agent anatomy** ([11:05](https://youtu.be/o6U_2vd967Y?t=665)–[13:10](https://youtu.be/o6U_2vd967Y?t=790)): a language model (not necessarily large: an SLM or open model works), tools (external APIs or application-layer methods) and memory. The agent decomposes the task and loops until the goal is reached or a metric threshold breaks the loop, to avoid infinite loops.
+- **Tool detail** ([15:20](https://youtu.be/o6U_2vd967Y?t=920)–[17:40](https://youtu.be/o6U_2vd967Y?t=1060)): the risk analyzer uses fraud history and device-trust tools over the semantic layer, plus business-rule tools migrated from the old rule engine. The behavior analyzer has two transaction-pattern plugins. The projection holds denormalized counts, average amounts and recent transactions; device trust score, location history and IPs; account status, KYC status and account age; and recent payments.
+- **Verdict options** ([14:43](https://youtu.be/o6U_2vd967Y?t=883)–[15:00](https://youtu.be/o6U_2vd967Y?t=900)): a metric, an `if` in application code, or another agent. They chose an agent because metrics recreated rule-engine false positives.
+- **Portability** ([18:20](https://youtu.be/o6U_2vd967Y?t=1100)–[18:45](https://youtu.be/o6U_2vd967Y?t=1125)): any event store works, relational or NoSQL. What matters is building the semantic layer.
 
 ## Numbers (speaker claims)
 | Claim | Value | Source |
