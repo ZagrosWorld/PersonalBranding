@@ -5,7 +5,7 @@ batch: 14
 parent: Agents in Production
 videos: 11
 notebook: cff8ba81-fd98-44c6-ac7c-93770b81da09
-updated: 2026-11-03
+updated: 2026-11-07
 ---
 
 # Agent Maturity & Leadership
@@ -16,6 +16,22 @@ updated: 2026-11-03
 - Single giant contexts suffer bias and dilution; stateful multi-agent loops need distributed-systems care.
 - Avoid slop: humans own architecture; invest in trustworthy long-running skills.
 - Leadership skills transfer to managing agents; CTOs can ship 2–10 PRs a week.
+
+## Talk notes
+
+| Date | Talk |
+|---|---|
+| 2026-05-19 | [[Don't Build Slop (4 Levels of AI Agent Maturity) - Ara Khan, Cline]] |
+| 2026-07-20 | [[Your agent architecture has a half-life of 6 months — Dan Farrelly, CTO, Inngest]] |
+| 2026-07-27 | [[AI Agents for Performance - Ship Faster, Pay Less — Rajat Shah, Netflix]] |
+| 2026-08-11 | [[Agents, codebases, and teams — Aditya Khandelwal, Amazon AGI Lab]] |
+| 2026-08-20 | [[How I automate my own job at Hugging Face using agents — Niels Rogge, Hugging Face]] |
+| 2026-08-20 | [[Prototyping as Leadership - How a CTO Ships with AI Agents — Hursh Agrawal, The Browser Company]] |
+| 2026-08-22 | [[The Agent Behind the Curtain - Building the Oz Cloud Agent Platform — Safia Abdalla, Warp]] |
+| 2026-09-03 | [[Agents' next frontier - agent-to-agent and network effects — Jean-Denis Greze, Town]] |
+| 2026-10-07 | [[Why Your AI Agents Can't Talk to Each Other (Yet) — Vlad Luzin, BAND]] |
+| 2026-10-19 | [[Backtest Your Agent Against Yesterday's Web — Ryan Ahern, Exa]] |
+| 2026-10-27 | [[Why Are We Still Governing AI Agents Like Software? - Tim Tyler, Gravitee]] |
 
 ## Key ideas
 1. **Governance as workforce.** Related: [[Identity & AI UX]].
