@@ -15,6 +15,8 @@ Up: [[Enterprise Readiness & Agent Costs]]
 
 The metadata names only "Sonar & McKinsey Panel". The transcript gives first names only: moderator Prakhar (McKinsey, implied by the joint research), Tariq (CEO of Sonar) and Ali (previously CEO of Gitar, captioned "Gitai/Gitarr/Guitar", now part of Sonar, formerly at Uber, Google and Facebook). Surnames are not stated and are not added here.
 
+Coverage (audit 2026-11-07): all 565 caption segments, 0:01–18:56, read end to end from the saved JSON.
+
 ## TL;DR
 - McKinsey research claim: "80-90%" of companies say they've deployed AI or agents, but "less than a third" see scaled business impact.
 - Maturity: most are at **Horizon 2** (human-guided, validated agents on SDLC tasks); few are at **Horizon 3** (end-to-end automated with human oversight).
@@ -37,6 +39,16 @@ flowchart LR
   AA --> AM[Auto-merge + conflict fixes]
   P[Precision observed over time] -.unlocks each step.-> B & AF & G & AA & AM
 ```
+
+## Additional source detail (audit)
+- **Format and people** ([0:01](https://youtu.be/XqF-IFHBCkM?t=1)–[3:20](https://youtu.be/XqF-IFHBCkM?t=200), [6:03](https://youtu.be/XqF-IFHBCkM?t=363)–[7:00](https://youtu.be/XqF-IFHBCkM?t=420)): a panel moderated by Prakhar (McKinsey, which ran the research with Sonar). Tariq is CEO of Sonar. Ali was previously CEO of Gitar, and "now we're actually part of Sonar". Before that he built Uber's developer platform organization, and earlier held platform roles at Google and Facebook.
+- **Research outcomes** ([1:00](https://youtu.be/XqF-IFHBCkM?t=60)–[1:15](https://youtu.be/XqF-IFHBCkM?t=75)): organizations scaling AI in the SDLC see gains in PR throughput, PR cycle time and self-reported task productivity. No figures were given.
+- **Tariq's process reference** ([4:25](https://youtu.be/XqF-IFHBCkM?t=265)–[4:45](https://youtu.be/XqF-IFHBCkM?t=285)): he points to his own earlier talk on the guide–verify–solve model, which Sonar applies internally.
+- **Gitar's shift** ([7:05](https://youtu.be/XqF-IFHBCkM?t=425)–[7:50](https://youtu.be/XqF-IFHBCkM?t=470)): the company wasn't AI-first at the start. After switching, it saw both rising demand and much more output from a small team.
+- **Platform metrics** ([8:30](https://youtu.be/XqF-IFHBCkM?t=510)–[9:20](https://youtu.be/XqF-IFHBCkM?t=560)): speed to production, throughput, quality, how often work loops "back to the beginning of my workflow", and engineer sentiment. He ranks sentiment "equally important if not the most important".
+- **Orchestrated, not hands-off** ([11:20](https://youtu.be/XqF-IFHBCkM?t=680)–[12:00](https://youtu.be/XqF-IFHBCkM?t=720)): Tariq doesn't see a "completely hands-off" world. The question is how much to delegate and how much to control through specification and success criteria.
+- **Critical-thinking advice** ([12:55](https://youtu.be/XqF-IFHBCkM?t=775)–[13:50](https://youtu.be/XqF-IFHBCkM?t=830)): this is what he tells his son, who is about to go to college. AI "never says I think the answer is this", so people must know "where to poke", as with an intern.
+- **Large-company note** ([18:30](https://youtu.be/XqF-IFHBCkM?t=1110)–[18:40](https://youtu.be/XqF-IFHBCkM?t=1120)): some teams moving up the trust ladder "are actually in large companies".
 
 ## Numbers (speaker claims)
 - 80–90% deployed vs under a third scaled ([0:31](https://youtu.be/XqF-IFHBCkM?t=31)); "10x productivity" (aspirational); Gitar team of "five, six people"; Sonar open source "18 years ago". PR throughput and cycle-time gains are mentioned without figures.

@@ -15,6 +15,8 @@ Up: [[Enterprise Readiness & Agent Costs]]
 
 The speaker doesn't state his name in the transcript; the name and company are from the metadata title.
 
+Coverage (audit 2026-11-07): all 490 caption segments, 0:01–20:24, read end to end from the saved JSON.
+
 ## TL;DR
 - Goal framing: healthcare agents must **reduce cost** (here, the cost of dealing with insurance) or **improve patient experience**, not just be exciting technology.
 - Analogy: solving handwritten digits doesn't let you deposit a cheque; the surrounding pieces are the harness. A claim journey (eligibility → treatment → documents → claim → payment) is many small AI steps.
@@ -39,6 +41,19 @@ flowchart LR
   EV[Evals redone per model swap] -.-> ACT
 ```
 (The 837 claim code is our inference; the talk names 270, 275, 999 and 835.)
+
+## Additional source detail (audit)
+- **Speaker identity**: the captions never state the speaker's name or company. The frontmatter comes from the video metadata.
+- **Audience poll** ([0:01](https://youtu.be/UyyOoJmuATU?t=1)–[0:55](https://youtu.be/UyyOoJmuATU?t=55)): many people were on the healthcare side, many built agentic workflows (a big overlap), and almost everyone had "models running right now".
+- **History recap** ([2:01](https://youtu.be/UyyOoJmuATU?t=121)–[3:00](https://youtu.be/UyyOoJmuATU?t=180)): CNNs and large-scale unsupervised learning (2011–12), then "Attention is all you need", then chat LLMs, then execution-layer agents (Claude Code, Codex, OpenClaw, Hermes agent, and "our system internally").
+- **Desktop use** ([5:50](https://youtu.be/UyyOoJmuATU?t=350)–[6:10](https://youtu.be/UyyOoJmuATU?t=370)): practice-software buttons and shapes are sometimes only obvious multimodally.
+- **Write implications** ([7:00](https://youtu.be/UyyOoJmuATU?t=420)–[7:10](https://youtu.be/UyyOoJmuATU?t=430)): actions in PMSs or on the desktop have write effects. At minimum you get user logs.
+- **Why X12 suits LLMs** ([9:00](https://youtu.be/UyyOoJmuATU?t=540)–[9:20](https://youtu.be/UyyOoJmuATU?t=560)): like strict formats ("COBOL" or "typescript"), it gives the model "clear limited values" to predict.
+- **User memory example** ([11:30](https://youtu.be/UyyOoJmuATU?t=690)–[11:55](https://youtu.be/UyyOoJmuATU?t=715)): staff at multi-site health organizations repeat the same work daily. A few words like "eligibility" in a known context let the agent infer intent, which is also the source of bias.
+- **Why payer data conflicts** ([15:30](https://youtu.be/UyyOoJmuATU?t=930)–[16:00](https://youtu.be/UyyOoJmuATU?t=960)): a payer's web portal, phone system, X12 layer or FHIR interface may each be built by different teams or contracted companies. Example: all three channels say "covered", then the claim is denied for no coverage. Over time you learn which channel is more reliable for each payer. "any time can be wrong... So, have fun."
+- **Claim as invoice** ([18:00](https://youtu.be/UyyOoJmuATU?t=1080)–[18:20](https://youtu.be/UyyOoJmuATU?t=1100)): the claim is a sealed receipt of the work done, and then "the ball is in insurance company's court". CBCT image slices can serve as the requested evidence.
+- **Skepticism rationale** ([19:05](https://youtu.be/UyyOoJmuATU?t=1145)–[19:20](https://youtu.be/UyyOoJmuATU?t=1160)): "we make mistakes designing them. We might set them up to fail."
+- **Close**: no Q&A.
 
 ## Numbers
 - A claim task "might be that you have like 50 steps" (illustrative, [9:21](https://youtu.be/UyyOoJmuATU?t=561)). Routine tasks run "a thousand times a day" (illustrative). No measured results.

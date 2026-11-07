@@ -13,6 +13,8 @@ Up: [[Enterprise Readiness & Agent Costs]]
 
 # Your AI Agents Shouldn't Care Where They Run — Nikhil Harithas (Factory)
 
+Coverage (audit 2026-11-07): all 489 caption segments, 0:12–17:08, read end to end from the saved JSON.
+
 ## TL;DR
 - He leads forward-deployed engineering at Factory, which he describes as part of the "sensory nervous system" of the engineering org. The case is **Blackstone** ("trillion dollars in assets"), where none of the defaults worked: no laptop agents, and bring-your-own compute, inference and identity, single-tenant.
 - Use case: delegating from Slack or Jira to **Droid**, which returns a PR. The recurring questions are "who is an agent acting on behalf of and where does it run?" Borrowing user identity in sandboxes is "temporary"; agents are "slightly non-deterministic applications", so reuse established systems.
@@ -45,6 +47,15 @@ sequenceDiagram
   B-->>C: relayed output
   Note over S,B: egress only, no inbound connections
 ```
+
+## Additional source detail (audit)
+- **Speaker** ([0:12](https://youtu.be/XIHZpZtYCzo?t=12)–[0:20](https://youtu.be/XIHZpZtYCzo?t=20)): Nikhil (as captioned), who leads forward-deployed engineering at Factory. The talk is "notes from the field".
+- **Factory's pitch** ([1:50](https://youtu.be/XIHZpZtYCzo?t=110)–[2:05](https://youtu.be/XIHZpZtYCzo?t=125), [5:01](https://youtu.be/XIHZpZtYCzo?t=301)–[5:30](https://youtu.be/XIHZpZtYCzo?t=330)): "we bring autonomy to software engineering" with Droid agents composed into "software factories". The differentiator is a "custom fit suit" deployment on the customer's terms, which gives most on-prem advantages without porting the control layer.
+- **Gateway abstraction** ([7:01](https://youtu.be/XIHZpZtYCzo?t=421)–[7:20](https://youtu.be/XIHZpZtYCzo?t=440)): the compute gateway can front Open Compute or a third-party sandbox provider.
+- **BYOK scope** ([9:10](https://youtu.be/XIHZpZtYCzo?t=550)–[9:30](https://youtu.be/XIHZpZtYCzo?t=570)): BYOK is mostly relevant for "fairly mature engineering organizations" that already have a deal with a lab (for example via Bedrock).
+- **Blast radius** ([10:01](https://youtu.be/XIHZpZtYCzo?t=601)–[10:15](https://youtu.be/XIHZpZtYCzo?t=615)): anything "too spicy for an agent to do" stays contained inside the customer's VPC.
+- **Templates** ([12:01](https://youtu.be/XIHZpZtYCzo?t=721)–[12:30](https://youtu.be/XIHZpZtYCzo?t=750)): templates control what is installed and pin snapshots ("what sha") of build and container requirements. The slide shows the compute-gateway call spec that integrators convert to.
+- **Close** ([16:50](https://youtu.be/XIHZpZtYCzo?t=1010)–[17:02](https://youtu.be/XIHZpZtYCzo?t=1022)): no Q&A.
 
 ## Numbers (speaker claims)
 - Blackstone, about $1T in assets ([0:44](https://youtu.be/XIHZpZtYCzo?t=44)); micro-VM 8-hour cap ([15:18](https://youtu.be/XIHZpZtYCzo?t=918)); Missions run "multiple days". "pretty significant success" is not quantified.

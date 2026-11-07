@@ -13,6 +13,8 @@ Up: [[Enterprise Readiness & Agent Costs]]
 
 # ACP: The Universal Remote Control for AI Agents — Alex Hancock (Block)
 
+Coverage (audit 2026-11-07): all 319 caption segments, 0:01–10:59, read end to end from the saved JSON.
+
 ## TL;DR
 - Problem: harness interfaces are bespoke, and some harnesses have only one client. That's like needing one browser per website.
 - MCP standardizes the agent → tools direction ("everyone uses MCP"). Nothing standard exists yet for **client → agent**: giving tasks and getting updates.
@@ -34,6 +36,14 @@ flowchart LR
   H -->|Responses-style API| M[Model]
   H -->|tool-call notifications, permission requests| C1
 ```
+
+## Additional source detail (audit)
+- **Speaker** ([0:01](https://youtu.be/YkNulwcc5jk?t=1)–[1:15](https://youtu.be/YkNulwcc5jk?t=75)): Alex Hancock, software engineer at Block. He worked on Square and Cash App products, then spent "the last couple years" on open-source AI. Goose started as an internal Block project. Since its donation to the Linux Foundation, "lots of us from Block still work on it". He maintains the MCP Rust SDK.
+- **Why it suits editors** ([3:40](https://youtu.be/YkNulwcc5jk?t=220)–[4:10](https://youtu.be/YkNulwcc5jk?t=250)): the goal is to write "a single high quality client implementation" in Zed or IntelliJ and use it to send tasks, get results and see which files are being edited. ACP is "relatively neutral" and has few editor-specific features.
+- **Demo specifics** ([6:02](https://youtu.be/YkNulwcc5jk?t=362)–[7:10](https://youtu.be/YkNulwcc5jk?t=430)): "Tell me about this project" in Zed. Goose streamed text and tool-call info and identified a single HTML file. The Poolside terminal client did the same against the same project and streamed a summary.
+- **Remote demo** ([8:30](https://youtu.be/YkNulwcc5jk?t=510)–[9:10](https://youtu.be/YkNulwcc5jk?t=550)): a client he "live-coded... last night". "Write a poem" ran over the network to Goose on his own machine. It could equally be "in a container" or the cloud, using the same messages and library.
+- **Client landscape and use cases** ([9:20](https://youtu.be/YkNulwcc5jk?t=560)–[10:00](https://youtu.be/YkNulwcc5jk?t=600)): existing clients include editors, desktop, mobile and terminal apps. Future options are personal orchestration clients, domain- or company-specific clients, and white-label clients that work with all harnesses.
+- **Close** ([10:20](https://youtu.be/YkNulwcc5jk?t=620)–[10:30](https://youtu.be/YkNulwcc5jk?t=630)): no Q&A. He invited people to chat afterwards or by email.
 
 ## Numbers
 - MCP has "thousands or tens of thousands of servers" (rough claim). No other metrics.

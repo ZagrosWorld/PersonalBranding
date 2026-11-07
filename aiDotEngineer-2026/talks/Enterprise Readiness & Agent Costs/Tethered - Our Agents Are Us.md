@@ -13,6 +13,8 @@ Up: [[Enterprise Readiness & Agent Costs]]
 
 # Tethered: Our Agents Are Us — Shu Fang (Two Sigma)
 
+Coverage (audit 2026-11-07): all 496 caption segments, 0:01–20:53, read end to end from the saved JSON.
+
 ## TL;DR
 - Two Sigma (25 years old, regulated) gives **everyone a cloud agent running as their own identity**, usable from mobile, Slack or a browser, not only the CLI. (Personal views; legal disclaimer given.)
 - Separate machine identities per user (captioned "shoe agent") collapsed: permissions drift out of sync, licences double, some systems (Google Workspace, email) don't allow multiple identities on the same data, and public/private boundaries get messy.
@@ -36,6 +38,16 @@ flowchart LR
   NS -.WebSearch/WebFetch denied.-x NET[Open web]
   NS --> WG[Web grounding for enterprise<br/>cached index in VPC]
 ```
+
+## Additional source detail (audit)
+- **Speaker and framing** ([0:01](https://youtu.be/wCIYViPd4SU?t=1)–[1:00](https://youtu.be/wCIYViPd4SU?t=60)): Shu Fang (as captioned) of Two Sigma, "a little quant fund". He explains the name as coming from small and large volatility sigmas, not two co-founders. The talk's title riffs on the horror film "Us": doubles called "tethered", and untethered ones with "golden scissors".
+- **Why remote** ([2:01](https://youtu.be/wCIYViPd4SU?t=121)–[2:50](https://youtu.be/wCIYViPd4SU?t=170)): local Claude Code (GA June 2025) was CLI-bound and machine-bound, and "many many people technical or not are not comfortable fully operating within a CLI".
+- **Attribution motive** ([5:01](https://youtu.be/wCIYViPd4SU?t=301)–[5:40](https://youtu.be/wCIYViPd4SU?t=340)): "That's why I grew this mustache so you could tell the difference between us". Some agent actions need auditing or blocking, not just tracing.
+- **Why web access is needed** ([6:00](https://youtu.be/wCIYViPd4SU?t=360)–[6:15](https://youtu.be/wCIYViPd4SU?t=375)): models "are point in time mathematical functions" and can't update on current data.
+- **Enterprise message** ([13:03](https://youtu.be/wCIYViPd4SU?t=783)–[14:00](https://youtu.be/wCIYViPd4SU?t=840)): rather than running risky tools like a fully permissioned local OpenClaw, use enterprise resources to cut the risk. They also shipped a managed fleet of cloud agents for every user. Recruiting close: "everything I talked about actually happened last year... We are hiring".
+- **Header-spoofing Q&A detail** ([16:05](https://youtu.be/wCIYViPd4SU?t=965)–[17:20](https://youtu.be/wCIYViPd4SU?t=1040)): anyone could write the header (captioned as "XSLm agent"), but the originating identity can't be mimicked. All RPC entry points can populate the header, and it propagates in spans like trace IDs.
+- **Injection Q&A detail** ([17:20](https://youtu.be/wCIYViPd4SU?t=1040)–[18:10](https://youtu.be/wCIYViPd4SU?t=1090)): Google curates the index for regulated industries. That curation "could fail" ("probably done using Gen AI"), but the risk is "much far reduced because everything still remains internal".
+- **Behavioural data** ([18:10](https://youtu.be/wCIYViPd4SU?t=1090)–[19:20](https://youtu.be/wCIYViPd4SU?t=1160)): session data is kept private from colleagues because it may be privileged, but usage patterns drive per-user configuration "not just based on someone's like hierarchical persona".
 
 ## Numbers (speaker claims)
 - Company is 25 years old. Index freshness 24 h / 6 h ([10:57](https://youtu.be/wCIYViPd4SU?t=657)). He says everything "actually happened last year" (2025), starting from the Claude Code GA in June 2025.

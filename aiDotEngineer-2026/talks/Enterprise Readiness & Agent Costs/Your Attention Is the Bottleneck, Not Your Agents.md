@@ -13,6 +13,8 @@ Up: [[Enterprise Readiness & Agent Costs]]
 
 # Your Attention Is the Bottleneck, Not Your Agents — Zack Proser (WorkOS)
 
+Coverage (audit 2026-11-07): all 797 caption segments, 0:14–25:03, read end to end from the saved JSON.
+
 ## TL;DR
 - Agents scale; human attention "still degrades under load". "the agents are not the bottleneck now ... but we are" ([3:20](https://youtu.be/so9l_MwS2yg?t=200)). He cites Simon Willison as saying he runs four parallel agents and is "wiped out by 11:00 a.m."
 - Motivating story: a Slack blog bot mangled acronyms (SCIM, SSO) in its sentence-case pass. Claude Code, given Slack and Linear MCP access and told to "verify your own work and don't stop", fixed the bug, posted to the channel, watched the bot run and confirmed the result. He came back to a closed loop.
@@ -37,6 +39,15 @@ flowchart LR
   LOGS[Session JSONL / hook summaries] --> WK[Weekly agent pass:<br/>find struggle, missing skills/MCPs]
   WK --> SK[New/improved skills] --> F
 ```
+
+## Additional source detail (audit)
+- **Speaker and product** ([0:14](https://youtu.be/so9l_MwS2yg?t=14)–[0:30](https://youtu.be/so9l_MwS2yg?t=30), [1:01](https://youtu.be/so9l_MwS2yg?t=61)–[1:20](https://youtu.be/so9l_MwS2yg?t=80)): Zach is on the Applied AI team at WorkOS (drop-in APIs for selling upmarket to enterprises). The blog bot lets anyone post a simple request in a Slack channel and get a uniform blog post.
+- **Scaling remark** ([3:20](https://youtu.be/so9l_MwS2yg?t=200)–[3:35](https://youtu.be/so9l_MwS2yg?t=215)): agents "can scale infinitely", especially since they became available "as of last night via cloud API" (as captioned; likely a same-week Claude API launch).
+- **Remote-control mechanics** ([9:20](https://youtu.be/so9l_MwS2yg?t=560)–[10:00](https://youtu.be/so9l_MwS2yg?t=600)): start Claude Code with the remote-control flag or config on the dev machine. The phone app, on a different network "miles away in the trail", sees and steers the same session, which keeps local file-system access. He adds RSI reduction and oxygen to the benefits.
+- **Mobile PR loop** ([12:30](https://youtu.be/so9l_MwS2yg?t=750)–[13:00](https://youtu.be/so9l_MwS2yg?t=780)): with Opus 4.6 he finds it reasonable to leave natural-language comments in GitHub mobile tagging @Claude, the Cursor agent or Vercel's bot, and "most of the time it's going to get it right".
+- **JSONL credit** ([13:45](https://youtu.be/so9l_MwS2yg?t=825)–[13:55](https://youtu.be/so9l_MwS2yg?t=835)): colleague Nick pointed out that Claude Code saves conversations locally as JSONL. Claude Code also has a built-in skill for building, evaluating and improving skills.
+- **Oura exchange** ([15:30](https://youtu.be/so9l_MwS2yg?t=930)–[16:00](https://youtu.be/so9l_MwS2yg?t=960)): when Claude says to split the work because he didn't sleep, he sometimes overrides it ("you're a machine, do what I want"), "but at least I thought about taking a break".
+- **Voice Q&A detail** ([22:20](https://youtu.be/so9l_MwS2yg?t=1340)–[23:30](https://youtu.be/so9l_MwS2yg?t=1410)): 2-hour walks brain-dumping with ChatGPT advanced voice mode, then asking for a pasteable transcript or architecture. That's "one of the only reasons" he'd pick ChatGPT over Claude. He also runs OpenClaw on Twilio for nightly calls to set the next day's tasks.
 
 ## Numbers (speaker claims)
 - Typing at best about 90 wpm vs voice "like 184 words per minute" ([6:58](https://youtu.be/so9l_MwS2yg?t=418)).
