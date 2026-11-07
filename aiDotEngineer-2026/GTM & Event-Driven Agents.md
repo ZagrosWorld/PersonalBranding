@@ -5,7 +5,7 @@ batch: 03
 parent: Agents in Production
 videos: 11
 notebook: 27bbd96c-9aca-4cbc-a310-5f5ae0693084
-updated: 2026-11-03
+updated: 2026-11-07
 ---
 
 # GTM & Event-Driven Agents
@@ -16,6 +16,23 @@ updated: 2026-11-03
 - Measure agents like employees: containment rate alone misleads, and performance drifts, so re-test continuously.
 - Agents are becoming users of your app. Identity assertions (ID-JAG) and agent-scoped tokens replace sign-up forms and raw API keys.
 - Moving agents from laptops into CI/CD (GitHub Actions + OpenTelemetry) makes cost and behavior observable.
+
+## Talk notes
+> 11 talks · all 11 transcripts fetched; each talk has a deep note in `talks/GTM & Event-Driven Agents/`.
+
+| Talk | Speaker | Note |
+|---|---|---|
+| Build the AI GTM Agent That Knows the Buyer | Dr. Sajjan Kanukolanu, Position2 (Position Squared) | [[Build the AI GTM Agent That Knows the Buyer]] |
+| Let's integrate AI Agents in Event-Sourced Systems | Divakar Kumar, FlyersSoft | [[Let's integrate AI Agents in Event-Sourced Systems]] |
+| How AI Agents Let GTM Teams Scale | Justin Joyce, Cloudflare | [[How AI Agents Let GTM Teams Scale]] |
+| Tribal Dungeons of Global Shipping: AI Agents at Global Scale | Dmitry Buykin, Maersk | [[Tribal Dungeons of Global Shipping - AI Agents at Global Scale]] |
+| Loophole: Adversarial Agents To Stress Test Your Morality | Brendan Rappazzo, Morgan Stanley | [[Loophole - Adversarial Agents To Stress Test Your Morality]] |
+| Brains vs Hands: How to Run AI Agents Safely in Production | Viren Baraiya | [[Brains vs Hands - How to Run AI Agents Safely in Production]] |
+| From Your Laptop to the Pipeline: Scaling Custom Agents with GitHub Copilot | Jose Palafox, GitHub | [[From Your Laptop to the Pipeline - Scaling Custom Agents with GitHub Copilot]] |
+| We Let Our Financial Planners Write the Agents | Matthew Ragone, Range | [[We Let Our Financial Planners Write the Agents]] |
+| Containment Is Lying to You: Measuring AI Agents Like Employees | Druid AI | [[Containment Is Lying to You - Measuring AI Agents Like Employees]] |
+| AI Agents Cut 3-Day Portfolio Builds to Minutes | Jack McDonald, Apollo & Michael Manapat, Rowspace | [[AI Agents Cut 3-Day Portfolio Builds to Minutes]] |
+| How to Let AI Agents Sign Up for Your App Safely | Isabelle Williams, WorkOS | [[How to Let AI Agents Sign Up for Your App Safely]] |
 
 ## Key ideas
 
