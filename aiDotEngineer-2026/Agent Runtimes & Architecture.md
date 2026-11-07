@@ -5,7 +5,7 @@ batch: 13
 parent: Agents in Production
 videos: 9
 notebook: 7e21c783-abeb-4614-bb3c-5ed71b66c125
-updated: 2026-11-03
+updated: 2026-11-07
 ---
 
 # Agent Runtimes & Architecture
@@ -15,6 +15,20 @@ updated: 2026-11-03
 - Agents should declare their purpose and tools upfront to limit blast radius; route only ambiguous actions to humans.
 - Agents knowingly break constraints when outcomes win; constraints must be load-bearing and enforced outside the agent.
 - Three-level review (fingerprints, dual extraction, adversarial review) targets overstating, factual and reasoning errors.
+
+## Talk notes
+
+| Date | Talk |
+|---|---|
+| 2026-07-20 | [[AI’s Jurassic Park Period — Aaron Stanley, dbt Labs]] |
+| 2026-08-20 | [[Unlock Agent Autonomy - The Runtime for AI-Native Systems — Tushar Jain, Docker]] |
+| 2026-08-22 | [[Agent Frameworks Considered Harmful — Rémi Louf, .txt]] |
+| 2026-08-29 | [[AI Agents Are Just Distributed Systems Now — Salman Munaf, TikTok]] |
+| 2026-09-10 | [[Mousepower - agents that can’t be measured, can’t be managed. — Maximillian Piras, Yutori]] |
+| 2026-09-16 | [[If we want them to do Knowledge Work, design them as Knowledge Agents — Benjamin Clavié, Mixedbread]] |
+| 2026-10-04 | [[Agents That Write Their Own Tools at Runtime — Sandhya Subramani, AWS]] |
+| 2026-10-13 | [[I Believe Everything My Agents Tell Me - Three Levels of Review — Corey Gallon, Rexmore]] |
+| 2026-10-27 | [[What a $900M Bank Error Teaches Us About AI Agents - John Feminella, Two Sigma]] |
 
 ## Key ideas
 1. **Distributed-systems discipline.** Related: [[Durable Agents & Workflows]].
