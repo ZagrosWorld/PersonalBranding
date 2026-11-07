@@ -54,12 +54,18 @@ flowchart LR
 ## Per-video notes
 > Speakers and dates come from YouTube metadata. Gemini's speaker names were unreliable. Two notebook sections couldn't be matched to a video with confidence; they are listed at the end.
 
-### [Stop babysitting your agents...](https://www.youtube.com/watch?v=BiG2ssibKGc) and [Your agents lack context: Here's how to fix "You're absolutely right!"](https://www.youtube.com/watch?v=KcVkq5L-0f0)
-- **Speaker:** Brandon Waselnuk (Unblocked) · **Dates:** 2026-05-26 and 2026-09-09
-- Gemini merged these two talks into one section (it names "AJ & Brandon").
+### [Stop babysitting your agents...](https://www.youtube.com/watch?v=BiG2ssibKGc)
+- **Speaker:** Brandon Waselnuk (Unblocked) · **Date:** 2026-05-26
+- Gemini merged this talk with the 2026-09-09 follow-up into one section (it names "AJ & Brandon"). The follow-up is the next subsection. The token figure that was listed here belongs to that follow-up.
 - MCP-only context plateaus. "Satisfaction of search" bias makes agents stop at the first plausible hit.
-- A context engine that synthesizes relationships across sources cut a task from about 21M to about 10.8M tokens.
 - **Keywords:** context engine, satisfaction of search, relational context
+
+### [Your agents lack context: Here's how to fix "You're absolutely right!"](https://www.youtube.com/watch?v=KcVkq5L-0f0)
+- **Speaker:** Brandon Waselnuk (Unblocked) · **Date:** 2026-09-09
+- Later, tighter version of the May Unblocked talk, with measured numbers and three open-source tools. Full note: [[Your Agents Lack Context - Fixing You're Absolutely Right]].
+- Two local maxima: curated context repos rot, and MCP tools can go uncalled (satisfaction of search). Relational questions need schema discovery plus deterministic queries, not RAG alone.
+- Speaker claim on one task, same prompt and model: "about 21 million tokens without" vs "10.8 million tokens with it". A wall-clock saving was shown on a slide; the transcript only says "And then 2 hours", which is ambiguous. Typical outcomes claimed: "50% fewer tokens, faster triage". The 21M → 10.8M figure is the vendor's own comparison on one task.
+- **Keywords:** context engine, curated context trap, MCP plateau, relational context
 
 ### [Why More Context Makes Your Agent Dumber and What to Do About It](https://www.youtube.com/watch?v=EcqMYoIV57A)
 - **Speaker:** Nupur Sharma (Qodo) · **Date:** 2026-06-08
