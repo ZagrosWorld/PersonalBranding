@@ -38,8 +38,8 @@ flowchart LR
 - Demo: a single model reads a book title, uses its knowledge of the book and sorts it into a bin ([14:28](https://youtu.be/ZZcE0HeO-Hc?t=868)).
 
 ## Numbers (speaker claims)
-- About 1M visual tokens per hour of video; loss on "something like you know 2% of all the tokens" ([3:38](https://youtu.be/ZZcE0HeO-Hc?t=218)).
-- Naive token averaging compresses "up up up to 10x" ([6:15](https://youtu.be/ZZcE0HeO-Hc?t=375)).
+- About 1M visual tokens per hour of video; loss on "something like you know 2% of all the tokens" ([4:18](https://youtu.be/ZZcE0HeO-Hc?t=258)).
+- Naive token averaging compresses "up up up to 10x" ([6:53](https://youtu.be/ZZcE0HeO-Hc?t=413)).
 - About 15x cheaper than Gemini 3.1 Pro at frontier level; a 1 PB dataset ([8:48](https://youtu.be/ZZcE0HeO-Hc?t=528)).
 - Teleop costs about "$100 per hour"; the trade-off is "10x uh less teleop data if you have 10x more video pre-training data", which has held at their compute ([13:26](https://youtu.be/ZZcE0HeO-Hc?t=806)).
 - Robotics video annotation that would cost "a couple of dollars" on Gemini costs far less on their model; the exact figure is garbled in the captions.

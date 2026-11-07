@@ -40,7 +40,7 @@ flowchart TD
   M & P & S & T & O --> SC[Score: each of 26 components 0/1/2, weighted]
   SC --> W[Weekly re-run vs human baseline]
 ```
-- Error tolerance depends on the setup. Autonomous agents need a higher target; in human-AI collaboration "60% error tolerance might be good" ([9:01](https://youtu.be/PwCSYy-oGsM?t=541)).
+- Error tolerance depends on the setup. Autonomous agents need a higher target; in human-AI collaboration "60% error tolerance might be good" ([9:38](https://youtu.be/PwCSYy-oGsM?t=578)).
 - Mandate example: "I expect this agent to achieve 70% contract renewal" as the ROI target ([11:38](https://youtu.be/PwCSYy-oGsM?t=698)).
 - Security: "I don't give give him access to an MCP server with 4,000 tools" ([12:10](https://youtu.be/PwCSYy-oGsM?t=730)). Budget: avoid the surprise that the agent "consumed 20K" in a week.
 - Runtime: success criteria must be linked to each task, or the outcome "will be impossible to judge" ([15:23](https://youtu.be/PwCSYy-oGsM?t=923)).

@@ -21,7 +21,7 @@ Up: [[Agent Context Limits & Speed]]
 - Reported results: one agent's TNPS doubled, one case of SSR +4%, regressions caught before production, and open-source model swaps screened in sim.
 
 ## The problem
-Both usual sources of eval data hurt. Manual authoring means hand-planning trajectories and consistent state. Production traces are "almost free" but mean "you're testing on real live users", and parallel experiments are hard ([4:40](https://youtu.be/KMR_RBoCa4M?t=280)). Production A/B tests depend on sparse, noisy feedback forms and "can take forever" ([5:41](https://youtu.be/KMR_RBoCa4M?t=341)).
+Both usual sources of eval data hurt. Manual authoring means hand-planning trajectories and consistent state. Production traces are "almost free" but mean "you're testing on real live users", and parallel experiments are hard ([5:28](https://youtu.be/KMR_RBoCa4M?t=328)). Production A/B tests depend on sparse, noisy feedback forms and "can take forever" ([6:17](https://youtu.be/KMR_RBoCa4M?t=377)).
 
 ## Solution architecture
 ```mermaid

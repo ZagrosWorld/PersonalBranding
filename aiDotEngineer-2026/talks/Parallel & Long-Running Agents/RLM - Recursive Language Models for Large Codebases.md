@@ -41,7 +41,7 @@ Analogy ([3:10](https://youtu.be/8oyalrfwgjw?t=190)): a lead engineer on a new m
 ## Implementation details (demo)
 - RLM Code runs an "RLM mode" that uses the paper's ideas as-is: recursive calls plus REPL execution ([7:50](https://youtu.be/8oyalrfwgjw?t=470)).
 - Pluggable: local or cloud models, any observability framework, other frameworks ("padenti" in the transcript, likely PydanticAI, and Google ADK) (inferred spelling).
-- CLI demo with Gemini: Docker container starts; model writes REPL code, builds evidence, calls `llm_query`, returns the answer; the run shows "two tool calls" and token use ([10:56](https://youtu.be/8oyalrfwgjw?t=656)).
+- CLI demo with Gemini: Docker container starts; model writes REPL code, builds evidence, calls `llm_query`, returns the answer; the run shows "two tool calls" and token use ([11:37](https://youtu.be/8oyalrfwgjw?t=697)).
 - TUI: `connect` (provider + model), `doctor` health check, a per-run budget, max steps and recursion depth; the research lab shows rewards, the trajectory and start/end events ([12:29](https://youtu.be/8oyalrfwgjw?t=749)).
 - Traces export as JSONL ([14:35](https://youtu.be/8oyalrfwgjw?t=875)).
 

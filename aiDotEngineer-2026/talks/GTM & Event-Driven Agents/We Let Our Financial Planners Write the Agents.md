@@ -35,7 +35,7 @@ flowchart LR
 ```
 - Pick: start with low-complexity, high-manual-effort work, which at Range meant cash flow analysis and insurance reviews ([3:43](https://youtu.be/gpmze-6ueGU?t=223)).
 - Teach: "That narration is the whole game" ([4:15](https://youtu.be/gpmze-6ueGU?t=255)).
-- Pack: list the questions the skill must ask before it starts and the limits it must respect. The big limit: "it never sends anything to a client" ([4:47](https://youtu.be/gpmze-6ueGU?t=287)).
+- Pack: list the questions the skill must ask before it starts and the limits it must respect. The big limit: "it never sends anything to a client" ([5:25](https://youtu.be/gpmze-6ueGU?t=325)).
 - Ship: "a skill that was right in March can be wrong by December" ([6:20](https://youtu.be/gpmze-6ueGU?t=380)).
 
 ## Numbers (speaker claims)

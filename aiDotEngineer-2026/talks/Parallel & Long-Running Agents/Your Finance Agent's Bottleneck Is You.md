@@ -61,7 +61,7 @@ The "10x" in the talk is an aspiration, not a measured result. No production met
 ## Quotes
 - "The answer is your dev loop velocity." ([2:37](https://youtu.be/z0sh8HyTrDo?t=157))
 - "get work trees are your best friend" ([3:07](https://youtu.be/z0sh8HyTrDo?t=187))
-- "Always have the human as a verifier, but not the throughput ceiling because human attention is very limited." ([12:28](https://youtu.be/z0sh8HyTrDo?t=748))
+- "Always have the human as a verifier, but not the throughput ceiling because human attention is very limited." ([13:04](https://youtu.be/z0sh8HyTrDo?t=784))
 
 ## Tools, models, companies
 Git worktrees, MCP, Jira, GitHub PRs, Docker, Kubernetes, Claude Code, macOS widget. Model names as heard in the auto-transcript: "Fable 5", "Mythos 5", "GPT 5.6" (spellings unverified). Auditoria AI. SOX compliance.

@@ -22,7 +22,7 @@ Up: [[Harness Engineering & Agent Surfaces]]
 - Skills teach **taste**, not syntax. Great output needs craft: narrative → storyboard → per-frame motion → merge → studio last-mile editing (keyframes released at the talk).
 
 ## The problem
-"browsers are async on purpose": fonts and assets load late, but video needs "everything on the page 100% of the time" ([6:50](https://youtu.be/Cz4v1WHVyZc?t=410)). And "the models still aren't good at creative work" ([13:10](https://youtu.be/Cz4v1WHVyZc?t=790)).
+"browsers are async on purpose": fonts and assets load late, but video needs "everything on the page 100% of the time" ([7:53](https://youtu.be/Cz4v1WHVyZc?t=473)). And "the models still aren't good at creative work" ([13:10](https://youtu.be/Cz4v1WHVyZc?t=790)).
 
 ## Solution architecture
 ```mermaid

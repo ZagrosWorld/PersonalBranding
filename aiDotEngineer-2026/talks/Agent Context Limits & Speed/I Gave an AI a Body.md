@@ -22,7 +22,7 @@ Up: [[Agent Context Limits & Speed]]
 - His thesis is "Aesthetic Machines", reclaiming aesthesis (sensory perception) so physical AI feels expressive and welcoming rather than alien.
 
 ## The problem
-AI "exists without form": no physical footprint, only digital interfaces ([11:28](https://youtu.be/jgWY66RaSrQ?t=688)). When it did get a body, the first agent "tried to initially kind of act human", was very slow, and "doesn't remember anything" ([13:01](https://youtu.be/jgWY66RaSrQ?t=781)).
+AI "exists without form": no physical footprint, only digital interfaces ([11:28](https://youtu.be/jgWY66RaSrQ?t=688)). When it did get a body, the first agent "tried to initially kind of act human", was very slow, and "doesn't remember anything" ([13:50](https://youtu.be/jgWY66RaSrQ?t=830)).
 
 ## Solution architecture
 ```mermaid

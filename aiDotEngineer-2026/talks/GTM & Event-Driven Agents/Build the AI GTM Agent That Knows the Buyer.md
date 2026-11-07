@@ -45,7 +45,7 @@ flowchart LR
 ```
 - Social signals: when an exec sponsor moves to a company that's not on your list, add that company and make them your champion there ([7:21](https://youtu.be/ltv-L5oMPIs?t=441)).
 - Why the context graph matters: "without it, you don't know which account is a priority" ([12:38](https://youtu.be/ltv-L5oMPIs?t=758)).
-- "These tools change all the time for us, but not necessarily the architecture" ([13:38](https://youtu.be/ltv-L5oMPIs?t=818)).
+- "These tools change all the time for us, but not necessarily the architecture" ([14:14](https://youtu.be/ltv-L5oMPIs?t=854)).
 
 ## Numbers (speaker / cited claims)
 | Claim | Value | Source |

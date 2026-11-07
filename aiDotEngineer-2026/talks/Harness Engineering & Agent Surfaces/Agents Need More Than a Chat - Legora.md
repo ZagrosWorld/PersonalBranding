@@ -46,7 +46,7 @@ flowchart TB
 
 ## What failed / tried first
 - Chat with root-level feedback, followed by compaction and "context rot".
-- Up-front planning: "you basically have to do all the work to just know what to do", like a co-worker you "never ever hear from them again until they deliver" ([8:53](https://youtu.be/XNtkiQJ49Ps?t=533)). "I don't think planning is going to stay around."
+- Up-front planning: "you basically have to do all the work to just know what to do", like a co-worker you "never ever hear from them again until they deliver" ([9:35](https://youtu.be/XNtkiQJ49Ps?t=575)). "I don't think planning is going to stay around."
 - Low-trust permission prompts (Claude Code asking every time) are "extremely useless"; YOLO mode risks the prod database ([7:19](https://youtu.be/XNtkiQJ49Ps?t=439)).
 
 ## Lessons

@@ -49,7 +49,7 @@ flowchart LR
 | Sandbox concurrency | Daytona "runs quite fast with like 200 concurrent workers" | [15:16](https://youtu.be/kRJjSOYqW0I?t=916) |
 | Example trial count | "three trials for k equals 1 2 3" (pass@3) | [14:44](https://youtu.be/kRJjSOYqW0I?t=884) |
 | Reward format | binary, "zero or one or pass fail" | [2:04](https://youtu.be/kRJjSOYqW0I?t=124) |
-| Prompt-change effect | tool calls and turns down, SQL use up, reward unchanged; called "modest drops" on a small dataset | [37:42](https://youtu.be/kRJjSOYqW0I?t=2262), [44:52](https://youtu.be/kRJjSOYqW0I?t=2692) |
+| Prompt-change effect | tool calls and turns down, SQL use up, reward unchanged; called "modest drops" on a small dataset | [38:24](https://youtu.be/kRJjSOYqW0I?t=2304), [44:52](https://youtu.be/kRJjSOYqW0I?t=2692) |
 No absolute values for the drops are read out in the transcript.
 
 ## What failed / tried first

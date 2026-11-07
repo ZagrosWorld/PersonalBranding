@@ -20,7 +20,7 @@ Up: [[Parallel & Long-Running Agents]]
 - Remaining bottleneck: multimodal models can't yet *observe* scientific images (e.g. a small nodule) like a trained scientist.
 
 ## The problem
-Radicait builds in-silico PET: generating a PET scan from a CT scan to judge whether a lung nodule is cancerous, since a real PET is "a difficult process and very timeconuming" ([2:37](https://youtu.be/XLEYtv3cMlw?t=157)). Model training in Codex improved, then plateaued; the model tuned hyperparameters but "wouldn't do a very radical change" ([5:47](https://youtu.be/XLEYtv3cMlw?t=347)). The human had to inject ideas mid-loop.
+Radicait builds in-silico PET: generating a PET scan from a CT scan to judge whether a lung nodule is cancerous, since a real PET is "a difficult process and very timeconuming" ([3:25](https://youtu.be/XLEYtv3cMlw?t=205)). Model training in Codex improved, then plateaued; the model tuned hyperparameters but "wouldn't do a very radical change" ([5:47](https://youtu.be/XLEYtv3cMlw?t=347)). The human had to inject ideas mid-loop.
 
 ## Solution architecture
 ```mermaid

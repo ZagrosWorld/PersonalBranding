@@ -51,7 +51,7 @@ flowchart TD
 ## Numbers (speaker claims)
 | Claim | Value | Source |
 |---|---|---|
-| Agents in the gh-aw project, which is built by agents | "I don't know, 200 agents" | [15:02](https://youtu.be/b9UhZkKjX_A?t=902) |
+| Agents in the gh-aw project, which is built by agents | "I don't know, 200 agents" | [15:43](https://youtu.be/b9UhZkKjX_A?t=943) |
 | Off-the-shelf pipeline agents in Agentics (githubnext) | "30 or so" | [16:35](https://youtu.be/b9UhZkKjX_A?t=995) |
 | Speaker tenure | "6 and 1/2 years" at GitHub | [0:01](https://youtu.be/b9UhZkKjX_A?t=1) |
 The speaker himself hedged the 200 figure.

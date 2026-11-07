@@ -38,7 +38,7 @@ flowchart TD
 ```
 - Batches: graph algorithms give guarantees, but "we can simply use the existing directory structure" so related files share a batch ([19:38](https://youtu.be/rcsliSIy_YU?t=1178)). A batch-level graph shows dependencies; batches are processed leaf-first, in dependency order.
 - Verifier: a command (tests, linter, type checker) or a language model checking code-smell rules ([21:54](https://youtu.be/rcsliSIy_YU?t=1314)). Goal: turn every node green.
-- Fixer: "by far the most powerful fixer that we have uses the open agent SDK" in its own environment; "every fixer produces a nice tidy for request ready for human approval" ([24:28](https://youtu.be/rcsliSIy_YU?t=1468)).
+- Fixer: "by far the most powerful fixer that we have uses the open agent SDK" in its own environment; "every fixer produces a nice tidy for request ready for human approval" ([25:44](https://youtu.be/rcsliSIy_YU?t=1544)).
 - Decomposition strategies ([29:06](https://youtu.be/rcsliSIy_YU?t=1746)): piece by piece (files, dirs); dependency tree (leaf utilities first, up to the entry point); **scaffolding** to live in both worlds (Redux and Zustand side by side, then rip it out).
 - Context sharing ([31:40](https://youtu.be/rcsliSIy_YU?t=1900)): share everything (bad, fills context); human pastes info (doesn't scale); shared `AGENTS.md` agents can edit (needs human review; agents push unimportant things); agent-to-agent messaging (most non-deterministic; two agents looped "wishing each other zen perfection").
 - Workshop: one scanner agent picks the tool (Trivy for Docker, `npm audit` for package.json), writes `vulnerabilities.json`; then one agent per CVE updates the dependency, fixes API breaks and opens a PR, in a Docker agent server (Kubernetes for thousands) ([35:16](https://youtu.be/rcsliSIy_YU?t=2116)). SDK shape: LLM → Agent with terminal, file editor and task tracker tools → remote workspace → conversation of action/observation events.
@@ -79,11 +79,25 @@ The 30x figure is a client claim; no baseline is given.
 ## Tools and companies
 OpenHands (MIT-licensed; agent SDK, Refactor SDK, CLI, app.all-hands.dev), Devin, GitHub Copilot, Claude Code, Cursor, Trivy, npm audit, Docker, Kubernetes, LiteLLM, uv, Spark, Redux, Zustand, Java.
 
+## Hands-on walkthrough (workshop, [36:49](https://youtu.be/rcsliSIy_YU?t=2209)–[70:24](https://youtu.be/rcsliSIy_YU?t=4224))
+Added in the 2026-11-07 audit; the earlier note summarised this stretch as setup only.
+- **Plan in pseudo-code** ([36:49](https://youtu.be/rcsliSIy_YU?t=2209)): create an LLM, pass it to an agent with tools (terminal, file editor, task tracker for planning), give it a workspace and run. A first scanner agent finds the vulnerabilities, then the script iterates over them and sends a new agent per CVE.
+- **Prerequisites** ([37:19](https://youtu.be/rcsliSIy_YU?t=2239)–[42:42](https://youtu.be/rcsliSIy_YU?t=2562)): a new GitHub repo, a GitHub token (he prefers a classic personal access token with just the `repo` scope, so agents can open PRs) and an LLM key. Signing up at app.all-hands.dev gives a "$10 free credit" for LLM use; existing users could ask for a bump.
+- **Agent server** ([37:51](https://youtu.be/rcsliSIy_YU?t=2271)–[38:23](https://youtu.be/rcsliSIy_YU?t=2303)): a Docker container houses all agent work, which runs agents "securely and more scalably" than on a laptop. For thousands of CVEs you would run it on a Kubernetes cluster; the workshop uses one container.
+- **Repo context** ([46:42](https://youtu.be/rcsliSIy_YU?t=2802)–[47:13](https://youtu.be/rcsliSIy_YU?t=2833)): add an `AGENTS.md`, or for OpenHands a microagent (`.openhands/microagents/repo.md` by convention) describing the repo and linking the SDK docs and SDK repo. Optional, but it makes the build easier.
+- **Prompt 1, hello world** ([45:39](https://youtu.be/rcsliSIy_YU?t=2739)–[54:37](https://youtu.be/rcsliSIy_YU?t=3277)): point the agent at the SDK docs and check the LLM key works with a single completion. Keep keys in environment variables so they are not committed. The first attempt failed because the agent got the API docs slightly wrong; pasting the error back fixed it.
+- **CLI vs web UI** ([51:52](https://youtu.be/rcsliSIy_YU?t=3112)): he normally prefers the OpenHands web UI and pulls locally, and used the CLI only to show the script running. An attendee's run on the web app had already opened a PR. Interrupt the CLI with Ctrl-P (pause), then type corrections or "continue" ([56:43](https://youtu.be/rcsliSIy_YU?t=3403)).
+- **Prompt 2, scanner agent** ([55:10](https://youtu.be/rcsliSIy_YU?t=3310)–[61:57](https://youtu.be/rcsliSIy_YU?t=3717)): the SDK agent takes a GitHub repo, connects to the remote workspace at `localhost:8000` (the Docker agent server), clones the repo into the container and scans it. Trivy was not installed at first; the agent then ran a Trivy scan. Generated code: LLM → agent with terminal and file-editor tools → remote workspace → a **conversation** ("one chunk of context" the agent manages) → send the task.
+- **Prompt 3, getting results out** ([61:57](https://youtu.be/rcsliSIy_YU?t=3717)–[66:06](https://youtu.be/rcsliSIy_YU?t=3966)): the agent saves vulnerabilities to a JSON file, and the script uses the workspace's execute-command and file helpers to read `vulnerabilities.json` back out of the container and iterate over it.
+- Install friction: attendees hit `uv tool install` entry-point errors and a deprecated `-ai` package; the suggested workarounds were a newer uv, the release binary, Docker, or `uv run`.
+
+**Real source gap:** from about [71:33](https://youtu.be/rcsliSIy_YU?t=4293) to the end (76:20) the captions are fragmentary ("Focus. Enough of us.", "SC", "Heat."). The remaining CVE-fixing prompts and any closing remarks can't be recovered from this transcript.
+
 ## Q&A (workshop)
 - Observation events: each step is an action (tool call) and an observation (its output); the conversation is the whole trajectory ([68:16](https://youtu.be/rcsliSIy_YU?t=4096)).
 - Why paste prompts one by one: to show the build process; a cleaner multi-file demo repo exists ([70:24](https://youtu.be/rcsliSIy_YU?t=4224)).
 - Interrupting the CLI: pause, then type corrections or "continue".
-The rest of the recording is setup troubleshooting with little content.
+The setup troubleshooting is summarised in the hands-on walkthrough above.
 
 ## Layered context for Mahdi
 - **Reliable AI:** the verifier → fixer → PR → re-verify loop, with a graph that must turn fully green, is a concrete definition of done for agents.

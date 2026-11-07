@@ -21,7 +21,7 @@ Up: [[GTM & Event-Driven Agents]]
 - Trust comes from a **golden source of truth**. Rowspace staff sit with the teams daily to learn which of "20 different sources" is right. General chatbots lack the firm's own data.
 
 ## The problem
-Data is "very uh fragmented in various documents" and not public like equities ([2:35](https://youtu.be/BOWYujhIQuo?t=155)). Decisions are trades and portfolio choices, so the accuracy bar is high: "for one piece of data that might come from 20 different sources and there's only one that's actually right" ([7:46](https://youtu.be/BOWYujhIQuo?t=466)).
+Data is "very uh fragmented in various documents" and not public like equities ([3:11](https://youtu.be/BOWYujhIQuo?t=191)). Decisions are trades and portfolio choices, so the accuracy bar is high: "for one piece of data that might come from 20 different sources and there's only one that's actually right" ([7:46](https://youtu.be/BOWYujhIQuo?t=466)).
 
 ## Solution architecture (as described, high level)
 ```mermaid

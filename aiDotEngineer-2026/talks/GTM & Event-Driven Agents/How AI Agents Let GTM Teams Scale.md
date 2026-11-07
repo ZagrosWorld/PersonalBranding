@@ -50,7 +50,7 @@ flowchart TD
 ## Numbers (speaker claims)
 | Claim | Value | Source |
 |---|---|---|
-| Analysis time goal | "2 hours to do down to 5 minutes" | [4:42](https://youtu.be/Qw_tC68KKes?t=282) |
+| Analysis time goal | "2 hours to do down to 5 minutes" | [5:22](https://youtu.be/Qw_tC68KKes?t=322) |
 | Question coverage by skills / pre-processing | "80% or or more" / "80 or plus percent" | [7:18](https://youtu.be/Qw_tC68KKes?t=438), [10:24](https://youtu.be/Qw_tC68KKes?t=624) |
 | Pipeline testing period | "about 2-3 months" | [11:26](https://youtu.be/Qw_tC68KKes?t=686) |
 | Efficiency | "2x our efficiency" | [16:38](https://youtu.be/Qw_tC68KKes?t=998) |
