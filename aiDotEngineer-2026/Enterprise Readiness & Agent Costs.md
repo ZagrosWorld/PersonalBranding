@@ -5,7 +5,7 @@ batch: 06
 parent: Agents in Production
 videos: 11
 notebook: c59a205e-08a3-442e-b20a-4994104a0ff3
-updated: 2026-11-03
+updated: 2026-11-07
 ---
 
 # Enterprise Readiness & Agent Costs
@@ -16,6 +16,22 @@ updated: 2026-11-03
 - Prompts aren't security. Isolate risky work in sandboxed sub-agents with real permission boundaries.
 - Standards act as harnesses: X12 in healthcare, ACP for clients, and CLIs designed for agents.
 - Human attention, not agent capacity, is the bottleneck.
+
+## Talk notes
+
+| Date | Talk | Speaker(s) |
+|---|---|---|
+| 2026-06-11 | [[Your Attention Is the Bottleneck, Not Your Agents]] | Zack Proser |
+| 2026-08-19 | [[Healthcare's Agent Bytecode - X12 as the Harness]] | Vasant Kearney |
+| 2026-08-19 | [[Why Your Enterprise Tech Stack Isn't Ready for AI Agents]] | Christopher Lovejoy, Saul Howard |
+| 2026-08-22 | [[FinOps for AI Agents - Who Spent All the Tokens]] | Tisha Chawla, Susheem Koul |
+| 2026-08-25 | [[Einstein Arena - Harnessing Collective Agent Intelligence for Open Science]] | James Zou |
+| 2026-09-03 | [[Tethered - Our Agents Are Us]] | Shu Fang |
+| 2026-09-09 | [[ACP - The Universal Remote Control for AI Agents]] | Alex Hancock |
+| 2026-09-14 | [[We let an AI agent execute Bash and lived to talk about it]] | Sarah Sanders |
+| 2026-10-07 | [[Redesigning How Software Gets Built With AI Agents]] | Prakhar (McKinsey, moderator), Tariq (CEO, Sonar), Ali (former CEO, Gitar, now Sonar) |
+| 2026-10-09 | [[Designing CLIs for Agents, Not Humans]] | Pedro Lopez |
+| 2026-11-03 | [[Your AI Agents Shouldn't Care Where They Run]] | Nikhil Harithas |
 
 ## Key ideas
 1. **Enterprise stack readiness.** Related: [[Enterprise Agent Projects & Verification]], [[Healthcare, Biology & Industry AI]].
