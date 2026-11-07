@@ -13,6 +13,8 @@ Up: [[Parallel & Long-Running Agents]]
 
 # How to Test Your Agents on Real Tasks With Harbor — Xander Song (Arize AI)
 
+Coverage (audit 2026-11-07): all 1,489 caption segments, 0:01–55:52 (talk with Q&A throughout, Phoenix demo, closing Q&A), read end to end from the saved JSON.
+
 ## TL;DR
 - Theme: "shipping based on evidence rather than vibes".
 - **Harbor** (open source; speaker is a power user, not a maintainer): a task = `instruction.md` + Dockerfile environment with real data + `tests/` verifiers (+ optional oracle solution). Each trial is a fresh container; verifiers check **side effects** and write a reward to `reward.txt`.
@@ -42,6 +44,15 @@ flowchart LR
 - Example task: fix a failing up-migration; the verifier runs the migration, expects exit code zero, checks columns and indexes ([8:24](https://youtu.be/kRJjSOYqW0I?t=504)).
 - Arize setup: whole single-node Phoenix server + SQLite with realistic data + test client in one Docker image; tasks like "find some hallucinated LLM calls from the last week of my traces and add them to a data set"; verifiers hit REST or query SQLite ([24:06](https://youtu.be/kRJjSOYqW0I?t=1446)).
 - Dataset generation: Claude brainstormed aggregate and non-aggregate user queries across app domains and wrote oracle solutions; the human spot-checked ([36:39](https://youtu.be/kRJjSOYqW0I?t=2199)).
+
+## Additional source detail (audit)
+- **Oracles build confidence in verifiers** ([9:10](https://youtu.be/kRJjSOYqW0I?t=550)–[9:50](https://youtu.be/kRJjSOYqW0I?t=590)): passing verifiers against an oracle lets you "vibe a little harder" without reviewing verifiers line by line. In the SQL case, some verifiers were LLM-as-judge and others were SQL or REST checks ([36:39](https://youtu.be/kRJjSOYqW0I?t=2199)–[37:40](https://youtu.be/kRJjSOYqW0I?t=2260)).
+- **Optimization vs correctness** ([39:38](https://youtu.be/kRJjSOYqW0I?t=2378)–[43:00](https://youtu.be/kRJjSOYqW0I?t=2580)): reward stayed high because nothing was broken; the goal was fewer tool calls. You name the reward and write its script. Peeking at the trajectory (did it use SQL?) is "cheating" but acceptable for optimization goals. Their regression tests stay pure (right answer only).
+- **Phoenix job-diff demo** ([43:56](https://youtu.be/kRJjSOYqW0I?t=2636)–[48:20](https://youtu.be/kRJjSOYqW0I?t=2900)): two jobs, Opus 5 before and after the prompt change. In aggregate, GraphQL calls went down, SQL calls up, tool counts and turns down, reward unchanged. Per task, e.g. "What are the three most expensive models by total cost?", with oracle-derived expected answers. One task unexpectedly showed SQL calls going down. A filter (second experiment with a lower tool-call count) uses an in-browser local model to write a query DSL, which "messed that up", so he typed the expression himself. The trace view shows the Pixie bash emulator calling GraphQL underneath, replaced by a direct SQL query after the change. He also asks the agent itself to analyse experiments, which is how they bootstrap data.
+- **Skill-firing tests** ([49:00](https://youtu.be/kRJjSOYqW0I?t=2940)–[51:10](https://youtu.be/kRJjSOYqW0I?t=3070)): another skill's front matter "treads on your feet" so yours stops firing. Either rely on end-to-end outcomes, or write single-turn "did the right skill fire" tests. Those are easy to write, more coupled, and flaky if skill names change.
+- **Evaluated unit** ([52:15](https://youtu.be/kRJjSOYqW0I?t=3135)–[54:15](https://youtu.be/kRJjSOYqW0I?t=3255)): Claude Code plus Arize's MCP server, skills, CLI and APIs together, since they don't tweak Claude Code itself.
+- **Data handling** ([55:16](https://youtu.be/kRJjSOYqW0I?t=3316)–[55:52](https://youtu.be/kRJjSOYqW0I?t=3352)): a reused realistic SQLite collection, trimmed by Claude per task and pushed to cloud storage. A one-off process for now.
+- Phoenix also exposes skills, CLIs and an MCP server so Claude, Codex and Cursor can reach the data ([19:40](https://youtu.be/kRJjSOYqW0I?t=1180)).
 
 ## Numbers
 | Claim | Value | Source |

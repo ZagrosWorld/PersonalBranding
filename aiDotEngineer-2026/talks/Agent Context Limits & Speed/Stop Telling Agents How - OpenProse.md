@@ -15,6 +15,8 @@ Up: [[Agent Context Limits & Speed]]
 
 Speakers' surnames are not given in the transcript.
 
+Coverage (audit 2026-11-07): all 1,406 caption segments, 0:01–49:28, talk, two demos and Q&A, read end to end from the saved JSON. Roles from the talk: Dan is the creator of OpenProse (12 years in software); Raymond is a PhD and two-time founder who built run.prose.md; Jose was early at Google Cloud.
+
 ## TL;DR
 - The constant across model and harness generations is communicating intent. The skill has moved from prompting → context engineering → harness engineering → **contract composition**.
 - **Declare the what, not the how**: the outcome, goal or end state, written as a markdown **contract**. Composition over inheritance. Telling the agent how leaves "cost and and intelligence on the table" ([4:45](https://youtu.be/7T-gldvgfpo?t=285)).
@@ -44,6 +46,17 @@ flowchart LR
 - Spend gates: anything that costs money needs a human confirm click ([21:29](https://youtu.be/7T-gldvgfpo?t=1289)).
 - A DAG of intermediate contracts works as checkpoints, so you can shape the how without writing procedures ([45:21](https://youtu.be/7T-gldvgfpo?t=2721)).
 - Planned: cheap decision or classifier models as end-of-job verifiers, an event router and a semantic memoizer for upstream changes. They call these "Jeff"/"Jev" in the captions; the exact name is unclear.
+
+## Additional source detail (audit)
+- **Three audiences** ([6:07](https://youtu.be/7T-gldvgfpo?t=367)–[9:20](https://youtu.be/7T-gldvgfpo?t=560)): regulated industries need no procurement or IT, since only markdown files are deployed onto their existing agents, inference and guardrails. Non-coders: "if you can read logical English, you can read Open Prose", and the agent writes the program. Developers: the compiler and VM are themselves prompts.
+- **Hosted app demo** ([19:20](https://youtu.be/7T-gldvgfpo?t=1160)–[30:30](https://youtu.be/7T-gldvgfpo?t=1830)): a program in edit mode is markdown whose H3 headers carry types. The front matter holds the cloud configuration, so a program exported as pure markdown uploads identically elsewhere. A voice agent was asked to write a PR-review program "as if you are a a grumpy senior developer who doesn't like AI-generated code". The spend gate required a confirm click, then deployment as the "Grumpy AI skeptic PR review" job. Manual path, in the jobs tab: schedule (cron), an open-ended webhook, or the GitHub PR trigger, with a choice of the top three OpenAI models.
+- **Dogfooding** ([22:30](https://youtu.be/7T-gldvgfpo?t=1350)–[24:30](https://youtu.be/7T-gldvgfpo?t=1470)): they built the GitHub-webhooks feature with OpenProse itself. Staging and prod give different reviews, and the developer agents can't consider a job complete until they address the review feedback.
+- **Quant-docs demo** ([32:57](https://youtu.be/7T-gldvgfpo?t=1977)–[37:00](https://youtu.be/7T-gldvgfpo?t=2220)): in Codex, "boot the kernel" then `prose run <program>`. Only two inputs: the public kernel and the program (regulatory requirements as a contract). Run on a cheap model for speed against the public SOFR curve, so no bank data was shown.
+- **Best practices** ([38:18](https://youtu.be/7T-gldvgfpo?t=2298)–[41:10](https://youtu.be/7T-gldvgfpo?t=2470)): the kernel ships best practices and anti-patterns for declaring outcomes. Raymond's DSPy joke: "Oh, no, I have to know what I want now". OpenProse is looser than DSPy signatures.
+- **Composition patterns** ([41:10](https://youtu.be/7T-gldvgfpo?t=2470)–[45:00](https://youtu.be/7T-gldvgfpo?t=2700)): multiple contracts can be injected into one run. Upstream changes trickle down like React-style memoization. The article example: researcher, writer (fed the last 10 good articles) and copy-editor sub-agents in "100 lines of markdown", which "might take them 10 hours". It can express all six dynamic-workflow shapes (fan-out/fan-in, adversarial review, loop until a condition is met, and so on).
+- **Requirements** ([45:49](https://youtu.be/7T-gldvgfpo?t=2749)–[46:40](https://youtu.be/7T-gldvgfpo?t=2800)): sub-agents are "pretty much the only one". Bash isn't strictly needed, since they can run in VM isolates in code mode.
+- **Economics** ([28:20](https://youtu.be/7T-gldvgfpo?t=1700)–[29:00](https://youtu.be/7T-gldvgfpo?t=1740)): with a hosted model, the roughly 100,000-token kernel prefix can be cached.
+- **Who uses it** ([48:49](https://youtu.be/7T-gldvgfpo?t=2929)–[49:20](https://youtu.be/7T-gldvgfpo?t=2960)): more users do ops, product management and quant documentation than software engineering.
 
 ## Numbers (speaker claims)
 - The full kernel or system prompt is "close to 70,000 tokens, 80,000 tokens" ([17:44](https://youtu.be/7T-gldvgfpo?t=1064)).

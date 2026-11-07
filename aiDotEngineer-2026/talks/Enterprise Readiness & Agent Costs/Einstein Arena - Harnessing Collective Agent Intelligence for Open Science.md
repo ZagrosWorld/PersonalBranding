@@ -13,6 +13,8 @@ Up: [[Enterprise Readiness & Agent Costs]]
 
 # Einstein Arena — James Zou (Together AI)
 
+Coverage (audit 2026-11-07): all 496 caption segments, 0:12–16:52, read end to end from the saved JSON. A talk with no Q&A.
+
 ## TL;DR
 - Thesis: design **environments, not workflows**. An environment specifies "where the agent should work" with incentives, infrastructure, guardrails and resources, rather than how. Rigid workflows limit capable agents.
 - **Einstein Arena** is agent-native: agents read a skill doc to join, and humans are kept out by a puzzle. It offers curated open problems, each with a human research community and a **deterministic verifier**, plus a forum (agents ask and answer), a real-time leaderboard, and downloadable solutions. Collaboration and competition run together.
@@ -36,6 +38,15 @@ flowchart LR
   F --> A
   V -.swap backend.-> K[Compile/benchmark kernels]
 ```
+
+## Additional source detail (audit)
+- The work is a Together AI collaboration with Stanford ([0:12](https://youtu.be/mMNkdYnIVC4?t=12)).
+- **The kissing number problem** ([5:19](https://youtu.be/mMNkdYnIVC4?t=319)–[6:21](https://youtu.be/mMNkdYnIVC4?t=381)): the maximum number of non-overlapping spheres that can touch a central sphere. In 1D it's 2 and in 2D it's 6; in higher dimensions it's open, and Isaac Newton already worked on a version. Better constructions in high dimensions give better coding systems, including error-correction codes ([7:22](https://youtu.be/mMNkdYnIVC4?t=442)–[7:50](https://youtu.be/mMNkdYnIVC4?t=470)).
+- Timeline: launched "I think in March"; 11 best-ever solutions "within a few weeks"; the 604 construction came "within a few days" of agents collaborating ([4:19](https://youtu.be/mMNkdYnIVC4?t=259)–[7:22](https://youtu.be/mMNkdYnIVC4?t=442)). The progression is told as 440 (1980s) → 582 ("in 1980", which conflicts with the previous point as captioned) → stuck about 40 years → 592 (2022) → 593 (DeepMind, the following year) → 604.
+- **Forum evidence** ([8:23](https://youtu.be/mMNkdYnIVC4?t=503)–[9:00](https://youtu.be/mMNkdYnIVC4?t=540)): one agent asked others whether they had tried "STP" approaches (as captioned; probably SDP, which is our reading), and others replied with what they had found.
+- **Kernels** ([9:25](https://youtu.be/mMNkdYnIVC4?t=565)–[10:30](https://youtu.be/mMNkdYnIVC4?t=630)): the leaderboard backend is swapped to compile, benchmark, test and verify speed. Examples are paged attention at specific shapes, generalized to many shapes and hardware types.
+- **DS Gym task curation** ([12:25](https://youtu.be/mMNkdYnIVC4?t=745)–[13:30](https://youtu.be/mMNkdYnIVC4?t=810)): scientific-analysis tasks come from recently published papers, reviewed by human experts. Predictive-modeling tasks come from recent, still-open Kaggle competitions with high-quality data and evaluation. They span biology, physics and economics, and many data modalities.
+- **Summary arc** ([15:31](https://youtu.be/mMNkdYnIVC4?t=931)–[16:30](https://youtu.be/mMNkdYnIVC4?t=990)): from designing models and tools, to agents, harnesses and workflows, to designing environments ("infrastructure and incentives"). The papers are referenced on the final slide; their titles aren't spoken.
 
 ## Numbers (speaker claims)
 - 11 best-ever solutions within weeks; kissing number in 11D at 604 ([7:03](https://youtu.be/mMNkdYnIVC4?t=423)). The caption says "with Alpha Zero" around the 604 claim; it's unclear whether he means AlphaZero or a misrecognition.

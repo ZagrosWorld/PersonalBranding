@@ -13,6 +13,8 @@ Up: [[Parallel & Long-Running Agents]]
 
 # Automating Large Scale Refactors with Parallel Agents — Robert Brennan (OpenHands)
 
+Coverage (audit 2026-11-07): all 1,497 caption segments, 0:00–76:20, read end to end from the saved JSON (0:00–36:49 in this pass, 36:49–76:20 in the earlier pass). The captions from about 71:33 to the end are fragmentary; see the source-gap note below.
+
 ## TL;DR
 - Evolution: context-unaware snippets → context-aware autocomplete (Copilot) → autonomous agents (Devin / OpenDevin, early 2024) → **orchestration** of parallel agents, used today by roughly the "top like 1%" of early adopters.
 - Orchestration fits big, repeatable, automatable toil: CVE remediation, migrations (Spark 2→3, Redux→Zustand), monolith splits, type annotations, dead code.
@@ -78,6 +80,14 @@ The 30x figure is a client claim; no baseline is given.
 
 ## Tools and companies
 OpenHands (MIT-licensed; agent SDK, Refactor SDK, CLI, app.all-hands.dev), Devin, GitHub Copilot, Claude Code, Cursor, Trivy, npm audit, Docker, Kubernetes, LiteLLM, uv, Spark, Redux, Zustand, Java.
+
+## Additional source detail, talk and demo (audit, 0:00–36:49)
+- **Speaker** ([1:00](https://youtu.be/rcsliSIy_YU?t=60)–[2:30](https://youtu.be/rcsliSIy_YU?t=150)): Robert Brennan is co-founder and CEO of OpenHands, with over a decade each in open-source dev tools and NLP. OpenHands began as OpenDevin the day after Devin's demo, so that the future of the job "shouldn't happen in a black box". Today "pretty much every line of code that I write goes through an agent".
+- **Adoption feel** ([8:00](https://youtu.be/rcsliSIy_YU?t=480)–[8:40](https://youtu.be/rcsliSIy_YU?t=520)): handing work to a fleet of agents feels like the jump from IC to manager.
+- **More client examples** ([10:06](https://youtu.be/rcsliSIy_YU?t=606)–[11:40](https://youtu.be/rcsliSIy_YU?t=700)): automating docs and release notes. One client uses the SDK to scan Datadog logs ("data.logs" in the captions) and, on each new error pattern, add error handling in the codebase. Another migrates Spark 2 jobs to Spark 3. OpenHands moved its own front end from Redux to Zustand.
+- **Refactor SDK demo detail** ([19:38](https://youtu.be/rcsliSIy_YU?t=1178)–[26:40](https://youtu.be/rcsliSIy_YU?t=1600), presented by Calvin): directory-based batches are colour-coded on the file graph. A batch with no dependencies turned out to hold one probably-empty file, and a human can move it or add a note. Complexity measures flag batches that need care. LLM verifier reports list code-smell findings file by file and turn a batch green or red. While a fixer runs, which is sped up in the video, you keep verifying in dependency order until a batch is blocked by an unfinished dependency. The fixer's PR touched "a couple hundred lines", mostly extracting a nested block into its own function, and included reviewer notes. A fixed batch must be re-verified. They have also used the tool for typing and test improvements.
+- **Context sharing, in full** ([31:40](https://youtu.be/rcsliSIy_YU?t=1900)–[34:20](https://youtu.be/rcsliSIy_YU?t=2060)): the motivation is that 10 agents hitting the same problem should share the fix (e.g. "use library 1.2.3 instead of 1.2.2"). Humans can paste messages or edit `AGENTS.md` or a microagent. Agent-edited files work best when agents submit PRs to them with human review. Messaging can be broadcast or point-to-point.
+- **Workshop framing** ([34:41](https://youtu.be/rcsliSIy_YU?t=2081)–[36:40](https://youtu.be/rcsliSIy_YU?t=2200)): copy-pasteable prompts are on the slides, around slide 29. Parallel per-CVE agents mean you merge PRs as they're ready, and one unsolvable CVE doesn't block the rest.
 
 ## Hands-on walkthrough (workshop, [36:49](https://youtu.be/rcsliSIy_YU?t=2209)–[70:24](https://youtu.be/rcsliSIy_YU?t=4224))
 Added in the 2026-11-07 audit; the earlier note summarised this stretch as setup only.

@@ -15,6 +15,8 @@ Up: [[Harness Engineering & Agent Surfaces]]
 
 The name and company come from the metadata. Captions render them as Armandus and Alifeia / Althea Bio.
 
+Coverage (audit 2026-11-07): all 430 caption segments, 0:00–19:34, read end to end from the saved JSON. A talk with no Q&A.
+
 ## TL;DR
 - More tools improve only local work. Science, especially life sciences, is collaborative across organizations, so agents need a **verifiable chain of receipts** proving every step for trust, repeatability and collaboration at scale ([1:03](https://youtu.be/Fu45geO3zX8?t=63)).
 - Kitchen analogy: tools are better knives for one cook, but science is a Michelin-star restaurant that depends on the supply chain. Future agents get **budgets**, not just tools, to discover services, request data, negotiate terms and pay across organizational boundaries, acting as the "executive chef".
@@ -39,6 +41,14 @@ sequenceDiagram
   P-->>R: result + signed receipt chain
   Note over R,P: every artifact signed with node key pair<br/>chain invalid if any step tampered
 ```
+
+## Additional source detail (audit)
+- **Website** ([6:40](https://youtu.be/Fu45geO3zX8?t=400)–[7:20](https://youtu.be/Fu45geO3zX8?t=440)): froglet.dev is written mostly for agents to read, with human docs alongside. Install locally with one command, or run remotely "just with one prompt".
+- **Remote demo** ([11:16](https://youtu.be/Fu45geO3zX8?t=676)–[13:20](https://youtu.be/Fu45geO3zX8?t=800)): check that the trial node is alive, then create a 15-minute token. A provider token for the add-two-numbers service differs, which shows they are different nodes. The payload carries a schema, the target service, the provider and the input (7 and 5). Submitting it returns a deal ID, which is the receipt that a deal happened. A shell `for` loop polls until execution finishes, and the result is 12.
+- **Local demo** ([13:30](https://youtu.be/Fu45geO3zX8?t=810)–[15:00](https://youtu.be/Fu45geO3zX8?t=900)): the installer downloads and runs the node in Docker. Two listings share one node ID, so one node acts as provider and consumer at once.
+- **Claude via MCP** ([15:00](https://youtu.be/Fu45geO3zX8?t=900)–[17:20](https://youtu.be/Fu45geO3zX8?t=1040)): he confirmed the Froglet MCP was enabled and loosened Claude's permission prompts. He told it to use the MCP only and "Do not install anything", to test whether Claude respects constraints. All steps were sent at once: check status, check provider and runtime health, publish the add-two-numbers template, then discover and invoke it with 5 and 7. Result: 12.
+- **Suggested uses** ([17:22](https://youtu.be/Fu45geO3zX8?t=1042)–[17:40](https://youtu.be/Fu45geO3zX8?t=1060)): paid row-by-row database access, or a background GPU that accepts computation requests. These are ideas, not demonstrated.
+- **Close**: find resources outside organizational boundaries, execute remotely, get verifiable receipts. The aim is "perpetual science automation".
 
 ## Numbers (speaker claims)
 - Setup once a resource is exposed: "costs few thousand tokens and takes minutes" ([6:18](https://youtu.be/Fu45geO3zX8?t=378)).
