@@ -5,7 +5,7 @@ batch: 18
 parent: Agents in Production
 videos: 11
 notebook: cc84768e-da5e-44d5-9d9e-1d477d25c900
-updated: 2026-11-03
+updated: 2026-11-07
 ---
 
 # Agentic Engineering Practice
@@ -16,6 +16,22 @@ updated: 2026-11-03
 - When production is cheap, team alignment is the bottleneck (GitHub Next ACE).
 - Beware plausible-but-unverified fixes; use runtime context and human-friendly review gates.
 - Research → plan → implement → feedback; disable unused MCP tools to save context.
+
+## Talk notes
+
+| Date | Talk |
+|---|---|
+| 2026-04-07 | [[Agentic Engineering - Working With AI, Not Just Using It — Brendan O'Leary]] |
+| 2026-04-08 | [[Platforms for Humans and Machines - Engineering for the Age of Agents — Juan Herreros Elorza]] |
+| 2026-04-26 | [[Collaborative AI Engineering - One Dev, Two Dozen Agents, Zero Alignment — Maggie Appleton, GitHub]] |
+| 2026-04-27 | [[Scaling GitHub for your Agents — Sam Morrow, GitHub]] |
+| 2026-06-28 | [[The Future Is Domain-Specific Agents - Justin Schroeder, StandardAgents]] |
+| 2026-06-28 | [[Building an Autonomous Engineering Org - Angie Jones, Agentic AI Foundation]] |
+| 2026-07-08 | [[I Run a Fleet of AI Agents Across Three Machines. Here's What Broke. - Kyle Jaejun Lee, KRAFTON]] |
+| 2026-07-19 | [[From Blind Spots to Merged PRs - Continuous Agentic Performance Optimization - May Walter, Hud]] |
+| 2026-08-09 | [[Multiplayer agentic engineering — Arjun Singh, Superconductor]] |
+| 2026-09-14 | [[Harness Engineering - Building the Production Cage for Powerful Domain Agents — Mike Chambers, AWS]] |
+| 2026-09-23 | [[You’re Not Thinking Big Enough - Rebuilding Food Systems with AI Agents — Cody Menefee, Firecrawl]] |
 
 ## Key ideas
 1. **Collaboration.** Related: [[AI-Native Engineering Teams]], [[Pull Requests & Decision Records]].
