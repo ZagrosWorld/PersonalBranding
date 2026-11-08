@@ -1,0 +1,9 @@
+# Impeccable engine binaries (downloaded per platform on first run)
+**/skills/impeccable/scripts/bin/
+
+# Impeccable ephemeral hook/runtime state
+**/.impeccable/hook.cache.json
+**/.impeccable/hook.pending.json
+.impeccable/live/
+.impeccable/history/
+.impeccable/config.local.json
